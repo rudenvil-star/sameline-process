@@ -1,0 +1,93 @@
+# Roadmap
+
+A única sequência oficial do case. De sexta, 27 de novembro, a sexta, 4 de
+dezembro de 2026. Meta interna de envio: 4 de dezembro, 18h (Brasília); o
+23:59 é margem, não meta.
+
+Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
+
+| Fase | Nome          | Janela                | Estado            |
+| ---- | ------------- | --------------------- | ----------------- |
+| 0    | Base          | sex 27                | concluída         |
+| 1    | Ideia         | sex 27 noite – sáb 28 | em curso          |
+| 2    | Cânone        | dom 29                | a fazer           |
+| 3    | Identidade    | seg 30                | a fazer           |
+| 4    | Pranchas      | ter 1 – qua 2         | a fazer           |
+| 5    | Publicação    | qui 3                 | a fazer           |
+| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
+
+**Próxima ação:** Fase 1 — mapa de tendências
+(`Prompts/fase-1-ideia/01-tendencias.md`).
+
+## Fase 0 — Base
+
+O workspace que não depende da ideia: regras, templates, diário e captura.
+
+- Entrega: `AGENTS.md`, `CLAUDE.md`, `docs/` (case, roadmap, ideias, cânone
+  vazio, diário), templates em `Prompts/`, `scripts/captura.mjs`, papel `banca`
+  para Claude Code e Codex, Git iniciado.
+- Saída: um agente recebe um prompt e segue as regras sem explicação extra.
+
+## Fase 1 — Ideia
+
+- Entrega: tendências de 2026 com fonte e projeção para 2035; lista longa de 20
+  a 30 ideias, gerada com mais de uma IA; filtro de `IDEIAS.md` aplicado;
+  três finalistas; crítica da `banca` sobre cada uma; escolha.
+- Saída: a ideia escolhida e as descartadas, cada uma com o seu motivo, em
+  `IDEIAS.md`. **A escolha é do proprietário.**
+
+## Fase 2 — Cânone
+
+- Entrega: `docs/EMPRESA.md` completo; decisão de formato e lista de pranchas
+  registradas neste roadmap, na Fase 4.
+- Saída: nenhum nome, número ou data em aberto; as contas do modelo de negócio
+  fecham.
+
+## Fase 3 — Identidade
+
+- Entrega: nome e marca, paleta, tipografia, voz; `pranchas/GUIA.md`,
+  `pranchas/base.css`; uma prancha-piloto.
+- Saída: a prancha-piloto aprovada pelo proprietário. Ela trava o estilo das
+  demais.
+
+## Fase 4 — Pranchas
+
+- Entrega: uma prancha por prompt, pelo `TEMPLATE-PRANCHA.md`; correções pelo
+  `TEMPLATE-FIX.md`. A lista nasce na Fase 2.
+- Saída: as pranchas do núcleo aprovadas e revisadas pela `banca`.
+
+## Fase 5 — Publicação
+
+- Entrega: navegação entre as pranchas; revisão cruzada contra o cânone;
+  conferência em 390×844; hospedagem ligada ao repositório.
+- Saída: o link abre numa aba anônima e no celular, sem aviso na captura.
+
+## Fase 6 — Vídeo e envio
+
+- Entrega: roteiro de até 3 minutos a partir de `docs/PROCESSO.md`; gravação;
+  upload com acesso por link; formulário preenchido. Opcional: um `README.md`
+  que apresente o repositório, caso ele seja aberto como evidência do processo.
+- Saída: formulário enviado até as 18h de sexta.
+
+## Corte de escopo
+
+Se o prazo apertar, nesta ordem se corta:
+
+1. pranchas extras além do núcleo;
+2. notícia ou história de fundação datada de 2035;
+3. versão mobile refinada — ela continua sem quebrar, mas sem polimento.
+
+O núcleo não se corta: a página principal do site, três telas de produto e o
+modelo de negócio.
+
+## Decisões
+
+Decisões do proprietário que valem para o case inteiro. As razões estão no
+diário, na data indicada.
+
+| Data       | Decisão                                                                                  | Estado   |
+| ---------- | ---------------------------------------------------------------------------------------- | -------- |
+| 2026-11-27 | Ordem: base do workspace antes da ideia, limitada à Fase 0                               | decidida |
+| 2026-11-27 | Site em inglês; documentos internos e prompts em português                               | decidida |
+| 2026-11-27 | Claude Code e Codex, com `AGENTS.md` mestre e `CLAUDE.md` só importando                  | decidida |
+| 2026-11-27 | Hospedagem: Cloudflare Pages ligado a um repositório no GitHub, em `<empresa>.pages.dev` | decidida |

@@ -1,0 +1,16 @@
+# Capturas de revisão e rascunhos: regeneráveis
+tmp/
+
+# Local e pessoal
+.claude/settings.local.json
+.env
+.env.*
+
+# Ferramentas
+node_modules/
+.wrangler/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

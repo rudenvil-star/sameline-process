@@ -1,0 +1,38 @@
+# Prompts
+
+Cada tarefa do case nasce como um prompt escrito aqui, a partir de um dos três
+templates. Um prompt, uma entrega.
+
+| Template                 | Para quê                                            |
+| ------------------------ | --------------------------------------------------- |
+| `TEMPLATE-EXPLORACAO.md` | pesquisa e ideação: divergir, convergir ou criticar |
+| `TEMPLATE-PRANCHA.md`    | construir uma prancha                               |
+| `TEMPLATE-FIX.md`        | corrigir uma falha observada numa prancha           |
+
+## Onde nasce
+
+`Prompts/fase-<n>-<nome>/<nn>-<assunto>.md` — por exemplo,
+`Prompts/fase-1-ideia/01-tendencias-2035.md`. Os caminhos relativos dos
+templates supõem essa profundidade: `../../AGENTS.md` é a raiz.
+
+## Como executar
+
+- **Claude Code ou Codex, neste repositório:** "Execute
+  `Prompts/fase-<n>-<nome>/<nn>-<assunto>.md`." O agente lê o `AGENTS.md` pela
+  âncora do próprio prompt.
+- **Outra IA, fora do repositório** (ChatGPT, Gemini e outras): cole o prompt
+  e, logo depois, o conteúdo dos documentos que ele cita em Referências. A
+  resposta volta para o repositório pelo agente principal, que a registra em
+  `IDEIAS.md` com a origem e uma entrada no diário. Vale sobretudo para
+  exploração, onde comparar modelos é parte do método.
+
+## Fila
+
+O estado de cada prompt. A fila é só a lista do que existe; a sequência
+oficial continua sendo `docs/ROADMAP.md`.
+
+| Prompt | Fase | Estado |
+| ------ | ---- | ------ |
+| —      | —    | —      |
+
+Estados: `rascunho` · `ativo` · `entregue` · `aceito`.
