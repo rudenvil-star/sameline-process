@@ -9,15 +9,16 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | Fase | Nome          | Janela                | Estado            |
 | ---- | ------------- | --------------------- | ----------------- |
 | 0    | Base          | sex 27                | concluída         |
-| 1    | Ideia         | sex 27 noite – sáb 28 | em curso          |
+| 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
 | 2    | Cânone        | dom 29                | a fazer           |
 | 3    | Identidade    | seg 30                | a fazer           |
 | 4    | Pranchas      | ter 1 – qua 2         | a fazer           |
 | 5    | Publicação    | qui 3                 | a fazer           |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
 
-**Próxima ação:** Fase 1 — mapa de tendências
-(`Prompts/fase-1-ideia/01-tendencias.md`).
+**Próxima ação:** Fase 2 — conferir a regra de troca de titular do contrato de
+uso da rede (ONS, Submódulo 15), condição herdada da escolha em `IDEIAS.md` ›
+Decisão; em seguida, o cânone em `EMPRESA.md`.
 
 ## Fase 0 — Base
 
@@ -41,7 +42,8 @@ O workspace que não depende da ideia: regras, templates, diário e captura.
 - Entrega: `docs/EMPRESA.md` completo; decisão de formato e lista de pranchas
   registradas neste roadmap, na Fase 4.
 - Saída: nenhum nome, número ou data em aberto; as contas do modelo de negócio
-  fecham.
+  fecham; todo fato de 2026 que entrou no cânone foi reaberto na fonte — o
+  mapa de tendências da Fase 1 não foi reverificado link a link.
 
 ## Fase 3 — Identidade
 
@@ -91,3 +93,4 @@ diário, na data indicada.
 | 2026-11-27 | Site em inglês; documentos internos e prompts em português                               | decidida |
 | 2026-11-27 | Claude Code e Codex, com `AGENTS.md` mestre e `CLAUDE.md` só importando                  | decidida |
 | 2026-11-27 | Hospedagem: Cloudflare Pages ligado a um repositório no GitHub, em `<empresa>.pages.dev` | decidida |
+| 2026-11-29 | Ideia: L09 Religa; o nome é provisório, e o definitivo, em inglês, sai na Fase 3         | decidida |

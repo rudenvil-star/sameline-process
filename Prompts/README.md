@@ -12,7 +12,7 @@ templates. Um prompt, uma entrega.
 ## Onde nasce
 
 `Prompts/fase-<n>-<nome>/<nn>-<assunto>.md` — por exemplo,
-`Prompts/fase-1-ideia/01-tendencias-2035.md`. Os caminhos relativos dos
+`Prompts/fase-1-ideia/01-tendencias.md`. Os caminhos relativos dos
 templates supõem essa profundidade: `../../AGENTS.md` é a raiz.
 
 ## Como executar
@@ -31,8 +31,12 @@ templates supõem essa profundidade: `../../AGENTS.md` é a raiz.
 O estado de cada prompt. A fila é só a lista do que existe; a sequência
 oficial continua sendo `docs/ROADMAP.md`.
 
-| Prompt | Fase | Estado |
-| ------ | ---- | ------ |
-| —      | —    | —      |
+| Prompt                              | Fase | Estado   |
+| ----------------------------------- | ---- | -------- |
+| `fase-1-ideia/01-tendencias.md`     | 1    | entregue |
+| `fase-1-ideia/02-lista-longa.md`    | 1    | entregue |
+| `fase-1-ideia/03-convergir.md`      | 1    | entregue |
+| `fase-1-ideia/03b-evidencias-ia.md` | 1    | entregue |
+| `fase-1-ideia/04-banca.md`          | 1    | entregue |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.

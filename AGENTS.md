@@ -116,6 +116,7 @@ simula arquitetura:
 AGENTS.md            este arquivo, mestre para Claude Code e Codex
 CLAUDE.md            só importa este arquivo
 docs/                case, roadmap, ideias, cânone e diário
+  evidencias/        respostas brutas das IAs, sem edição, por fase
 Prompts/             templates e os prompts de cada fase
 pranchas/            o site publicado (nasce na Fase 3)
   GUIA.md            identidade e regras de composição
