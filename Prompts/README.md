@@ -40,6 +40,6 @@ oficial continua sendo `docs/ROADMAP.md`.
 | `fase-1-ideia/04-banca.md`          | 1    | entregue |
 | `fase-2-canone/01-conexao.md`       | 2    | aceito   |
 | `fase-2-canone/02-canone.md`        | 2    | aceito   |
-| `fase-2-canone/03-banca.md`         | 2    | ativo    |
+| `fase-2-canone/03-banca.md`         | 2    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.

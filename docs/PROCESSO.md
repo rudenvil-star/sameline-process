@@ -9,10 +9,10 @@ used" do formulário.
 Só o que foi de fato usado. Uma linha por ferramenta, atualizada a cada entrada
 nova do diário.
 
-| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                 | Fases   |
-| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele | 0, 1, 2 |
-| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs                                                                                                                | 1       |
+| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                 | Fases   |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
+| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas | 0, 1, 2 |
+| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes                                                                                                                      | 1, 2    |
 
 ## Como registrar
 
@@ -313,3 +313,64 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   site com cinco páginas no núcleo, com a `index.html` de piloto —, pediu o
   prompt 03 e autorizou o commit antes da banca. O desenho da rodada e o
   commit antecipado são propostas da IA.
+
+### 2026-11-29 — Fase 2 — Crítica independente do cânone com Codex
+
+- **Fiz:** executei somente a parte A de `fase-2-canone/03-banca.md`: preparei `tmp/banca-03/` com os três arquivos autorizados e gravei a resposta literal em `docs/evidencias/fase-2/03-banca-codex.md`, com modelo, data, pasta e hash do cânone; não fiz síntese nem correções.
+- **IA:** Codex — uma instância do papel `banca`, modelo `gpt-6.1-sol`, esforço `high`, sem herdar a conversa principal; leitura e pesquisa, sem edição ou delegação. A skill `revisor` apoiou o agente principal, respeitando o formato específico do prompt.
+- **Funcionou:** os três arquivos isolados conferem por SHA-256 com os originais; o parecer tem os nove itens e 818 palavras fora da tabela de contas, e sua gravação foi comparada literalmente à resposta final. A banca deu 3/5 em originalidade e 3/5 em pensamento e cuidado, com veredito de pronto depois dos dois bloqueios sobre validação e responsabilidade pelo ativo.
+- **Não funcionou:** a configuração nativa do papel exigiu ler também `docs/CASE.md`, fora da pasta isolada; ele é idêntico à cópia autorizada, e a lista “Li” declara o desvio. Segundo o agente, nenhuma crítica anterior foi consultada. A primeira preparação com limpeza foi bloqueada automaticamente; a inspeção confirmou que a pasta ainda não existia, e ela foi criada sem exclusão.
+- **Decidiu:** o proprietário pediu somente a parte A. Os achados são recomendações brutas da banca, ainda sem conferência pelo agente principal; a segunda leitura, a síntese, a validação dos achados e eventuais decisões ficam para as partes B e C no Claude Code. Cânone, Roadmap e fila permaneceram intactos; sem commit ou publicação.
+
+### 2026-11-30 — Fase 2 — A banca do Claude e a síntese das duas
+
+- **Fiz:** executei as partes B e C de `fase-2-canone/03-banca.md`. Copiei de
+  novo os três arquivos para `tmp/banca-03/`, rodei o subagente `banca` com o
+  pedido palavra por palavra e gravei o parecer bruto em
+  `03-banca-claude.md`. Conferi os achados das duas bancas, reabri as fontes
+  questionadas, corrigi no `EMPRESA.md` os erros de nove achados e escrevi
+  `03-sintese.md`.
+- **IA:** Claude Code (Claude Opus 5.5) — um subagente `banca`, isolado na
+  pasta, com três buscas e cinco fontes; três agentes de leitura para reabrir a
+  iNFRA, a REN 1.000, o Cenário Energia, a BDGD e o religa.me; um script, fora
+  do repositório, que refez as contas.
+- **Funcionou:** as duas bancas acharam coisas diferentes. O Codex atacou o
+  mecanismo, a fábrica que sai sem comprador; o Claude atacou o mercado: a
+  escassez provada é da transmissão, e a Religa vende distribuição. A
+  conferência confirmou os dois lados, e a espera evitada caiu de 18 a 42 para
+  4 a 28 meses. A sensibilidade, que o Codex deu como errada, estava certa com
+  3,42 GW: só o texto arredondava.
+- **Não funcionou:** a pasta isolada não isolou de todo. As definições do papel
+  mandam ler `docs/CASE.md`, e o Codex o leu, idêntico à cópia. O registro do
+  subagente do Claude veio vazio, e a lista "Li" dele não pôde ser auditada. A
+  primeira limpeza da pasta foi bloqueada; os arquivos foram sobrescritos e
+  conferidos byte a byte. A REN 1.000 só foi lida na segunda tentativa, e o
+  manual da BDGD recusou a leitura: o achado do dado público ficou sem
+  conferência. O cânone escrito e conferido pelo mesmo agente usava quatro
+  fontes além do que diziam: a iNFRA, o Cenário Energia, a eixos e a REN
+  1.000.
+- **Decidiu:** o proprietário pediu as partes B e C. As correções são erros
+  confirmados, pela regra do prompt; as cinco decisões da síntese são
+  propostas da IA e aguardam o aceite dele. Sem commit.
+
+### 2026-11-30 — Fase 2 — Aceite das cinco decisões da banca
+
+- **Fiz:** levei ao `EMPRESA.md` as cinco decisões aceitas: a regra do sítio
+  sem comprador na saída e três riscos aceitos novos; o financiamento, com a
+  dívida, os juros e o resultado de 2035; a sensibilidade aos 35% e o gatilho
+  de 2029 a 2033; o dado de saída como vantagem; e o veto ao nome Religa,
+  também no Roadmap › Decisões. Fechei a Fase 2 no Roadmap e o prompt 03 na
+  fila.
+- **IA:** Claude Code (Claude Opus 5.5) — a redação e um script, fora do
+  repositório, que refez as contas novas.
+- **Funcionou:** as contas novas fecham com as antigas. Os juros comem 47% do
+  aluguel, o pico de capital de 2032 divide-se em R$ 483 mi de dívida e
+  R$ 322 mi próprios, e Maracanaú rende 50% ao ano sobre o capital próprio.
+  Com o recorte a 20%, a Religa ainda tem 42% do SAM.
+- **Não funcionou:** o caso de um sítio que acaba mal, sugerido pela banca do
+  Codex, ficou de fora: ele pede a tarifa de demanda de 2026 com fonte, e a
+  recomendação aceita o deixava para quando sobrasse tempo. A TIR de 50% sobre
+  o capital próprio depende da taxa de 7%, que é premissa sem âncora.
+- **Decidiu:** o proprietário aceitou as cinco recomendações, D1 a D5. A
+  redação de cada uma e os números de 60% e 7% são propostas da IA. Sem
+  commit: aguarda autorização.

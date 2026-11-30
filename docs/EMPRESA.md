@@ -7,7 +7,11 @@ pessoa fictícia, citação, métrica, nome de produto. As regras de uso estão 
 **Estado:** completo. Escrito pelo prompt `fase-2-canone/02-canone.md` e
 aceito pelo proprietário em 29/11/2026, com as três decisões materiais na
 versão recomendada: o modelo de cobrança e o preço, em Modelo de negócio, e o
-tamanho do portfólio, em Números de 2035.
+tamanho do portfólio, em Números de 2035. Corrigido em 30/11/2026 pelo prompt
+`fase-2-canone/03-banca.md`, com os erros que as duas bancas acharam e o
+agente principal conferiu (`evidencias/fase-2/03-sintese.md`), e com as
+cinco decisões dessa rodada, aceitas pelo proprietário na mesma data: o ativo
+quando a troca falha, o financiamento, a demanda, o dado e o nome.
 
 **Convenções:**
 
@@ -32,6 +36,8 @@ data centers de inferência.
 
 - **Religa**, provisório: de "religar", ligar de novo à rede o que ia ser
   desligado.
+- O nome definitivo não pode ser Religa: o nome já é de um serviço de
+  indenização por problemas com energia elétrica, o religa.me.
 - O nome definitivo, em inglês, o domínio e o slogan saem na Fase 3
   (`ROADMAP.md` › Decisões, 29/11/2026). O endereço será `<nome>.pages.dev`.
 - Os nomes de produto, em Produto, são descritivos e servem a qualquer nome.
@@ -40,11 +46,13 @@ data centers de inferência.
 
 **Quem precisa de potência numa metrópole espera mais que a obra.** Um
 operador de inferência quer de 10 a 60 MW perto de Recife, Curitiba ou
-Fortaleza. O data center fica pronto em 18 a 24 meses; uma subestação ou uma
-linha nova leva de 42 a 60 meses da licitação à energização `[fato — opinião,
-2026]`. O prédio pronto espera de 18 a 42 meses pela tomada `[conta]`. Nas
-metrópoles, a distribuição continua sem folga para cargas desse tamanho
-`[premissa]`.
+Fortaleza. O data center fica pronto em 18 a 24 meses; uma linha de
+transmissão ou uma subestação de grande porte leva de 42 a 60 meses da
+licitação à energização `[fato — opinião, 2026]`. Nas metrópoles, a
+distribuição continua sem folga para cargas desse tamanho, e o reforço de que
+elas precisam leva o prazo da transmissão `[premissa]`. Pela rede, quem
+decide hoje liga em 42 a 60 meses; com um sítio validado, em 32 a 38, contando
+o projeto e o financiamento da obra `[conta, em Números de 2035]`.
 
 **A tomada é barata e decide o prazo.** A R$ 3.000 por kW, o sítio validado
 custa menos de um décimo da obra do data center, que em São Paulo era de
@@ -52,18 +60,19 @@ US$ 10,75 por watt em 2026 `[fato — notícia]`. A conta está em Mercado.
 
 **Do outro lado, a fábrica que sai perde o que tem de mais escasso.** Ao
 fechar, o contrato com a distribuidora vira custo: reduzir a demanda pede 180
-dias de aviso, e encerrar antes do fim custa de 3 a 6 meses de demanda
-`[fato — REN 1.000, art. 155, art. 140, § 7º, e art. 142; cópia de
-terceiro]`. Se o contrato acaba, a instalação fica desativada até alguém
+dias de aviso, e encerrar antes do fim custa 6 meses de demanda, em 69 ou 138
+kV, e pode somar um mínimo pelos meses que faltam `[fato — REN 1.000, art.
+155, art. 140, § 7º, e art. 142, I; cópia de terceiro]`. Se o contrato acaba, a instalação fica desativada até alguém
 pedir conexão nova (art. 140, § 9º). A capacidade some entre um dono e o
 próximo.
 
 **Por que as saídas anteriores não bastaram:**
 
-- **A temporada de acesso** vende lugar na fila da transmissão, para cargas
-  de centenas de MW. Na primeira disputa, em 06/10/2026, 451 MW concorreram a
-  228 MW em quatro pontos de São Paulo, com lances médios de cerca de R$ 800
-  por kW `[fato — notícia]`. Quem ganha ainda espera a obra.
+- **A temporada de acesso** vende margem de conexão na rede básica. Na
+  primeira disputa, em 06/10/2026, 451 MW concorreram a 228 MW em quatro
+  pontos de São Paulo, com lances médios de cerca de R$ 800 por kW `[fato —
+  notícia]`. O lance compra a margem; o terreno e a conexão ficam por conta de
+  quem ganha `[inferência]`.
 - **A conexão nova na distribuidora**, onde a rede não tem folga, depende de
   obra de reforço, com prazo de anos e participação do consumidor no custo
   `[premissa]`.
@@ -95,8 +104,9 @@ próximo.
 
 1. Um contrato de uso da distribuição vigente, que não caducou, com a demanda
    contratada e a tensão do sítio.
-2. O acordo de troca de titular que a fábrica assinou no dia da venda, em
-   favor de quem a Religa indicar (REN 1.000, art. 139, II).
+2. O compromisso, que a fábrica assinou no dia da venda, de firmar com quem
+   a Religa indicar o acordo de troca de titular, que a distribuidora pede no
+   ato da solicitação (REN 1.000, art. 139, II).
 3. A resposta escrita da distribuidora de que a carga do comprador cabe no
    contrato sem obra, ou seja, de que a troca não é tecnicamente impossível
    (art. 63, parágrafo único, II). A REN 1.000 dá à distribuidora o poder de
@@ -116,8 +126,10 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
    recusados aqui `[ficção]`.
 3. **Bridge Lease.** A Religa compra o imóvel e a posição no contrato, e o
    arrenda de volta. A fábrica segue operando e titular do contrato, e paga 9%
-   ao ano sobre o preço até sair. No mesmo dia, assina o acordo de troca de
-   titular.
+   ao ano sobre o preço até sair. No mesmo dia, assina o compromisso de troca
+   de titular e dá à Religa procuração para firmar o acordo em nome dela, e o
+   direito de pagar a demanda à distribuidora se a fábrica não pagar
+   `[ficção — cláusulas do Bridge Lease]`.
 4. **Saída.** A fábrica avisa a data com 180 dias, o mesmo prazo de uma
    redução de demanda (art. 155) `[ficção — cláusula do Bridge Lease]`.
 
@@ -146,12 +158,21 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
 - **O que a distribuidora olha** é o perfil da carga. A de inferência é
   estável; a de treinamento oscila em segundos e, em ramais de 69 kV, costuma
   ser recusada `[premissa]`.
+- **A resposta prévia**, na pré-validação, vale para um perfil de carga:
+  inferência, até a demanda contratada. A carga de cada comprador ainda passa
+  pela validação formal `[premissa]`.
 - **As recusas:** de 31 validações pedidas entre 2030 e 2035, cinco foram
   recusadas. Todas eram de cargas de treinamento, e os sítios foram vendidos a
   outros compradores `[ficção]`.
-- **O contrato nunca é encerrado.** Ele só muda de titular, e por isso a
-  cobrança por encerramento antecipado não se aplica `[premissa — lacuna em
-  evidencias/fase-2/01-conexao.md]`.
+- **Sem comprador na saída.** Se a fábrica sai antes de a carga de um
+  comprador ser aprovada, a Religa, dona do imóvel, assume a titularidade,
+  paga a demanda contratada e revende o sítio. O custo é a demanda de cada mês
+  sem comprador `[ficção — regra do Bridge Lease]`.
+- **O contrato segue, com outro titular.** A troca encerra o vínculo da
+  fábrica (REN 1.000, art. 140, II), e o contrato continua com o comprador,
+  nas mesmas condições (art. 139, I). Que a cobrança por encerramento
+  antecipado não se aplique, porque o contrato segue vigente, é `[premissa —
+  lacuna em evidencias/fase-2/01-conexao.md]`.
 
 **Nomes de produto**, em inglês no site: Validated capacity, Capacity Map,
 Site File, Reservation, Validation, Handover, Contract Check e Bridge Lease.
@@ -162,13 +183,19 @@ Quatro coisas só coincidem na década de 2030: a regra que deixa o contrato
 mudar de dono, a rede que virou fila, a reforma que tira de muitas fábricas a
 razão de estarem onde estão e a inferência que pede potência nas metrópoles.
 
+**O gatilho tem data: de 2029 a 2033.** O ICMS cai de 2029 a 2032 e acaba em
+2033, e a fábrica instalada pelo incentivo perde a razão de estar onde está.
+Em 2026, a regra da troca e a fila da rede já existem; falta a fábrica que
+quer sair. A Religa assina o primeiro Bridge Lease em 2028, antes do primeiro
+corte, porque compra anos antes da saída.
+
 | Ano       | Marco                                                                                                                   | Tipo     | Fonte                         |
 | --------- | ----------------------------------------------------------------------------------------------------------------------- | -------- | ----------------------------- |
 | 2021      | REN ANEEL 1.000: no grupo A, o contrato muda de titular com as mesmas condições, se os dois consumidores fizerem acordo | fato     | REN 1.000, art. 139           |
 | 2023      | EC 132: o ICMS cai a 9/10, 8/10, 7/10 e 6/10 de 2029 a 2032, os benefícios caem na mesma proporção, e ele acaba em 2033 | fato     | EC 132, ADCT, arts. 128 e 129 |
 | 2025      | Os pedidos de conexão de data centers à transmissão somam 26,2 GW em novembro                                           | fato     | Cenário Energia, opinião      |
 | 2025      | Decreto 12.772: o acesso à transmissão passa a ser por temporadas, com disputa onde falta margem                        | fato     | Decreto 12.772/2025           |
-| 2026      | A projeção de carga de data centers para 2030 sobe de 3,5 para 5,6 GW médios em quatro meses                            | fato     | Agência iNFRA                 |
+| 2026      | A projeção de carga de data centers para 2030 sobe 2,2 GW em quatro meses e chega a 5,6 GW                              | fato     | Agência iNFRA                 |
 | 2026      | Primeira disputa, em 06/10: 451 MW por 228 MW em São Paulo, com lances médios de cerca de R$ 800/kW                     | fato     | eixos                         |
 | 2026      | O PDE 2036 projeta os data centers de 3 TWh, em 2026, para 30 TWh, em 2036                                              | fato     | eixos                         |
 | 2027      | Duas temporadas de acesso por ano                                                                                       | agendado | eixos                         |
@@ -192,12 +219,13 @@ na maior parte dos casos, quem precisa de dezenas de MW numa dessas regiões
 antes de 2039 compra dela ou espera a obra de rede.
 
 **A validação.** Foram 31 validações pedidas a oito distribuidoras desde 2030,
-com 26 aprovadas. A Religa sabe o que passa antes de comprar, e só compra o
-que passa.
+com 26 aprovadas. Antes de comprar, a Religa consulta a distribuidora e só
+compra o sítio em que uma carga de inferência passa; a carga de cada comprador
+ainda vai à validação formal, e cinco foram recusadas.
 
-**O dado.** Foram 1.300 Contract Checks desde 2028. A Religa sabe onde estão
-os contratos de 10 a 60 MW, quanto valem e quando o dono pensa em sair, e esse
-dado não é público.
+**O dado.** Foram 1.300 Contract Checks desde 2028. Onde estão os contratos
+de 10 a 60 MW, outros podem levantar; quando o dono pensa em sair e por quanto
+vende, só a Religa sabe.
 
 **A liquidez.** Os compradores vêm porque há sítios em sete regiões, e os
 vendedores, porque há compradores. Cada temporada que passa sem margem nas
@@ -207,22 +235,32 @@ metrópoles valoriza o mapa da Religa.
 
 - operadores que compraram fábrica sozinhos esperaram a saída do dono ou
   esbarraram na troca de carga `[ficção]`;
-- fundos que compraram terreno industrial sem o acordo de troca de titular
-  viram o contrato caducar com a saída da fábrica, e ficaram com galpão
+- fundos que compraram terreno industrial sem o compromisso de troca de
+  titular viram o contrato caducar com a saída da fábrica, e ficaram com galpão
   `[ficção]`;
-- as temporadas de acesso continuam, para cargas de centenas de MW na
-  transmissão. Não competem com a Religa; mostram o preço da espera.
+- as temporadas de acesso continuam, para cargas ligadas na rede básica. Não
+  competem com a Religa; mostram o preço da espera.
 
 **Riscos aceitos:**
 
 - um fundo grande, com engenharia própria, pode copiar; a vantagem da Religa
-  é o estoque já travado e o dado;
+  é o estoque já travado, o histórico de validação com oito distribuidoras e
+  o dado de saída;
 - a regra de cessão do contrato na rede básica não foi achada. A Religa não
   opera nela até 2035, e o caminho seria comprar a sociedade que assina o
   contrato `[premissa]`;
-- a troca de titular pode gerar a cobrança do art. 142, uma lacuna; o cânone
-  supõe que não gera;
-- a resposta escrita da distribuidora é `[premissa]`.
+- a troca de titular encerra o vínculo da fábrica (art. 140, II) e pode
+  gerar a cobrança do art. 142, uma lacuna; o cânone supõe que não gera;
+- a resposta escrita da distribuidora é `[premissa]`;
+- a fábrica, titular até sair, pode deixar de pagar a demanda ou entrar em
+  recuperação judicial, e o contrato cair; a Religa pode pagar a demanda no
+  lugar dela;
+- a distribuidora pode recusar o acordo firmado por procuração, porque o
+  art. 139, II, pede acordo entre os consumidores no ato da solicitação; a
+  Religa pede a assinatura da fábrica no dia, e a procuração é o plano B;
+- a ANEEL pode restringir a troca de titular quando o contrato é pago; a
+  defesa é que a Religa vende o imóvel, o preparo e a validação, e o contrato
+  segue pela regra pública da troca.
 
 ## Modelo de negócio
 
@@ -236,8 +274,8 @@ A Religa compra o que vai sair e vende o que vai entrar.
 | Fábrica   | o Bridge Lease, até sair                         | R$ 144 por ano | por mês: 9% ao ano sobre o preço de compra                |
 
 **O preço** `[premissa]`. R$ 3.000 por kW é 3,75 vezes o lance médio da
-primeira disputa de 2026, que comprou só um lugar na fila da transmissão, e
-menos de um décimo da obra do data center. Nos EUA, em fevereiro de 2026, uma
+primeira disputa de 2026, que comprou só margem na rede básica, paga uma vez
+`[inferência]`, e menos de um décimo da obra do data center. Nos EUA, em fevereiro de 2026, uma
 fundição de alumínio parada, com cerca de 480 MW e subestação energizada, foi
 vendida a um desenvolvedor de data centers por US$ 200 mi, cerca de US$ 420
 por kW, com 750 acres `[fato — notícia; o preço está numa fonte só]`.
@@ -261,6 +299,12 @@ por kW, com 750 acres `[fato — notícia; o preço está numa fonte só]`.
   ano cada, com encargos.
 - **O capital** fica imobilizado do Bridge Lease à troca de titular, três anos
   em média. No fim de 2035, são R$ 624 mi nos 16 sítios em arrendamento.
+- **O financiamento** `[premissa]`. O estoque é pago com dívida garantida
+  pelos imóveis e pelos aluguéis, até 60% do custo de compra, a 7% ao ano
+  acima da inflação; o resto é capital próprio. Os juros comem 47% do
+  aluguel: 60% × 7% ÷ 9%. No pico, em 2032, os 503 MW em Bridge Lease
+  custaram R$ 804,8 mi: R$ 483 mi de dívida e R$ 322 mi de capital próprio.
+  No fim de 2035, a dívida é de R$ 374 mi.
 
 ### Um sítio completo: Maracanaú 01
 
@@ -272,7 +316,7 @@ e fibra a 3 km.
 | --------------- | -------------------------------------------------------------------------------- | ------------ |
 | 03/2028         | A Fiação Jacaúna pede um Contract Check                                          | —            |
 | 06/2028         | Pré-validação: subestação, ramal e consulta à distribuidora                      | −0,4         |
-| 11/2028         | Bridge Lease e acordo de troca de titular assinados; rateio de estudos recusados | −51,2 e −0,8 |
+| 11/2028         | Bridge Lease e compromisso de troca assinados; rateio de estudos recusados       | −51,2 e −0,8 |
 | 12/2028–07/2031 | A fábrica opera e paga o aluguel: 32 meses de R$ 0,384 mi                        | +12,3        |
 | 12/2028–07/2031 | Carregamento: 32 meses de R$ 0,107 mi                                            | −3,4         |
 | 09/2030         | Um cluster de treinamento reserva o sítio; os 10% ficam em depósito              | 0            |
@@ -286,6 +330,9 @@ e fibra a 3 km.
 
 - **Resultado:** entram R$ 108,3 mi e saem R$ 65,4 mi; lucro de R$ 42,9 mi
   em 41 meses, de 06/2028 a 10/2031. **TIR de 28% ao ano**, em reais de 2026.
+- **Com a dívida:** 60% da compra, R$ 30,7 mi a 7% ao ano, paga na troca de
+  titular. Os juros somam R$ 5,6 mi em 32 meses, o lucro cai para R$ 37,3 mi,
+  e a TIR do capital próprio sobe para 50% ao ano.
 - **A recusa** não atrasou a entrega, porque veio antes da saída da fábrica.
   Ela mostra o que a validação vende: o risco de a distribuidora recusar fica
   com a Religa, não com o comprador.
@@ -300,18 +347,20 @@ As projeções oficiais de 2026 para a carga de data centers divergem muito:
 | Projeção                                        | Valor                                   | Fonte                     |
 | ----------------------------------------------- | --------------------------------------- | ------------------------- |
 | PEN 2026, de julho, só a rede básica            | 3,55 GW de pico e 3,5 GW médios em 2030 | Agência iNFRA, 07/07/2026 |
-| Revisão de agosto, de ONS, EPE e CCEE           | 5,6 GW em 2030                          | Agência iNFRA, 18/08/2026 |
+| Revisão de agosto, de ONS, EPE e CCEE           | 5,6 GW em 2030, na rede básica          | Agência iNFRA, 18/08/2026 |
 | PDE 2036, em consulta pública                   | 30 TWh em 2036, ou 3,4 GW médios        | eixos, 08/10/2026         |
 | Diretor de estudos econômico-energéticos da EPE | 20 GW em dez anos                       | Agência iNFRA, 18/08/2026 |
 
-**Premissa: 6 GW médios em 2035.** São os 5,6 GW que a revisão de agosto de
-2026 previa para 2030, arredondados e cumpridos com cinco anos de atraso,
-porque a rede não acompanha. Ficam acima do PDE 2036 e muito abaixo dos 20 GW
-da EPE.
+**Premissa: 6 GW médios em 2035, no país.** A revisão de agosto de 2026
+previa 5,6 GW para 2030 só na rede básica: a matéria não dá a unidade, mas a
+série é a do PEN, e a alta de 2,2 GW sobre os 3.457 MW médios de julho dá
+5,66 GW `[inferência]`. A premissa supõe que a rede não acompanha, e que o país
+inteiro, somando rede básica e distribuição, só chega a 6 GW em 2035. Fica
+acima do PDE 2036 e muito abaixo dos 20 GW da EPE.
 
 **A escassez dura até 2035** `[premissa]`. Os pedidos de conexão de data
 centers à transmissão somavam 26,2 GW em novembro de 2025, e o plano oficial
-espera 3,4 GW médios de consumo em 2036. Pelo próprio planejamento, a maior
+espera 3,4 GW médios de consumo em 2036, cerca de 4 GW de demanda. Pelo próprio planejamento, a maior
 parte dos pedidos não se liga em dez anos.
 
 ### TAM, SAM e SOM
@@ -327,9 +376,12 @@ consome, em média, 85% da demanda que contrata `[premissa]`.
 
 - A Religa tem **24% do SAM**: um de cada quatro MW de data center ligados em
   distribuição nas metrópoles desde 2027 passou por ela.
-- **Sensibilidade:** se a carga de 2035 ficar no nível do PDE 2036, 3,4 GW
+- **Sensibilidade:** se a carga de 2035 ficar no nível do PDE 2036, 3,42 GW
   médios, o SAM cai para 1,27 GW, e os 560 MW da Religa viram 44% dele. A tese
   resiste ao cenário baixo; o tamanho do portfólio, não.
+- **Sensibilidade do recorte:** se os sítios de 10 a 60 MW na distribuição
+  forem 20% do TAM, e não 35%, o SAM cai para 1,33 GW, e os 560 MW viram 42%
+  dele.
 - **A tomada contra a obra:** R$ 3.000 por kW contra US$ 10,75 por watt, com
   o câmbio entre R$ 4,50 e R$ 6,00 e a obra medida por watt de TI ou por watt
   de demanda (PUE de 1,0 a 1,5): de 4,7% a 9,3%. Menos de um décimo em todos
@@ -371,7 +423,12 @@ Tabela única. Toda prancha que mostra um número o tira daqui.
 | EBITDA de 2035                            | R$ 161 mi, 30% da receita | R$ 153 mi + R$ 56 mi − R$ 48 mi de despesas                                                                    |
 | Margem por kW, do estudo à entrega        | R$ 1.388, 46% do preço    | Modelo de negócio › O custo                                                                                    |
 | Capital nos sítios em Bridge Lease        | R$ 624 mi                 | 390.000 kW × R$ 1.600                                                                                          |
+| Capital no pico, em 2032                  | R$ 805 mi                 | 503 MW × R$ 1.600: R$ 483 mi de dívida, 60%, e R$ 322 mi de capital próprio                                    |
+| Dívida no fim de 2035                     | R$ 374 mi                 | 60% de R$ 624 mi `[premissa]`                                                                                  |
+| Juros de 2035                             | R$ 26 mi                  | 7% sobre a dívida de fim de ano, na mesma base do aluguel `[premissa]`                                         |
+| Resultado de 2035, depois dos juros       | R$ 135 mi                 | R$ 161 mi − R$ 26 mi; antes dos impostos                                                                       |
 | TIR de Maracanaú 01                       | 28% ao ano                | Modelo de negócio › Um sítio completo                                                                          |
+| TIR do capital próprio de Maracanaú 01    | 50% ao ano                | 60% da compra em dívida a 7%, Modelo de negócio › Um sítio completo                                            |
 | Participação no SAM                       | 24%                       | 0,56 GW ÷ 2,33 GW                                                                                              |
 | Pessoas                                   | 80                        | `[ficção]`                                                                                                     |
 | Compradores, operadores de data center    | 14                        | `[ficção]`                                                                                                     |
@@ -380,7 +437,7 @@ Tabela única. Toda prancha que mostra um número o tira daqui.
 | Contract Checks desde 2028                | 1.300                     | `[ficção]`                                                                                                     |
 | Sítios estudados, comprados e recusados   | 95, 38 e 57               | seis de cada dez recusados antes da compra                                                                     |
 | Prazo médio da reserva à troca de titular | 14 meses                  | `[ficção]`: o tempo de projetar e financiar a obra                                                             |
-| Espera evitada pelo comprador             | de 18 a 42 meses          | 42 a 60 meses da rede menos 18 a 24 meses da obra                                                              |
+| Espera evitada pelo comprador             | de 4 a 28 meses           | da decisão à energia: 42 a 60 meses pela rede, contra 14 + 18 a 24 = 32 a 38 com a Religa                      |
 
 ## Pessoas fictícias
 
@@ -477,3 +534,6 @@ Consultadas em 29/11/2026. A conferência, fato a fato, está em
   fornecedor.
 - [O Hoje, 21/04/2025](https://ohoje.com/2025/04/21/industria-goiana-teme-fim-dos-incentivos-fiscais/):
   o estudo do Instituto Mauro Borges. Notícia.
+- [religa.me](https://religa.me/), aberto em 29/11/2026: o nome Religa já
+  usado por um serviço de indenização por problemas com energia elétrica.
+  Página do próprio serviço.

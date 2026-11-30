@@ -6,20 +6,19 @@ dezembro de 2026. Meta interna de envio: 4 de dezembro, 18h (Brasília); o
 
 Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 
-| Fase | Nome          | Janela                | Estado    |
-| ---- | ------------- | --------------------- | --------- |
-| 0    | Base          | sex 27                | concluída |
-| 1    | Ideia         | sex 27 noite – sáb 28 | concluída |
-| 2    | Cânone        | dom 29                | em curso  |
-| 3    | Identidade    | seg 30                | a fazer   |
-| 4    | Pranchas      | ter 1 – qua 2         | a fazer   |
-| 5    | Publicação    | qui 3                 | a fazer   |
-| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
+| Fase | Nome          | Janela                | Estado            |
+| ---- | ------------- | --------------------- | ----------------- |
+| 0    | Base          | sex 27                | concluída         |
+| 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
+| 2    | Cânone        | dom 29                | concluída         |
+| 3    | Identidade    | seg 30                | a fazer           |
+| 4    | Pranchas      | ter 1 – qua 2         | a fazer           |
+| 5    | Publicação    | qui 3                 | a fazer           |
+| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
 
-**Próxima ação:** executar `Prompts/fase-2-canone/03-banca.md`. A `banca` lê o
-cânone no Codex e no Claude Code; os erros se corrigem, e o que for decisão
-volta ao proprietário. Com o aceite dele e o commit da Fase 2, autorizado, vem
-a Fase 3: nome em inglês, marca e prancha-piloto.
+**Próxima ação:** o proprietário autoriza o commit que fecha a Fase 2. Depois,
+a Fase 3: escrever e executar o prompt de identidade, com o nome definitivo em
+inglês, que não pode ser Religa, a marca e a prancha-piloto.
 
 ## Fase 0 — Base
 
@@ -121,3 +120,4 @@ diário, na data indicada.
 | 2026-11-29 | Ideia: L09 Religa; o nome é provisório, e o definitivo, em inglês, sai na Fase 3                                              | decidida |
 | 2026-11-29 | Modelo de negócio: venda do sítio validado, a preço por kW; o preço e o tamanho do portfólio estão em `EMPRESA.md`            | decidida |
 | 2026-11-29 | Formato: o site da empresa em 2035; a lista de pranchas e a piloto `index.html` estão na Fase 4 › Formato e lista de pranchas | decidida |
+| 2026-11-30 | Nome: o definitivo não pode ser Religa, que já nomeia um serviço ligado a energia elétrica (`EMPRESA.md` › Nome e marca)      | decidida |
