@@ -6,19 +6,20 @@ dezembro de 2026. Meta interna de envio: 4 de dezembro, 18h (Brasília); o
 
 Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 
-| Fase | Nome          | Janela                | Estado            |
-| ---- | ------------- | --------------------- | ----------------- |
-| 0    | Base          | sex 27                | concluída         |
-| 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
-| 2    | Cânone        | dom 29                | a fazer           |
-| 3    | Identidade    | seg 30                | a fazer           |
-| 4    | Pranchas      | ter 1 – qua 2         | a fazer           |
-| 5    | Publicação    | qui 3                 | a fazer           |
-| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
+| Fase | Nome          | Janela                | Estado    |
+| ---- | ------------- | --------------------- | --------- |
+| 0    | Base          | sex 27                | concluída |
+| 1    | Ideia         | sex 27 noite – sáb 28 | concluída |
+| 2    | Cânone        | dom 29                | em curso  |
+| 3    | Identidade    | seg 30                | a fazer   |
+| 4    | Pranchas      | ter 1 – qua 2         | a fazer   |
+| 5    | Publicação    | qui 3                 | a fazer   |
+| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** Fase 2 — conferir a regra de troca de titular do contrato de
-uso da rede (ONS, Submódulo 15), condição herdada da escolha em `IDEIAS.md` ›
-Decisão; em seguida, o cânone em `EMPRESA.md`.
+**Próxima ação:** executar `Prompts/fase-2-canone/03-banca.md`. A `banca` lê o
+cânone no Codex e no Claude Code; os erros se corrigem, e o que for decisão
+volta ao proprietário. Com o aceite dele e o commit da Fase 2, autorizado, vem
+a Fase 3: nome em inglês, marca e prancha-piloto.
 
 ## Fase 0 — Base
 
@@ -40,7 +41,8 @@ O workspace que não depende da ideia: regras, templates, diário e captura.
 ## Fase 2 — Cânone
 
 - Entrega: `docs/EMPRESA.md` completo; decisão de formato e lista de pranchas
-  registradas neste roadmap, na Fase 4.
+  registradas neste roadmap, na Fase 4; crítica da `banca` ao cânone, no Codex
+  e no Claude Code, com os erros corrigidos.
 - Saída: nenhum nome, número ou data em aberto; as contas do modelo de negócio
   fecham; todo fato de 2026 que entrou no cânone foi reaberto na fonte — o
   mapa de tendências da Fase 1 não foi reverificado link a link.
@@ -57,6 +59,29 @@ O workspace que não depende da ideia: regras, templates, diário e captura.
 - Entrega: uma prancha por prompt, pelo `TEMPLATE-PRANCHA.md`; correções pelo
   `TEMPLATE-FIX.md`. A lista nasce na Fase 2.
 - Saída: as pranchas do núcleo aprovadas e revisadas pela `banca`.
+
+### Formato e lista de pranchas
+
+Proposta do prompt `fase-2-canone/02-canone.md` e aceita pelo proprietário em
+29/11/2026.
+
+**O formato é o site da empresa em 2035**, em inglês, como pede `CASE.md` ›
+Nossa leitura. Cada prancha é uma página do site, e a navegação entre elas é
+da Fase 5. Todo fato visível sai de `EMPRESA.md`.
+
+| Prancha      | Página                  | O que mostra                                                                           | Núcleo              |
+| ------------ | ----------------------- | -------------------------------------------------------------------------------------- | ------------------- |
+| `index.html` | Home                    | a promessa, os números de 2035 e como funciona, do lado de quem vende e de quem compra | página principal    |
+| `map.html`   | Capacity Map            | os 16 sítios em Bridge Lease, por região, com MW e data de entrega                     | tela de produto     |
+| `site.html`  | Site File: Maracanaú 01 | o sítio completo, da fábrica ao data center, com a recusa e a validação                | tela de produto     |
+| `sell.html`  | For plant owners        | o Contract Check e a oferta de Bridge Lease                                            | tela de produto     |
+| `model.html` | Investors               | quem paga, quanto, a margem por kW, o mercado e os números de 2035                     | modelo de negócio   |
+| `story.html` | Founding story          | de 2026 a 2035, contada em 2035                                                        | não: corta primeiro |
+
+A prancha-piloto da Fase 3 é a `index.html`, porque carrega a identidade
+inteira e o resto do site deriva dela. O `map.html` vai pedir ao
+cânone a lista dos 16 sítios, com MW e data; ela entra pelo prompt da
+prancha, antes de a prancha usá-la.
 
 ## Fase 5 — Publicação
 
@@ -87,10 +112,12 @@ modelo de negócio.
 Decisões do proprietário que valem para o case inteiro. As razões estão no
 diário, na data indicada.
 
-| Data       | Decisão                                                                                  | Estado   |
-| ---------- | ---------------------------------------------------------------------------------------- | -------- |
-| 2026-11-27 | Ordem: base do workspace antes da ideia, limitada à Fase 0                               | decidida |
-| 2026-11-27 | Site em inglês; documentos internos e prompts em português                               | decidida |
-| 2026-11-27 | Claude Code e Codex, com `AGENTS.md` mestre e `CLAUDE.md` só importando                  | decidida |
-| 2026-11-27 | Hospedagem: Cloudflare Pages ligado a um repositório no GitHub, em `<empresa>.pages.dev` | decidida |
-| 2026-11-29 | Ideia: L09 Religa; o nome é provisório, e o definitivo, em inglês, sai na Fase 3         | decidida |
+| Data       | Decisão                                                                                                                       | Estado   |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 2026-11-27 | Ordem: base do workspace antes da ideia, limitada à Fase 0                                                                    | decidida |
+| 2026-11-27 | Site em inglês; documentos internos e prompts em português                                                                    | decidida |
+| 2026-11-27 | Claude Code e Codex, com `AGENTS.md` mestre e `CLAUDE.md` só importando                                                       | decidida |
+| 2026-11-27 | Hospedagem: Cloudflare Pages ligado a um repositório no GitHub, em `<empresa>.pages.dev`                                      | decidida |
+| 2026-11-29 | Ideia: L09 Religa; o nome é provisório, e o definitivo, em inglês, sai na Fase 3                                              | decidida |
+| 2026-11-29 | Modelo de negócio: venda do sítio validado, a preço por kW; o preço e o tamanho do portfólio estão em `EMPRESA.md`            | decidida |
+| 2026-11-29 | Formato: o site da empresa em 2035; a lista de pranchas e a piloto `index.html` estão na Fase 4 › Formato e lista de pranchas | decidida |

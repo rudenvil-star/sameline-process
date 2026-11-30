@@ -9,10 +9,10 @@ used" do formulário.
 Só o que foi de fato usado. Uma linha por ferramenta, atualizada a cada entrada
 nova do diário.
 
-| Ferramenta                    | Para quê                                                                                                                                                                                                              | Fases |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
-| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas | 0, 1  |
-| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs                                                                 | 1     |
+| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                 | Fases   |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele | 0, 1, 2 |
+| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs                                                                                                                | 1       |
 
 ## Como registrar
 
@@ -244,3 +244,72 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   para a Fase 2 como condição, com a Contraprova de reserva.
 - **Decidiu:** o proprietário escolheu a Religa, na versão recomendada pela IA
   a partir das duas bancas; o nome definitivo, em inglês, fica para a Fase 3.
+
+### 2026-11-29 — Fase 2 — A capacidade de rede passa a quem compra a fábrica
+
+- **Fiz:** commit da Fase 1, autorizado pelo proprietário. Escrevi e executei
+  o prompt `fase-2-canone/01-conexao.md`, a condição herdada da escolha da
+  Religa. A resposta está em `docs/evidencias/fase-2/01-conexao.md`.
+- **IA:** Claude Code (Claude Opus 5.5) — oito buscas na web e cinco agentes de
+  leitura, que leram o Decreto 12.772/2025, a REN 1.000/2021 e resumos da
+  Portaria MME 129/2026; o agente principal escreveu o veredito.
+- **Funcionou:** o veredito é "só se", e a Religa segue. Na distribuição, onde
+  está a fábrica típica, o contrato muda de titular com a mesma demanda se o
+  titular antigo e o novo assinarem um acordo (REN 1.000, art. 139). A regra
+  mudou o mecanismo: a Religa compra um contrato que não pode caducar, e o
+  arrendamento de volta deixou de ser opção para virar o centro. Ler o texto
+  primário corrigiu a banca do Claude: a vedação do decreto que ela apontou
+  como bloqueio vale para pedidos pendentes, não para contratos vigentes.
+- **Não funcionou:** a regra de cessão do contrato na rede básica não
+  apareceu, e ficou como lacuna. A Portaria 129/2026 veio em PDF protegido e
+  não foi lida. O site da ANEEL recusou a leitura automatizada, e a REN 1.000
+  foi lida numa cópia de terceiro.
+- **Decidiu:** o proprietário autorizou o commit e o prompt. As mudanças de
+  mecanismo são propostas para o cânone; a decisão é dele.
+
+### 2026-11-29 — Fase 2 — O cânone da Religa
+
+- **Fiz:** escrevi e executei o prompt `fase-2-canone/02-canone.md`. O
+  `EMPRESA.md` ficou completo, cada fato de 2026 foi reaberto em
+  `docs/evidencias/fase-2/02-fontes.md`, e o formato e a lista de pranchas
+  entraram no Roadmap, na Fase 4.
+- **IA:** Claude Code (Claude Opus 5.5) — doze buscas na web e seis agentes
+  de leitura em paralelo para as fontes; quatro buscas para conferir que os
+  nomes fictícios não são de empresa ou executivo real; um script, fora do
+  repositório, que fecha as contas do cânone.
+- **Funcionou:** reabrir as fontes corrigiu dois números da Fase 1. Os 3,55
+  GW de 2030 eram pico da rede básica, e a projeção subiu para 5,6 GW médios
+  em agosto. Os 2,94 GW eram a disputa identificada no começo, e a final foi
+  de 451 MW por 228 MW. A primeira disputa deu o preço de referência que
+  faltava: lances médios de cerca de R$ 800 por kW. As respostas às bancas
+  viraram números: um sítio completo, com uma recusa, rende 28% ao ano, e o
+  portfólio de 2035 é 24% do mercado alcançável.
+- **Não funcionou:** as projeções oficiais de 2026 divergem demais para
+  sustentar sozinhas a demanda de 2035, de 3,4 GW médios a 20 GW. A carga de
+  2035 virou premissa, com sensibilidade. Duas páginas recusaram a leitura
+  automatizada, e os números delas não entraram. O preço da fundição
+  americana está numa fonte só, e não achei preço de aluguel de data center
+  no Brasil: o preço da Religa é premissa.
+- **Decidiu:** o proprietário aceitou os quatro ajustes do prompt 01 e
+  autorizou o 02. O modelo de cobrança, o preço, o tamanho do portfólio e a
+  lista de pranchas são propostas da IA, aguardando o aceite dele.
+
+### 2026-11-29 — Fase 2 — Aceite do cânone e prompt da banca
+
+- **Fiz:** registrei o aceite do proprietário no cânone, no Roadmap e na fila
+  de prompts, e escrevi o prompt `fase-2-canone/03-banca.md`, para ele
+  executar em outra sessão. Commitei o cânone aceito antes da banca, para que
+  as correções dela apareçam num diff separado.
+- **IA:** Claude Code (Claude Opus 5.5) — o registro e o prompt.
+- **Funcionou:** o prompt aplica duas lições da Fase 1. A `banca` lê uma pasta
+  que só tem o que ela pode ler, em vez de receber uma ordem de "não leia". O
+  Codex e o Claude recebem o mesmo pedido, palavra por palavra, e escrevem em
+  arquivos separados, uma IA de cada vez.
+- **Não funcionou:** o cânone foi aceito sem leitura de fora: o mesmo agente
+  escreveu as contas e as conferiu. A banca do prompt 03 é a primeira
+  conferência independente.
+- **Decidiu:** o proprietário aceitou as quatro recomendações do prompt 02 —
+  a venda do sítio validado a R$ 3.000 por kW, 560 MW entregues em 2035 e o
+  site com cinco páginas no núcleo, com a `index.html` de piloto —, pediu o
+  prompt 03 e autorizou o commit antes da banca. O desenho da rodada e o
+  commit antecipado são propostas da IA.

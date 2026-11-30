@@ -1087,6 +1087,13 @@ exclusividade, e fonte comercial descreve uma oferta, não comprova desempenho.
   (Procedimentos de Rede do ONS, Submódulo 15) é conferida no início da Fase 2.
   Se ela impedir que a capacidade passe ao comprador, a ideia cai, e a reserva
   é a L03 Contraprova, com a ART de engenharia.
+- **A condição, conferida em 29/11/2026:** o veredito é "só se", e a Religa
+  segue. Na distribuição, onde está a fábrica típica, o contrato vigente muda
+  de titular com a mesma demanda se o titular antigo e o novo assinarem um
+  acordo (REN 1.000, art. 139). Se o contrato acabar antes, a capacidade se
+  perde. Na rede básica, a regra de cessão é lacuna, e o caminho é comprar a
+  empresa que assina o contrato, como premissa. O detalhe e as fontes estão
+  em [evidencias/fase-2/01-conexao.md](evidencias/fase-2/01-conexao.md).
 
 ## Descartadas
 
