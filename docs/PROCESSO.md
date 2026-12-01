@@ -9,10 +9,10 @@ used" do formulário.
 Só o que foi de fato usado. Uma linha por ferramenta, atualizada a cada entrada
 nova do diário.
 
-| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Fases      |
-| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas; três direções de identidade com pilotos em HTML e CSS, contraste por script e conferência de nomes na web com um subagente de pesquisa | 0, 1, 2, 3 |
-| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes                                                                                                                                                                                                                                                              | 1, 2       |
+| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Fases         |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas; três direções de identidade com pilotos em HTML e CSS, contraste por script e conferência de nomes na web com um subagente de pesquisa; a lista de sítios do Capacity Map, com as contas conferidas por script, e as pranchas, com o mapa do Brasil gerado do Natural Earth por script | 0, 1, 2, 3, 4 |
+| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes                                                                                                                                                                                                                                                                                                                                                                                                              | 1, 2          |
 
 ## Como registrar
 
@@ -521,3 +521,96 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   pessoas reais — a decisão volta ao proprietário.
 - **Aceite:** em 01/12/2026, o proprietário aprovou a piloto e autorizou o
   commit da Fase 3: "Aprovada, pode fazer o commit da Fase 3".
+
+### 2026-12-01 — Cânone — Os fundadores viram paródia
+
+- **Fiz:** troquei os fundadores no cânone, em Pessoas fictícias, na origem,
+  na citação e na fundação: Lívia Ximenes passou a Melon Dusk, e Tomás
+  Rebouças, a Peter The'ill, com as mesmas biografias. Declarei a paródia no
+  cânone como a única exceção a `AGENTS.md` › Ficção honesta, e a decisão no
+  Roadmap. Nenhuma prancha mostrava os fundadores.
+- **IA:** Claude Code (Claude Opus 5.5) — a troca e o registro.
+- **Funcionou:** a busca pelos dois nomes antigos achou só cinco usos, todos no
+  cânone; a Home não mudou.
+- **Não funcionou:** nada na execução. O risco é de recepção: a banca pode ler
+  a piada como falta de cuidado, e o argumento de que a CEO passou 11 anos em
+  estudos de conexão perde força com um nome de brincadeira.
+- **Decidiu:** o proprietário, depois de ouvir o risco: "pode alterar o canone
+  para os nomes como piada". Manter as biografias e o gênero das duas pessoas
+  foi escolha da IA, a menor troca possível. Sem commit.
+
+### 2026-12-01 — Fase 4 — Prompt do Capacity Map
+
+- **Fiz:** escrevi `fase-4-pranchas/01-map.md`, a primeira prancha da Fase 4,
+  pelo `TEMPLATE-PRANCHA.md`, sem executá-lo. O prompt autoriza uma adição ao
+  cânone, a lista dos 16 sítios em Bridge Lease, antes da prancha, e lista as
+  contas que ela tem de fechar.
+- **IA:** Claude Code (Claude Opus 5.5) — o prompt.
+- **Funcionou:** cruzar o portfólio por região com a tabela por ano deu uma
+  regra que a lista não pode furar: os 16 sítios são 3 sítios e 68 MW
+  assinados até 2032, 5 e 122 em 2033, 4 e 100 em 2034 e 4 e 100 em 2035.
+  Testei à mão que existe uma lista que fecha por região e por ano ao mesmo
+  tempo. O aviso de 180 dias virou a diferença entre data confirmada e data
+  planejada.
+- **Não funcionou:** ainda nada; o prompt não rodou.
+- **Decidiu:** o proprietário pediu o próximo prompt, sem execução. A
+  escolha do `map.html` segue a ordem do Roadmap; as regras da lista, a
+  proibição de nomear distribuidora real e o desenho esquemático do mapa são
+  propostas da IA. Sem commit.
+
+### 2026-12-01 — Fase 4 — Capacity Map: os 16 sítios no cânone e a prancha
+
+- **Fiz:** executei `fase-4-pranchas/01-map.md`. Primeiro o cânone: a
+  subseção Lugares e datas › Sítios em Bridge Lease no fim de 2035, com os 16
+  sítios, as contas ao lado e a primeira data aberta por região. Depois
+  `pranchas/map.html`: a abertura, o mapa esquemático das sete regiões com um
+  quadrado por sítio, a lista por data com a linha de meses de cada sítio e a
+  reserva com 10% e 40%. Em `base.css`, um token novo, `--mes-depois-claro`.
+- **IA:** Claude Code (Claude Opus 5.5) — a lista, as contas conferidas por
+  script lendo a tabela do próprio cânone e a página, a prancha e a revisão
+  das capturas.
+- **Funcionou:** a lista fechou por região e por ano na primeira tentativa, e
+  as regras do prompt quase escolheram as datas sozinhas: os quatro validados
+  caem em 2036, e o primeiro sítio aberto, em fevereiro de 2037, a 14 meses.
+  Em ordem de entrega, a linha de meses de cada sítio vira uma escada de
+  quadrados lima: a página mostra que o produto é a data sem dizer.
+- **Não funcionou:** na primeira captura, "390 MW" quebrava em duas linhas na
+  abertura, e região, estado e nomes longos quebravam na lista, porque o
+  rodapé da tabela alargava a coluna da data; duas rodadas de captura
+  corrigiram. O componente de meses do `base.css` pedia 36 elementos por
+  sítio, 576 na página: a mesma lógica, com `--meses` e `--antes`, foi
+  desenhada em fundo CSS.
+- **Decidiu:** o prompt é do proprietário. Propostas da IA, à espera de
+  aceite: os municípios e números dos sítios, os MW e os meses; o título
+  "Find a site by date", que é o botão da Home; o mapa sem contorno do país,
+  com grade de latitude e longitude; a primeira data aberta por região; e a
+  frase dos 50% na troca de titular, além dos dois passos pedidos. Sem commit.
+
+### 2026-12-01 — Fase 4 — Capacity Map: o mapa do Brasil no lugar do esquema
+
+- **Fiz:** o proprietário perguntou se o bloco das regiões não ficaria melhor
+  como gráfico de bolhas no mapa do Brasil, talvez feito no Figma. Recomendei
+  o contorno real, sem a bolha e sem o Figma, e escrevi e executei
+  `fase-4-pranchas/01b-map-brasil.md`: o leste do Brasil com o litoral e as
+  divisas estaduais do Natural Earth 1:50m, em domínio público, e um quadrado
+  por sítio com área proporcional ao MW, vazado se validado. Um script
+  descartável, sem dependência, projeta, recorta, simplifica e escreve o SVG
+  na página, lendo os sítios do cânone.
+- **IA:** Claude Code (Claude Opus 5.5) — a recomendação, com a conta; o
+  prompt; o script; a conferência e a revisão das capturas.
+- **Funcionou:** com dado real, o contorno saiu exato na primeira geração. Como
+  o script lê o cânone, o mapa não tem como divergir da lista: a conferência
+  refez a área dos 16 quadrados e achou o MW de cada sítio, com desvio máximo
+  de 0,12 MW. Esfumar as bordas do recorte tirou a quina dura do mapa.
+- **Não funcionou:** a bolha por região caiu pela conta, antes de existir: de
+  44 a 75 MW, o raio variaria só 31%, e sete círculos quase iguais não diriam
+  nada que o número já não diz. O Figma também ficou de fora: o mapa do
+  Brasil não existe lá, e o SVG voltaria para a página de qualquer jeito. Na
+  primeira geração, a chave de tamanho saiu apertada e com texto de 9 px no
+  celular; foi empilhada e aumentada.
+- **Decidiu:** o proprietário propôs o mapa com bolhas e aceitou a
+  recomendação: contorno real, quadrado proporcional por sítio, sem Figma. O
+  recorte, a projeção, as cores e a chave são propostas da IA. Sem commit.
+- **Aceite:** em 01/12/2026, o proprietário aprovou o `map.html`, com a lista
+  dos 16 sítios no cânone e o mapa do Brasil, e autorizou o commit:
+  "aprovada, pode fazer o commit".

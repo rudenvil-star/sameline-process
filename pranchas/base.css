@@ -45,6 +45,8 @@
   /* A linha de meses, sobre o topo escuro: antes, a data, depois. */
   --mes-antes: var(--spruce);
   --mes-depois: var(--bone);
+  /* A mesma linha sobre o claro, como na lista de sítios do Capacity Map. */
+  --mes-depois-claro: var(--fern);
   --fio: var(--spruce);
 
   /* Tipo: uma família, a largura faz a hierarquia */

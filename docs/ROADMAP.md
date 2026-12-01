@@ -12,13 +12,14 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
 | 2    | Cânone        | dom 29                | concluída         |
 | 3    | Identidade    | seg 30                | concluída         |
-| 4    | Pranchas      | ter 1 – qua 2         | a fazer           |
+| 4    | Pranchas      | ter 1 – qua 2         | em curso          |
 | 5    | Publicação    | qui 3                 | a fazer           |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
 
-**Próxima ação:** escrever o prompt da primeira prancha da Fase 4, o
-`map.html`. A Fase 3 fechou em 01/12/2026, um dia atrasada, com a piloto
-`pranchas/index.html` aprovada pelo proprietário.
+**Próxima ação:** escrever o prompt do `site.html`, o Site File de
+Maracanaú 01. O `map.html` foi aceito em 01/12/2026, com a lista dos 16
+sítios no cânone e o mapa do Brasil. A Fase 3 fechou em
+01/12/2026, um dia atrasada.
 
 ## Fase 0 — Base
 
@@ -126,3 +127,4 @@ diário, na data indicada.
 | 2026-11-30 | Nome: o definitivo não pode ser Religa, que já nomeia um serviço ligado a energia elétrica (`EMPRESA.md` › Nome e marca)      | decidida |
 | 2026-12-01 | Nome Sameline e slogan "Your power has a date.", no cânone; endereço `sameline.pages.dev` (`EMPRESA.md` › Nome e marca)      | decidida |
 | 2026-12-01 | Identidade: a versão B da rodada 4 da Fase 3, composição de B com a paleta de C e topo escuro (`pranchas/GUIA.md`)           | decidida |
+| 2026-12-01 | Fundadores: Melon Dusk e Peter The'ill, paródia deliberada, no lugar de Lívia Ximenes e Tomás Rebouças (`EMPRESA.md` › Pessoas fictícias) | decidida |

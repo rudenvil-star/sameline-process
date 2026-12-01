@@ -43,5 +43,7 @@ oficial continua sendo `docs/ROADMAP.md`.
 | `fase-2-canone/03-banca.md`         | 2    | aceito   |
 | `fase-3-identidade/01-direcoes.md`  | 3    | aceito   |
 | `fase-3-identidade/02-identidade.md` | 3   | aceito   |
+| `fase-4-pranchas/01-map.md`         | 4    | aceito   |
+| `fase-4-pranchas/01b-map-brasil.md` | 4    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.

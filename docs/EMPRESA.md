@@ -454,22 +454,29 @@ Tabela única. Toda prancha que mostra um número o tira daqui.
 
 | Nome             | Papel                                          | Contexto                                                                                                  |
 | ---------------- | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Lívia Ximenes    | cofundadora e CEO                              | engenheira eletricista de Fortaleza; 11 anos em estudos de conexão numa distribuidora do Nordeste         |
-| Tomás Rebouças   | cofundador e CFO                               | 9 anos num fundo de infraestrutura, estruturando venda com arrendamento de volta; desenhou o Bridge Lease |
+| Melon Dusk       | cofundadora e CEO                              | engenheira eletricista de Fortaleza; 11 anos em estudos de conexão numa distribuidora do Nordeste         |
+| Peter The'ill    | cofundador e CFO                               | 9 anos num fundo de infraestrutura, estruturando venda com arrendamento de volta; desenhou o Bridge Lease |
 | Sérgio Benevides | CFO da Fiação Jacaúna                          | vendeu a planta de Maracanaú em 2028 e consolidou a produção em outra planta em 2031                      |
 | Renata Okubo     | diretora de infraestrutura da Carnaúba Compute | a Carnaúba é uma operadora de inferência de Fortaleza; comprou Maracanaú 01 em 2031                       |
 
-A Fiação Jacaúna e a Carnaúba Compute são fictícias. Os quatro nomes de
-pessoa e os dois de empresa foram buscados na web em 29/11/2026, sem achar
-empresa ou executivo real do setor com eles.
+A Fiação Jacaúna e a Carnaúba Compute são fictícias. Os nomes de Sérgio
+Benevides, de Renata Okubo e das duas empresas foram buscados na web em
+29/11/2026, sem achar empresa ou executivo real do setor com eles.
 
-**A origem** `[ficção]`: em 2026, Lívia viu uma fábrica de 30 MW encerrar o
+**Os fundadores são paródia deliberada**, decisão do proprietário em
+01/12/2026 (`ROADMAP.md` › Decisões): Melon Dusk e Peter The'ill brincam com
+Elon Musk e Peter Thiel. São personagens da ficção, com as biografias da
+tabela, e não as pessoas reais: nenhuma das duas aparece como fundadora,
+investidora, cliente ou autora de citação. É a única exceção declarada a
+`AGENTS.md` › Ficção honesta.
+
+**A origem** `[ficção]`: em 2026, Melon Dusk viu uma fábrica de 30 MW encerrar o
 contrato e, meses depois, um data center pedir conexão a três quilômetros
 dali e receber um prazo de obra de quatro anos.
 
 **Citações**, em inglês, como aparecem no site:
 
-- Lívia Ximenes: "We don't sell land. We sell the date the power comes on."
+- Melon Dusk: "We don't sell land. We sell the date the power comes on."
 - Sérgio Benevides: "In 2028, our grid contract was a penalty waiting to
   happen. Sameline paid for it, and we kept the mill running until the day we
   left."
@@ -480,7 +487,7 @@ dali e receber um prazo de obra de quatro anos.
 
 - **Sede:** São Paulo. **Escritórios:** Fortaleza, desde 2028, e Curitiba,
   desde 2032 `[ficção]`.
-- **Fundação:** 15 de março de 2027, por Lívia Ximenes e Tomás Rebouças.
+- **Fundação:** 15 de março de 2027, por Melon Dusk e Peter The'ill.
 - **Primeiro Bridge Lease:** Maracanaú 01, em novembro de 2028.
 - **Primeira troca de titular:** Maracanaú 01, em julho de 2031.
 - **Mercados:** sete regiões, todas em distribuição; nenhuma na rede básica.
@@ -515,6 +522,82 @@ Sítios · MW.
 | 2034      | 4 · 100                 | 6 · 147           |
 | 2035      | 4 · 100                 | 6 · 160           |
 | **Total** | **38 · 950**            | **22 · 560**      |
+
+### Sítios em Bridge Lease no fim de 2035
+
+`[ficção]` A lista que o Capacity Map mostra, em ordem de entrega. Entrou em
+01/12/2026 pelo prompt `fase-4-pranchas/01-map.md`. MW é a demanda
+contratada; a entrega é o mês da saída da fábrica, que é o dia da troca de
+titular.
+
+| Sítio                      | Região                               | MW  | Bridge Lease desde | Entrega | Estado                  | Data       |
+| -------------------------- | ------------------------------------ | --- | ------------------ | ------- | ----------------------- | ---------- |
+| Maracanaú 02               | RM de Fortaleza (CE)                 | 26  | 2032               | 02/2036 | validado, com comprador | confirmada |
+| Cabo de Santo Agostinho 02 | RM do Recife (PE)                    | 24  | 2032               | 04/2036 | validado, com comprador | confirmada |
+| São José dos Pinhais 01    | RM de Curitiba (PR)                  | 18  | 2032               | 07/2036 | validado, com comprador | planejada  |
+| Camaçari 03                | RM de Salvador (BA)                  | 30  | 2033               | 10/2036 | validado, com comprador | planejada  |
+| Sumaré 01                  | Interior de SP (Campinas e Sorocaba) | 34  | 2033               | 02/2037 | aberto à reserva        | planejada  |
+| Anápolis 02                | Eixo Goiânia–Anápolis (GO)           | 24  | 2033               | 03/2037 | aberto à reserva        | planejada  |
+| Horizonte 01               | RM de Fortaleza (CE)                 | 18  | 2033               | 05/2037 | aberto à reserva        | planejada  |
+| Serra 02                   | RM da Grande Vitória (ES)            | 16  | 2033               | 06/2037 | aberto à reserva        | planejada  |
+| Igarassu 01                | RM do Recife (PE)                    | 28  | 2034               | 08/2037 | aberto à reserva        | planejada  |
+| Campo Largo 01             | RM de Curitiba (PR)                  | 30  | 2034               | 10/2037 | aberto à reserva        | planejada  |
+| Simões Filho 01            | RM de Salvador (BA)                  | 21  | 2034               | 11/2037 | aberto à reserva        | planejada  |
+| Senador Canedo 01          | Eixo Goiânia–Anápolis (GO)           | 21  | 2034               | 01/2038 | aberto à reserva        | planejada  |
+| Dias d'Ávila 01            | RM de Salvador (BA)                  | 24  | 2035               | 03/2038 | aberto à reserva        | planejada  |
+| Aparecida de Goiânia 01    | Eixo Goiânia–Anápolis (GO)           | 25  | 2035               | 05/2038 | aberto à reserva        | planejada  |
+| Cariacica 01               | RM da Grande Vitória (ES)            | 30  | 2035               | 08/2038 | aberto à reserva        | planejada  |
+| Sorocaba 02                | Interior de SP (Campinas e Sorocaba) | 21  | 2035               | 10/2038 | aberto à reserva        | planejada  |
+| **Total: 16**              |                                      | 390 |                    |         |                         |            |
+
+**As contas.**
+
+- **Por região**, sítios · MW, igual à coluna Em Bridge Lease de Portfólio no
+  fim de 2035: Fortaleza, 26 + 18 = 2 · 44; Recife, 24 + 28 = 2 · 52;
+  Salvador, 30 + 21 + 24 = 3 · 75; Curitiba, 18 + 30 = 2 · 48;
+  Goiânia–Anápolis, 24 + 21 + 25 = 3 · 70; Grande Vitória, 16 + 30 = 2 · 46;
+  Interior de SP, 34 + 21 = 2 · 55. Total: 16 · 390.
+- **Por ano de assinatura**, o que sobra de Por ano depois das 22 entregas:
+  2032, 26 + 24 + 18 = 3 · 68; 2033, 30 + 34 + 24 + 18 + 16 = 5 · 122; 2034,
+  28 + 30 + 21 + 21 = 4 · 100; 2035, 24 + 25 + 30 + 21 = 4 · 100. Total:
+  16 · 390. Os três que sobram de 2028 a 2032 são de 2032 porque os mais
+  antigos entregam primeiro: os 22 entregues são os 20 assinados de 2028 a
+  2031, com 500 MW, e 2 dos 5 de 2032, com 60 MW, que somam 560 MW.
+- **Validados:** quatro, com 98 MW, todos com entrega em 2036 — as 4
+  aprovadas para 2036 de Números de 2035. Abertos: doze, com 292 MW.
+  98 + 292 = 390.
+- **Ordem:** toda entrega é depois de 12/2035, e a ordem de entrega segue a
+  ordem de assinatura.
+- **Data confirmada** só em 02/2036 e 04/2036: a saída cai até 180 dias depois
+  de 31/12/2035, e a fábrica já deu o aviso (Produto › A jornada do vendedor
+  › Saída). As outras catorze são planejadas.
+- **Abertos** entregam a partir de 02/2037, 14 meses depois de 12/2035, o
+  prazo médio da reserva à troca de titular.
+- **Tamanho:** de 16 a 34 MW; média de 390 ÷ 16 = 24,4 MW, perto dos 25 MW
+  do portfólio.
+- **Por ano de entrega:** 2036, 4 · 98; 2037, 7 · 171; 2038, 5 · 121. Total:
+  16 · 390.
+- **Primeira data aberta por região**, que o Capacity Map mostra: Fortaleza,
+  05/2037; Recife, 08/2037; Salvador, 11/2037; Curitiba, 10/2037;
+  Goiânia–Anápolis, 03/2037; Grande Vitória, 06/2037; Interior de SP,
+  02/2037.
+
+**A numeração** conta todos os sítios comprados no município. Os números
+acima de 01 supõem sítios já entregues, fora desta lista: Maracanaú 01 (RM de
+Fortaleza), Cabo de Santo Agostinho 01 (RM do Recife), Camaçari 01 e 02 (RM de
+Salvador), Anápolis 01 (Goiânia–Anápolis), Serra 01 (Grande Vitória, o único
+entregue da região, com 22 MW) e Sorocaba 01 (Interior de SP). Cabem nos
+entregues de cada região: 5, 4, 3, 2, 1 e 3.
+
+**No site, em inglês:** Greater Fortaleza, CE; Greater Recife, PE; Greater
+Salvador, BA; Greater Curitiba, PR; Goiânia–Anápolis, GO; Greater Vitória, ES;
+Inland São Paulo, SP (Campinas and Sorocaba). Estado: "Validated for a buyer"
+ou "Open for reservation". Data: "Confirmed" ou "Planned".
+
+**Fora da lista, de propósito:** a distribuidora de cada sítio, que aparece
+como "the local utility"; o preço, que é do Site File; e o comprador dos
+validados. Os municípios são reais e entram como lugar, que é contexto
+(`AGENTS.md` › Ficção honesta).
 
 ## Fontes
 
