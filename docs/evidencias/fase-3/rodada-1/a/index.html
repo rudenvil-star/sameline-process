@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titular — Same demand. New holder.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <style>
+    /* Home da direção A: só o que é desta prancha. */
+
+    .abre {
+      border-bottom: 1px solid var(--linha);
+    }
+
+    .abre-grade {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: var(--e-7);
+      align-items: end;
+      padding-top: var(--e-8);
+      padding-bottom: var(--e-8);
+    }
+
+    .abre h1 {
+      margin: var(--e-5) 0 var(--e-6);
+      font-size: var(--t-titulo);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.015em;
+    }
+
+    .lede {
+      max-width: 36em;
+      font-size: var(--t-m);
+      line-height: 1.45;
+    }
+
+    .acoes {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--e-5);
+      margin-top: var(--e-7);
+    }
+
+    .folha {
+      background: var(--fundo-painel);
+      border: 1px solid var(--linha);
+    }
+
+    .d-traco { fill: none; stroke: var(--paper); stroke-width: 2; }
+    .d-barra { fill: none; stroke: var(--paper); stroke-width: 3; }
+    .d-viva { fill: none; stroke: var(--copper); stroke-width: 3; }
+    .d-morta { fill: none; stroke: var(--slate); stroke-width: 2; stroke-dasharray: 6 5; }
+    .d-grade { fill: none; stroke: var(--rule); stroke-width: 1; }
+    .d-ponto { fill: var(--paper); }
+    .d-ponto-vivo { fill: var(--copper); }
+    .d-texto { fill: var(--slate); font-family: var(--fonte-mono); font-size: 13px; letter-spacing: 0.08em; }
+    .d-texto-claro { fill: var(--paper); font-family: var(--fonte-mono); font-size: 13px; letter-spacing: 0.08em; }
+    .d-texto-vivo { fill: var(--copper); font-family: var(--fonte-mono); font-size: 13px; letter-spacing: 0.08em; }
+
+    .registro {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .registro th,
+    .registro td {
+      padding: var(--e-4) 0;
+      border-top: 1px solid var(--linha);
+      text-align: left;
+      vertical-align: baseline;
+    }
+
+    .registro thead th {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .registro tbody th {
+      width: 50%;
+      font-weight: 400;
+      font-size: var(--t-m);
+    }
+
+    .registro .num {
+      font-family: var(--fonte-mono);
+      font-size: var(--t-g);
+      font-weight: 400;
+      color: var(--acento);
+      text-align: right;
+    }
+
+    .registro .vazio {
+      color: var(--texto-2);
+    }
+
+    .registro tbody tr:last-child th,
+    .registro tbody tr:last-child td {
+      border-bottom: 1px solid var(--linha);
+    }
+
+    .lados {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-7);
+    }
+
+    .lado h3 {
+      padding-bottom: var(--e-4);
+      border-bottom: 1px solid var(--acento);
+      color: var(--texto);
+    }
+
+    .passos li {
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr);
+      gap: var(--e-4);
+      padding: var(--e-5) 0;
+      border-bottom: 1px solid var(--linha);
+    }
+
+    .passos .cod {
+      padding-top: 4px;
+    }
+
+    .passos .nome {
+      font-size: var(--t-m);
+      font-weight: 600;
+      color: var(--acento);
+    }
+
+    .passos p + p {
+      margin-top: var(--e-2);
+      color: var(--texto);
+    }
+
+    .cruza {
+      margin-top: var(--e-6);
+      padding: var(--e-4) var(--e-5);
+      border: 1px solid var(--linha);
+      background: var(--fundo-painel);
+      font-family: var(--fonte-mono);
+      font-size: var(--t-pequeno);
+      color: var(--texto);
+    }
+
+    .prova-grade {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+      gap: var(--e-5);
+    }
+
+    .prova blockquote {
+      padding-left: var(--e-6);
+      border-left: 3px solid var(--acento);
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      line-height: 1.3;
+    }
+
+    .prova figcaption {
+      margin-top: var(--e-5);
+      padding-left: calc(var(--e-6) + 3px);
+    }
+
+    .prova figcaption strong {
+      display: block;
+      color: var(--texto);
+      font-weight: 500;
+    }
+
+    @media (max-width: 860px) {
+      .abre-grade,
+      .lados,
+      .prova-grade {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .abre-grade {
+        padding-top: var(--e-7);
+        padding-bottom: var(--e-7);
+      }
+
+      .registro tbody th {
+        font-size: var(--t-corpo);
+      }
+
+      .registro .num {
+        font-size: var(--t-m);
+      }
+
+      .prova blockquote {
+        padding-left: var(--e-5);
+      }
+
+      .prova figcaption {
+        padding-left: calc(var(--e-5) + 3px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 140 24" width="140" height="24" role="img" aria-label="Titular">
+          <g fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M2 4.5H22" />
+            <path d="M12 6V10.5M12 17.5V22" />
+          </g>
+          <rect x="8" y="10" width="8" height="8" fill="none" stroke="#d08a4e" stroke-width="2.5" />
+          <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="round">
+            <path d="M36 2H48M42 2V22" />
+            <path d="M53 2V22" />
+            <path d="M58 2H70M64 2V22" />
+            <path d="M75 2V16A6 6 0 0 0 87 16V2" />
+            <path d="M92 2V22H102" />
+            <path d="M107 22L114 2L121 22M109.5 15H118.5" />
+            <path d="M126 22V2H132.5A5.5 5.5 0 0 1 132.5 13H126M132 13L138 22" />
+          </g>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li>Site Files</li>
+          <li>For plant owners</li>
+          <li>Investors</li>
+          <li>Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-promessa">
+      <div class="moldura abre-grade">
+        <div>
+          <p class="rotulo">§ 01 · Validated capacity</p>
+          <h1 id="h-promessa">Same demand.<br>New holder.</h1>
+          <p class="lede">Titular buys the high-voltage connection contract a plant would let lapse, years before the plant leaves. It delivers that contract validated, on the agreed date, to whoever needs tens of megawatts in a metropolis. Today, that means operators of inference data centers.</p>
+          <div class="acoes">
+            <span class="cta">Request a Contract Check</span>
+            <span class="cta-2">Open the Capacity Map</span>
+          </div>
+        </div>
+        <figure class="folha">
+          <svg viewBox="0 0 440 520" role="img" aria-labelledby="diag-t diag-d">
+            <title id="diag-t">One-line diagram of a validated site</title>
+            <desc id="diag-d">The distribution grid feeds the substation of the site. A changeover switch moves the same connection from the plant, holder until handover, to the hall, holder after handover.</desc>
+            <path class="d-grade" d="M0 40H440M0 480H440M300 480V520" />
+            <text class="d-texto" x="24" y="26">SHEET 01 · ONE-LINE</text>
+            <text class="d-texto" x="24" y="72">DISTRIBUTION GRID</text>
+            <path class="d-barra" d="M24 88H416" />
+            <path class="d-traco" d="M220 88V128" />
+            <rect class="d-traco" x="208" y="128" width="24" height="24" />
+            <path class="d-traco" d="M220 152V178" />
+            <circle class="d-traco" cx="220" cy="200" r="22" />
+            <circle class="d-traco" cx="220" cy="232" r="22" />
+            <text class="d-texto" x="260" y="220">SUBSTATION</text>
+            <path class="d-traco" d="M220 254V292" />
+            <circle class="d-ponto" cx="220" cy="296" r="5" />
+            <path class="d-viva" d="M220 296L300 352" />
+            <circle class="d-ponto-vivo" cx="300" cy="356" r="5" />
+            <circle class="d-traco" cx="140" cy="356" r="5" style="stroke: var(--slate)" />
+            <path class="d-morta" d="M140 362V392" />
+            <path class="d-viva" d="M300 362V392" />
+            <rect class="d-morta" x="80" y="392" width="120" height="48" />
+            <rect class="d-viva" x="240" y="392" width="120" height="48" />
+            <text class="d-texto" x="140" y="421" text-anchor="middle">PLANT</text>
+            <text class="d-texto-vivo" x="300" y="421" text-anchor="middle">HALL</text>
+            <text class="d-texto" x="140" y="458" text-anchor="middle">HOLDER UNTIL</text>
+            <text class="d-texto" x="140" y="474" text-anchor="middle">HANDOVER</text>
+            <text class="d-texto-vivo" x="300" y="458" text-anchor="middle">HOLDER AFTER</text>
+            <text class="d-texto-vivo" x="300" y="474" text-anchor="middle">HANDOVER</text>
+            <text class="d-texto" x="24" y="505">SAME DEMAND · NEW HOLDER</text>
+            <text class="d-texto-claro" x="416" y="505" text-anchor="end">TITULAR</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-registro">
+      <div class="moldura">
+        <div class="secao-cabeca">
+          <p class="rotulo">§ 02 · Register</p>
+          <h2 id="h-registro">The portfolio at year-end 2035.</h2>
+        </div>
+        <table class="registro">
+          <thead>
+            <tr>
+              <th class="rotulo" scope="col">Entry</th>
+              <th class="rotulo num-cab" scope="col" style="text-align: right">Count</th>
+              <th class="rotulo num-cab" scope="col" style="text-align: right">Demand</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Sites delivered since 2031</th><td class="num">22</td><td class="num">560 MW</td></tr>
+            <tr><th scope="row">Sites in Bridge Lease</th><td class="num">16</td><td class="num">390 MW</td></tr>
+            <tr><th scope="row">Regions</th><td class="num">7</td><td class="num vazio">—</td></tr>
+            <tr><th scope="row">Distribution utilities with a validated transfer</th><td class="num">8</td><td class="num vazio">—</td></tr>
+            <tr><th scope="row">Buyers, all data center operators</th><td class="num">14</td><td class="num vazio">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-lados">
+      <div class="moldura">
+        <div class="secao-cabeca">
+          <p class="rotulo">§ 03 · Procedure</p>
+          <h2 id="h-lados">Two sides, one contract.</h2>
+        </div>
+        <div class="lados">
+          <div class="lado">
+            <h3 class="rotulo">For plant owners</h3>
+            <ol class="passos">
+              <li><span class="rotulo cod">S-01</span><div><p class="nome">Contract Check</p><p>The owner states the utility, the voltage, the demand, the contract term and the planned exit. An indicative offer follows within ten business days.</p></div></li>
+              <li><span class="rotulo cod">S-02</span><div><p class="nome">Pre-validation</p><p>Titular engineers study the substation, the feeder and the fiber, and consult the utility. Six in ten sites studied are declined at this stage.</p></div></li>
+              <li><span class="rotulo cod">S-03</span><div><p class="nome">Bridge Lease</p><p>Titular buys the property and the position in the contract, and leases both back. The plant keeps operating and remains the holder, paying 9% a year on the price until exit.</p></div></li>
+              <li><span class="rotulo cod">S-04</span><div><p class="nome">Exit</p><p>The plant gives 180 days’ notice of its exit date, the same notice a demand reduction requires.</p></div></li>
+            </ol>
+          </div>
+          <div class="lado">
+            <h3 class="rotulo">For data center operators</h3>
+            <ol class="passos">
+              <li><span class="rotulo cod">B-01</span><div><p class="nome">Capacity Map</p><p>Validated megawatts by metropolis, with the delivery date of each site.</p></div></li>
+              <li><span class="rotulo cod">B-02</span><div><p class="nome">Site File</p><p>The contract, substation, land, fiber, validation status, timeline and price of one site.</p></div></li>
+              <li><span class="rotulo cod">B-03</span><div><p class="nome">Reservation</p><p>10% of the price, refunded if the utility rejects the load.</p></div></li>
+              <li><span class="rotulo cod">B-04</span><div><p class="nome">Validation</p><p>Titular takes the buyer’s load profile to the utility. On approval, the site is validated and a further 40% is due.</p></div></li>
+              <li><span class="rotulo cod">B-05</span><div><p class="nome">Handover</p><p>On the plant’s exit day, the utility changes the holder. The remaining 50% is due and the land is delivered; the sheds are cleared and the substation serviced within 90 days.</p></div></li>
+              <li><span class="rotulo cod">B-06</span><div><p class="nome">The build</p><p>18 to 24 months, with the connection already in the buyer’s name.</p></div></li>
+            </ol>
+          </div>
+        </div>
+        <p class="cruza">S-04 and B-05 fall on the same day: the plant exits, and the utility changes the holder.</p>
+      </div>
+    </section>
+
+    <section class="secao prova" aria-labelledby="h-prova">
+      <div class="moldura prova-grade">
+        <h2 class="rotulo" id="h-prova">§ 04 · On record</h2>
+        <figure>
+          <blockquote>
+            <p>“We built the hall in eighteen months. When it was done, the power was already there, under our name.”</p>
+          </blockquote>
+          <figcaption class="rotulo"><strong>Renata Okubo</strong>Director of Infrastructure, Carnaúba Compute</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 140 24" width="140" height="24" role="img" aria-label="Titular">
+          <g fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M2 4.5H22" />
+            <path d="M12 6V10.5M12 17.5V22" />
+          </g>
+          <rect x="8" y="10" width="8" height="8" fill="none" stroke="#d08a4e" stroke-width="2.5" />
+          <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="round">
+            <path d="M36 2H48M42 2V22" />
+            <path d="M53 2V22" />
+            <path d="M58 2H70M64 2V22" />
+            <path d="M75 2V16A6 6 0 0 0 87 16V2" />
+            <path d="M92 2V22H102" />
+            <path d="M107 22L114 2L121 22M109.5 15H118.5" />
+            <path d="M126 22V2H132.5A5.5 5.5 0 0 1 132.5 13H126M132 13L138 22" />
+          </g>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Titular</p>
+    </div>
+  </footer>
+</body>
+</html>

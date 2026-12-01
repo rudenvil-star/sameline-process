@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desde — The plant leaves. The power stays.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..800&family=Work+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <style>
+    /* Home da direção C: só o que é desta prancha. */
+
+    .abre {
+      padding: var(--e-6) 0 var(--e-5);
+    }
+
+    .abre-grade {
+      display: grid;
+      grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+      gap: var(--e-4) var(--e-5);
+      align-items: end;
+    }
+
+    .abre h1 {
+      margin-top: var(--e-2);
+      font-family: var(--fonte-titulo);
+      font-size: var(--t-titulo);
+      font-weight: 340;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+
+    .abre h1 span {
+      display: block;
+      color: var(--acento);
+    }
+
+    .lede {
+      font-size: 1.1875rem;
+      line-height: 1.55;
+    }
+
+    .acoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e-3);
+      margin-top: var(--e-3);
+    }
+
+    .planta {
+      margin-top: var(--e-5);
+      padding: var(--e-3);
+      background: var(--fundo-painel);
+      border: 1px solid var(--charcoal);
+    }
+
+    .p-curva { fill: none; stroke: var(--stone); stroke-width: 1; opacity: 0.45; }
+    .p-rede { fill: none; stroke: var(--charcoal); stroke-width: 4; }
+    .p-poste { fill: none; stroke: var(--charcoal); stroke-width: 2; }
+    .p-lote { fill: none; stroke: var(--charcoal); stroke-width: 1.5; stroke-dasharray: 10 7; }
+    .p-fabrica { stroke: var(--stone); stroke-width: 1.5; stroke-dasharray: 4 4; }
+    .p-ramal { fill: none; stroke: var(--clay); stroke-width: 4; }
+    .p-sub { fill: var(--linen); stroke: var(--charcoal); stroke-width: 2; }
+    .p-galpao { fill: var(--clay); fill-opacity: 0.12; stroke: var(--clay); stroke-width: 4; }
+    .p-marco { fill: var(--charcoal); }
+    .p-num { fill: var(--sand); font-family: var(--fonte-texto); font-size: 22px; font-weight: 600; }
+
+    .planta figcaption {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: var(--e-3);
+      margin-top: var(--e-3);
+      padding-top: var(--e-2);
+      border-top: 1px solid var(--charcoal);
+      font-size: var(--t-legenda);
+      color: var(--texto-2);
+    }
+
+    .chave {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px var(--e-3);
+      color: var(--texto);
+    }
+
+    .chave b {
+      display: inline-grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      margin-right: var(--e-1);
+      border-radius: 50%;
+      background: var(--charcoal);
+      color: var(--sand);
+      font-size: 12px;
+    }
+
+    .numeros {
+      border-top: 1px solid var(--charcoal);
+      border-bottom: 1px solid var(--charcoal);
+    }
+
+    .numeros p.frase {
+      max-width: 30em;
+      margin-top: var(--e-3);
+      font-family: var(--fonte-titulo);
+      font-size: var(--t-g);
+      font-weight: 340;
+      line-height: 1.3;
+    }
+
+    .numeros strong {
+      font-weight: 600;
+      color: var(--acento);
+    }
+
+    .lados {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+      gap: var(--e-5);
+      margin-top: var(--e-5);
+    }
+
+    .lados .fio {
+      background: var(--charcoal);
+    }
+
+    .lado h3 {
+      font-family: var(--fonte-titulo);
+      font-size: var(--t-m);
+      font-weight: 600;
+    }
+
+    .lado .quem {
+      margin-top: 4px;
+      color: var(--texto-2);
+    }
+
+    .passos li {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr);
+      gap: var(--e-2);
+      margin-top: var(--e-3);
+    }
+
+    .passos .n {
+      font-family: var(--fonte-titulo);
+      font-size: 2rem;
+      font-weight: 400;
+      line-height: 1;
+      color: var(--acento);
+    }
+
+    .passos .nome {
+      font-family: var(--fonte-titulo);
+      font-size: 1.1875rem;
+      font-weight: 600;
+    }
+
+    .passos p + p {
+      margin-top: 4px;
+    }
+
+    .prova {
+      background: var(--fundo-painel);
+    }
+
+    .prova figure {
+      max-width: 52rem;
+    }
+
+    .prova blockquote {
+      margin-top: var(--e-3);
+      font-family: var(--fonte-titulo);
+      font-size: clamp(1.75rem, 3.6vw, 3rem);
+      font-weight: 340;
+      line-height: 1.2;
+      text-indent: -0.42em;
+    }
+
+    .prova figcaption {
+      margin-top: var(--e-3);
+      font-size: var(--t-pequeno);
+    }
+
+    .prova figcaption strong {
+      font-weight: 600;
+    }
+
+    @media (max-width: 860px) {
+      .abre {
+        padding-top: var(--e-4);
+      }
+
+      .abre-grade,
+      .lados,
+      .planta figcaption {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .lados .fio {
+        height: 1px;
+      }
+
+      .planta {
+        padding: var(--e-2);
+      }
+
+      .chave {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .prova blockquote {
+        text-indent: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 116 30" width="116" height="30" role="img" aria-label="Desde">
+          <g fill="none" stroke-width="3" stroke-linecap="round">
+            <path d="M2 7H22" stroke="currentColor" />
+            <path d="M8 7V12A6 6 0 0 0 14 18H15" stroke="#a9472a" />
+          </g>
+          <circle cx="19" cy="18" r="3.5" fill="#a9472a" />
+          <text x="31" y="24" font-size="26" fill="currentColor" style="font-family: var(--fonte-titulo); font-weight: 600">Desde</text>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li>Site Files</li>
+          <li>For plant owners</li>
+          <li>Investors</li>
+          <li>Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-promessa">
+      <div class="moldura">
+        <div class="abre-grade">
+          <div>
+            <p class="olho">Validated capacity</p>
+            <h1 id="h-promessa">The plant leaves. <span>The power stays.</span></h1>
+          </div>
+          <div>
+            <p class="lede">Years before a plant leaves town, Desde buys the high-voltage connection contract it would let lapse. On the agreed date, the same connection serves whoever needs tens of megawatts in the city. Today, that means the operators of inference data centers.</p>
+            <div class="acoes">
+              <span class="cta">See where the power is</span>
+              <span class="cta-2">Tell us about your plant</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="planta">
+          <svg viewBox="0 0 1000 440" role="img" aria-labelledby="planta-t planta-d">
+            <title id="planta-t">Site plan of a validated site</title>
+            <desc id="planta-d">A grid line runs along the top. A feeder drops to the substation inside the site. The sheds of the plant cover the parcel until handover; after it, the hall takes their place and draws power from the same substation.</desc>
+            <defs>
+              <pattern id="hachura" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <path d="M0 0V14" stroke="#6b6359" stroke-width="1.5" opacity="0.55" />
+              </pattern>
+            </defs>
+            <path class="p-curva" d="M0 150C160 120 300 180 480 150S820 110 1000 140" />
+            <path class="p-curva" d="M0 250C180 220 320 290 520 255S840 215 1000 245" />
+            <path class="p-curva" d="M0 350C200 325 360 385 560 350S860 320 1000 345" />
+            <path class="p-curva" d="M0 420C220 400 380 445 600 418S880 395 1000 412" />
+            <path class="p-rede" d="M0 48H1000" />
+            <path class="p-poste" d="M60 38V58M180 38V58M300 38V58M420 38V58M540 38V58M660 38V58M780 38V58M900 38V58" />
+            <rect class="p-lote" x="170" y="104" width="700" height="306" />
+            <rect class="p-fabrica" x="380" y="134" width="450" height="246" fill="url(#hachura)" />
+            <path class="p-ramal" d="M300 48V150" />
+            <rect class="p-sub" x="268" y="150" width="64" height="64" />
+            <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
+            <path class="p-ramal" d="M332 182H396V258H420" />
+            <rect class="p-galpao" x="420" y="186" width="340" height="150" />
+            <circle class="p-marco" cx="110" cy="48" r="18" />
+            <text class="p-num" x="110" y="56" text-anchor="middle">1</text>
+            <circle class="p-marco" cx="220" cy="182" r="18" />
+            <text class="p-num" x="220" y="190" text-anchor="middle">2</text>
+            <circle class="p-marco" cx="830" cy="134" r="18" />
+            <text class="p-num" x="830" y="142" text-anchor="middle">3</text>
+            <circle class="p-marco" cx="760" cy="336" r="18" />
+            <text class="p-num" x="760" y="344" text-anchor="middle">4</text>
+          </svg>
+          <figcaption>
+            <p>One site, before and after handover. The grid line, the feeder and the substation stay; the plant gives way to the hall.</p>
+            <ol class="chave">
+              <li><b>1</b>Grid line</li>
+              <li><b>2</b>Substation</li>
+              <li><b>3</b>Plant, until handover</li>
+              <li><b>4</b>Hall, after handover</li>
+            </ol>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao numeros" aria-labelledby="h-numeros">
+      <div class="moldura">
+        <h2 class="olho" id="h-numeros">At the end of 2035</h2>
+        <p class="frase">Since 2031, we have handed over <strong>22 sites</strong> and <strong>560 MW</strong>. Another <strong>16 sites</strong>, <strong>390 MW</strong>, are in Bridge Lease. We work in <strong>seven regions</strong>, with <strong>eight distribution utilities</strong> that have validated a transfer, and <strong>fourteen data center operators</strong> have bought from us.</p>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-lados">
+      <div class="moldura">
+        <p class="olho">How it works, from both sides</p>
+        <h2 id="h-lados">From the plant owner to the operator.</h2>
+        <div class="lados">
+          <div class="lado">
+            <h3>The plant owner</h3>
+            <p class="quem">Before the move, while the plant still runs.</p>
+            <ol class="passos">
+              <li><span class="n">1</span><div><p class="nome">Contract Check</p><p>The owner tells us the utility, the voltage, the demand, the contract term and when the plant plans to leave. An indicative offer arrives within ten business days.</p></div></li>
+              <li><span class="n">2</span><div><p class="nome">Pre-validation</p><p>Our engineers study the substation, the feeder and the fiber, and consult the utility. Six in ten sites we study are turned down here.</p></div></li>
+              <li><span class="n">3</span><div><p class="nome">Bridge Lease</p><p>We buy the property and the plant’s position in the contract, and lease them back. The plant keeps working and stays the holder, paying 9% a year on the price until it leaves.</p></div></li>
+              <li><span class="n">4</span><div><p class="nome">Exit</p><p>The plant names its exit date with 180 days’ notice, the same as for a demand reduction.</p></div></li>
+            </ol>
+          </div>
+          <div class="fio" aria-hidden="true"></div>
+          <div class="lado">
+            <h3>The operator</h3>
+            <p class="quem">From the first search to the finished hall.</p>
+            <ol class="passos">
+              <li><span class="n">1</span><div><p class="nome">Capacity Map</p><p>Validated megawatts in each metropolis, with the delivery date of every site.</p></div></li>
+              <li><span class="n">2</span><div><p class="nome">Site File</p><p>One site in full: contract, substation, land, fiber, validation status, timeline and price.</p></div></li>
+              <li><span class="n">3</span><div><p class="nome">Reservation</p><p>10% of the price holds the site, refunded if the utility rejects the load.</p></div></li>
+              <li><span class="n">4</span><div><p class="nome">Validation</p><p>We take the operator’s load profile to the utility. Once approved, the site is validated, and 40% more is paid.</p></div></li>
+              <li><span class="n">5</span><div><p class="nome">Handover</p><p>On the day the plant leaves, the utility changes the holder. The operator pays the last 50% and takes the land; within 90 days we clear the sheds and service the substation.</p></div></li>
+              <li><span class="n">6</span><div><p class="nome">The build</p><p>18 to 24 months of construction, with the connection already in the operator’s name.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao prova" aria-labelledby="h-prova">
+      <div class="moldura">
+        <figure>
+          <h2 class="olho" id="h-prova">From a buyer</h2>
+          <blockquote>
+            <p>“We built the hall in eighteen months. When it was done, the power was already there, under our name.”</p>
+          </blockquote>
+          <figcaption><strong>Renata Okubo</strong>, Director of Infrastructure, Carnaúba Compute</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 116 30" width="116" height="30" role="img" aria-label="Desde">
+          <g fill="none" stroke-width="3" stroke-linecap="round">
+            <path d="M2 7H22" stroke="currentColor" />
+            <path d="M8 7V12A6 6 0 0 0 14 18H15" stroke="#d9a441" />
+          </g>
+          <circle cx="19" cy="18" r="3.5" fill="#d9a441" />
+          <text x="31" y="24" font-size="26" fill="currentColor" style="font-family: var(--fonte-titulo); font-weight: 600">Desde</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Desde</p>
+    </div>
+  </footer>
+</body>
+</html>

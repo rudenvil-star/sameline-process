@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 28" width="112" height="28" role="img" aria-labelledby="titulo-b">
+  <title id="titulo-b">Porvir</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap");
+    text { font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-weight: 800; }
+  </style>
+  <!-- Símbolo: o mês da entrega, um quadrado cheio em cobre. -->
+  <rect x="0" y="5" width="20" height="20" fill="#e07b45" />
+  <!-- Logotipo: a palavra em caixa baixa, Archivo 800. -->
+  <text x="27" y="24" font-size="27" letter-spacing="-0.5" fill="#0f2b23">porvir</text>
+</svg>

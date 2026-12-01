@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fase 3 · Rodada 1 — três direções de identidade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,300..800&family=Source+Serif+4:opsz,wght@8..60,400..700&family=Work+Sans:wght@400;500;600&display=swap">
+  <style>
+    /* Página de estudo, interna: estilo neutro, para não favorecer nenhuma direção. */
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f4f2; color: #1b1b1b; font-family: "Segoe UI", system-ui, Helvetica, Arial, sans-serif; line-height: 1.5; }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; }
+    ul { padding: 0; list-style: none; }
+    .moldura { max-width: 1320px; margin: 0 auto; padding: 48px clamp(16px, 4vw, 48px); }
+    header p { max-width: 60em; margin-top: 12px; color: #4a4a4a; }
+    h1 { font-size: 1.75rem; }
+    .grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+    .dir { display: flex; flex-direction: column; background: #fff; border: 1px solid #d6d6d2; }
+    .amostra { padding: 28px 24px; min-height: 200px; }
+    .amostra .letra { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+    .amostra .nome { margin-top: 12px; font-size: 2.75rem; line-height: 1; }
+    .amostra .slogan { margin-top: 16px; font-size: 1.25rem; line-height: 1.25; }
+    .a .amostra { background: #0e1620; color: #ece6d9; }
+    .a .letra { color: #93a0af; font-family: "DM Mono", Consolas, monospace; }
+    .a .nome { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+    .a .slogan { font-family: "Source Serif 4", Georgia, serif; color: #d08a4e; }
+    .b .amostra { background: #fbfaf7; color: #121212; border-bottom: 1px solid #d6d6d2; }
+    .b .letra { color: #5c5f66; font-family: "Archivo", Arial, sans-serif; }
+    .b .nome { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-stretch: 125%; font-variation-settings: "wdth" 125; letter-spacing: -0.03em; }
+    .b .slogan { font-family: "Archivo", Arial, sans-serif; font-weight: 700; }
+    .b .nome::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.15em; background: #ff5a1f; }
+    .c .amostra { background: #f1e9dc; color: #26221e; }
+    .c .letra { color: #a9472a; font-family: "Work Sans", Arial, sans-serif; }
+    .c .nome { font-family: "Fraunces", Georgia, serif; font-weight: 600; }
+    .c .slogan { font-family: "Fraunces", Georgia, serif; font-weight: 340; color: #a9472a; }
+    .corpo { display: flex; flex-direction: column; gap: 16px; padding: 24px; flex: 1; }
+    .corpo h3 { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: #5a5a5a; }
+    .corpo p, .corpo li { font-size: 0.9375rem; }
+    .paleta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 6px; }
+    .paleta li { font-size: 0.8125rem; line-height: 1.3; }
+    .paleta i { display: block; height: 36px; margin-bottom: 4px; border: 1px solid rgba(0, 0, 0, 0.15); }
+    .abrir { display: inline-block; margin-top: auto; padding: 12px 16px; background: #1b1b1b; color: #fff; font-weight: 600; text-decoration: none; text-align: center; }
+    .abrir:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }
+    .reserva { margin-top: 40px; padding: 24px; background: #fff; border: 1px solid #d6d6d2; }
+    .reserva h2 { font-size: 1.125rem; }
+    .reserva ul { margin-top: 12px; display: grid; gap: 6px; }
+    @media (max-width: 960px) { .grade { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="moldura">
+    <header>
+      <h1>Fase 3 · Rodada 1 — três direções de identidade</h1>
+      <p>A mesma Home em três identidades, para comparar identidade e não conteúdo: os fatos e os blocos são os mesmos, e mudam o conceito, o nome, a marca, a paleta, o tipo, a voz e a composição. Abra cada piloto pelo botão. O detalhe — contraste, conferência dos nomes e recomendação — está no README da rodada.</p>
+    </header>
+
+    <div class="grade">
+      <article class="dir a">
+        <div class="amostra">
+          <p class="letra">Direção A · o registro</p>
+          <h2 class="nome">Titular</h2>
+          <p class="slogan">Same demand. New holder.</p>
+        </div>
+        <div class="corpo">
+          <div><h3>Conceito</h3><p>A empresa como registro e investidora de infraestrutura: guarda o direito à rede entre um dono e o próximo. Para a banca, diz que a vantagem é jurídica e lastreada em ativo, e que a empresa se financia em escala.</p></div>
+          <div><h3>Nome</h3><p>Em português e em inglês, quem detém o título: a promessa é a mesma demanda com outro titular. Risco: em inglês, "titular" também quer dizer "só no nome".</p></div>
+          <div><h3>Paleta</h3>
+            <ul class="paleta">
+              <li><i style="background:#0e1620"></i>Ink · fundo</li>
+              <li><i style="background:#16212d"></i>Vault · painel</li>
+              <li><i style="background:#2a3747"></i>Rule · fios</li>
+              <li><i style="background:#ece6d9"></i>Paper · texto</li>
+              <li><i style="background:#93a0af"></i>Slate · texto 2</li>
+              <li><i style="background:#d08a4e"></i>Copper · acento</li>
+            </ul>
+          </div>
+          <div><h3>Tipo e composição</h3><p>Source Serif 4 e DM Mono. Escura e densa: tabela de registro, códigos de passo, diagrama unifilar.</p></div>
+          <a class="abrir" href="a/index.html">Abrir a piloto A</a>
+        </div>
+      </article>
+
+      <article class="dir b">
+        <div class="amostra">
+          <p class="letra">Direção B · a data</p>
+          <h2 class="nome">antes</h2>
+          <p class="slogan">Your power has a date.</p>
+        </div>
+        <div class="corpo">
+          <div><h3>Conceito</h3><p>A empresa como plataforma que vende tempo: cada sítio é uma data. Para a banca, põe a proposta de valor — meses a menos até a energia — no centro, e se lê como produto que escala.</p></div>
+          <div><h3>Nome</h3><p>"Antes", em português: a energia chega antes de o galpão ficar pronto. Em inglês, lembra "ante", a aposta que abre a mesa.</p></div>
+          <div><h3>Paleta</h3>
+            <ul class="paleta">
+              <li><i style="background:#fbfaf7"></i>Day · fundo</li>
+              <li><i style="background:#ece9e2"></i>Mist · painel</li>
+              <li><i style="background:#5c5f66"></i>Graphite · texto 2</li>
+              <li><i style="background:#121212"></i>Night · texto e faixa</li>
+              <li><i style="background:#a3a6ad"></i>Fog · texto 2 no escuro</li>
+              <li><i style="background:#ff5a1f"></i>Signal · a data</li>
+            </ul>
+          </div>
+          <div><h3>Tipo e composição</h3><p>Archivo, uma família, com a largura fazendo a hierarquia. Clara e esparsa: título gigante, linha de meses, duas pistas que se encontram na mesma data.</p></div>
+          <a class="abrir" href="b/index.html">Abrir a piloto B</a>
+        </div>
+      </article>
+
+      <article class="dir c">
+        <div class="amostra">
+          <p class="letra">Direção C · o lugar</p>
+          <h2 class="nome">Desde</h2>
+          <p class="slogan">The plant leaves. The power stays.</p>
+        </div>
+        <div class="corpo">
+          <div><h3>Conceito</h3><p>A empresa como operadora de lugares: a fábrica sai, a linha fica, e a cidade ganha o galpão. Para a banca, mostra conhecimento local em sete regiões, difícil de copiar de São Paulo, e dá rosto a uma arbitragem jurídica.</p></div>
+          <div><h3>Nome</h3><p>"Desde", como nas fachadas das fábricas antigas: a conexão está viva desde a fábrica e continua depois dela.</p></div>
+          <div><h3>Paleta</h3>
+            <ul class="paleta">
+              <li><i style="background:#f1e9dc"></i>Sand · fundo</li>
+              <li><i style="background:#faf6ef"></i>Linen · painel</li>
+              <li><i style="background:#26221e"></i>Charcoal · texto e faixa</li>
+              <li><i style="background:#6b6359"></i>Stone · texto 2</li>
+              <li><i style="background:#a9472a"></i>Clay · acento</li>
+              <li><i style="background:#d9a441"></i>Ochre · acento no escuro</li>
+            </ul>
+          </div>
+          <div><h3>Tipo e composição</h3><p>Fraunces e Work Sans. Editorial e quente: planta de situação do sítio, números numa frase, dois lados em colunas de revista.</p></div>
+          <a class="abrir" href="c/index.html">Abrir a piloto C</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="reserva" aria-labelledby="h-reserva">
+      <h2 id="h-reserva">Nomes de reserva, conferidos</h2>
+      <ul>
+        <li><strong>Cede</strong> — de "cessão de posição contratual", a figura jurídica da troca. Em inglês, "ceder" tem tom de rendição.</li>
+        <li><strong>Cedo</strong> — "early": a energia chega cedo. Fica a uma letra de uma Cedro Energias Renováveis.</li>
+        <li><strong>Sucessor</strong> — quem herda a conexão. Num site em inglês, parece erro de digitação de "successor".</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

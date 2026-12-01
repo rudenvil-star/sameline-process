@@ -11,14 +11,14 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 0    | Base          | sex 27                | concluída         |
 | 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
 | 2    | Cânone        | dom 29                | concluída         |
-| 3    | Identidade    | seg 30                | a fazer           |
+| 3    | Identidade    | seg 30                | concluída         |
 | 4    | Pranchas      | ter 1 – qua 2         | a fazer           |
 | 5    | Publicação    | qui 3                 | a fazer           |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
 
-**Próxima ação:** o proprietário autoriza o commit que fecha a Fase 2. Depois,
-a Fase 3: escrever e executar o prompt de identidade, com o nome definitivo em
-inglês, que não pode ser Religa, a marca e a prancha-piloto.
+**Próxima ação:** escrever o prompt da primeira prancha da Fase 4, o
+`map.html`. A Fase 3 fechou em 01/12/2026, um dia atrasada, com a piloto
+`pranchas/index.html` aprovada pelo proprietário.
 
 ## Fase 0 — Base
 
@@ -48,8 +48,11 @@ O workspace que não depende da ideia: regras, templates, diário e captura.
 
 ## Fase 3 — Identidade
 
-- Entrega: nome e marca, paleta, tipografia, voz; `pranchas/GUIA.md`,
-  `pranchas/base.css`; uma prancha-piloto.
+- Entrega, em rodadas, pelo prompt `fase-3-identidade/01-direcoes.md`: cada
+  rodada traz pelo menos três alternativas — nome e marca, paleta,
+  tipografia, voz e a prancha-piloto em cada uma —, e o proprietário itera até
+  escolher. Depois, o prompt 02 transforma a escolhida em `pranchas/GUIA.md`,
+  `pranchas/base.css` e a piloto `index.html`, e leva o nome ao cânone.
 - Saída: a prancha-piloto aprovada pelo proprietário. Ela trava o estilo das
   demais.
 
@@ -121,3 +124,5 @@ diário, na data indicada.
 | 2026-11-29 | Modelo de negócio: venda do sítio validado, a preço por kW; o preço e o tamanho do portfólio estão em `EMPRESA.md`            | decidida |
 | 2026-11-29 | Formato: o site da empresa em 2035; a lista de pranchas e a piloto `index.html` estão na Fase 4 › Formato e lista de pranchas | decidida |
 | 2026-11-30 | Nome: o definitivo não pode ser Religa, que já nomeia um serviço ligado a energia elétrica (`EMPRESA.md` › Nome e marca)      | decidida |
+| 2026-12-01 | Nome Sameline e slogan "Your power has a date.", no cânone; endereço `sameline.pages.dev` (`EMPRESA.md` › Nome e marca)      | decidida |
+| 2026-12-01 | Identidade: a versão B da rodada 4 da Fase 3, composição de B com a paleta de C e topo escuro (`pranchas/GUIA.md`)           | decidida |

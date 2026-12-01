@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fase 3 · Rodada 2 — três versões da mistura B + planta de C, em verde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+  <style>
+    /* Página de estudo, interna: estilo neutro, para não favorecer nenhuma versão. */
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f4f2; color: #1b1b1b; font-family: "Segoe UI", system-ui, Helvetica, Arial, sans-serif; line-height: 1.5; }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; }
+    ul { padding: 0; list-style: none; }
+    .moldura { max-width: 1320px; margin: 0 auto; padding: 48px clamp(16px, 4vw, 48px); }
+    header p { max-width: 62em; margin-top: 12px; color: #4a4a4a; }
+    header p + p { margin-top: 8px; }
+    h1 { font-size: 1.75rem; }
+    .grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+    .dir { display: flex; flex-direction: column; background: #fff; border: 1px solid #d6d6d2; }
+    .amostra { padding: 28px 24px; min-height: 200px; font-family: "Archivo", Arial, sans-serif; }
+    .amostra .letra { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+    .amostra .nome { margin-top: 12px; font-size: 2.5rem; line-height: 1; font-weight: 800; font-stretch: 125%; font-variation-settings: "wdth" 125; letter-spacing: -0.03em; }
+    .amostra .nome::before { content: ""; display: inline-block; width: 0.5em; height: 0.5em; margin-right: 0.18em; }
+    .amostra .slogan { margin-top: 16px; font-size: 1.25rem; line-height: 1.25; font-weight: 700; }
+    .a .amostra { background: #f7f6f1; color: #111a16; border-bottom: 1px solid #d6d6d2; }
+    .a .letra { color: #56635c; }
+    .a .nome::before { background: #ff5a1f; }
+    .a .faixa { background: #2e5a4c; }
+    .b .amostra { background: #e2ece5; color: #0f2b23; }
+    .b .letra { color: #4a5e55; }
+    .b .nome::before { background: #e07b45; }
+    .b .faixa { background: #0f2b23; }
+    .c .amostra { background: #0b2a20; color: #f2f4ee; }
+    .c .letra { color: #dce6da; }
+    .c .nome::before { background: #c6e06a; }
+    .c .slogan span { color: #c6e06a; }
+    .c .faixa { background: #dce6da; }
+    .faixa { height: 10px; }
+    .corpo { display: flex; flex-direction: column; gap: 16px; padding: 24px; flex: 1; }
+    .corpo h3 { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: #5a5a5a; }
+    .corpo p, .corpo li { font-size: 0.9375rem; }
+    .paleta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 6px; }
+    .paleta li { font-size: 0.8125rem; line-height: 1.3; }
+    .paleta i { display: block; height: 36px; margin-bottom: 4px; border: 1px solid rgba(0, 0, 0, 0.15); }
+    .abrir { display: inline-block; margin-top: auto; padding: 12px 16px; background: #1b1b1b; color: #fff; font-weight: 600; text-decoration: none; text-align: center; }
+    .abrir:focus-visible, .ref a:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }
+    .caixa { margin-top: 40px; padding: 24px; background: #fff; border: 1px solid #d6d6d2; }
+    .caixa h2 { font-size: 1.125rem; }
+    .caixa ul { margin-top: 12px; display: grid; gap: 6px; }
+    .caixa p { margin-top: 8px; max-width: 62em; }
+    .ref a { color: #1b1b1b; font-weight: 600; }
+    @media (max-width: 960px) { .grade { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="moldura">
+    <header>
+      <h1>Fase 3 · Rodada 2 — a mistura B + planta de C, em verde</h1>
+      <p>O retorno da rodada 1: B é a melhor, o diagrama de C é bom, nenhum dos três nomes serviu, e vale tentar paletas esverdeadas. As três versões guardam o que foi aprovado em B — Archivo, título gigante, a faixa dos números e as duas pistas que se encontram na mesma data — e variam no nome, na paleta verde e no lugar da planta de situação.</p>
+      <p>Da A para a C, o verde cresce: a A usa o verde como estrutura e mantém o laranja de B como a data; a C é toda verde. O detalhe — contraste, conferência dos nomes e recomendação — está no README da rodada.</p>
+    </header>
+
+    <div class="grade">
+      <article class="dir a">
+        <div class="amostra">
+          <p class="letra">Versão A · verde-máquina</p>
+          <h2 class="nome">sameline</h2>
+          <p class="slogan">Same line. New name. Set date.</p>
+        </div>
+        <div class="faixa" aria-hidden="true"></div>
+        <div class="corpo">
+          <div><h3>Conceito</h3><p>A mesma linha, com outro nome nela, numa data marcada: o lugar e a data numa frase. A planta vem logo abaixo do título, com a linha de meses como a régua do tempo do mesmo sítio.</p></div>
+          <div><h3>Nome</h3><p>Em inglês, "same line": a linha da rede não muda, muda o titular. Composto, se lê em português sem tropeço.</p></div>
+          <div><h3>Paleta</h3>
+            <ul class="paleta">
+              <li><i style="background:#f7f6f1"></i>Paper · fundo</li>
+              <li><i style="background:#e2e7df"></i>Haze · painel</li>
+              <li><i style="background:#56635c"></i>Moss · texto 2</li>
+              <li><i style="background:#111a16"></i>Ink · texto e rodapé</li>
+              <li><i style="background:#2e5a4c"></i>Machine · faixa e galpão</li>
+              <li><i style="background:#ff5a1f"></i>Signal · a data</li>
+            </ul>
+          </div>
+          <div><h3>O verde</h3><p>O verde-máquina das fábricas antigas: a cor da fábrica que sai fica na marca de quem chega.</p></div>
+          <a class="abrir" href="a/index.html">Abrir a piloto A</a>
+        </div>
+      </article>
+
+      <article class="dir b">
+        <div class="amostra">
+          <p class="letra">Versão B · verdete</p>
+          <h2 class="nome">porvir</h2>
+          <p class="slogan">Your power has a date.</p>
+        </div>
+        <div class="faixa" aria-hidden="true"></div>
+        <div class="corpo">
+          <div><h3>Conceito</h3><p>A B da rodada 1, quase intacta: o título e a linha de meses no topo. A planta entra em "como funciona", como o lugar onde as duas pistas se encontram.</p></div>
+          <div><h3>Nome</h3><p>"Porvir", em português, é o tempo que vem. Se lê em inglês como "por-veer". Ressalva: porvir.org é um portal de educação conhecido no Brasil.</p></div>
+          <div><h3>Paleta</h3>
+            <ul class="paleta">
+              <li><i style="background:#e2ece5"></i>Verdigris · fundo</li>
+              <li><i style="background:#f4f8f5"></i>Frost · painel</li>
+              <li><i style="background:#bcd3c5"></i>Celadon · meses de antes</li>
+              <li><i style="background:#4a5e55"></i>Sage · texto 2</li>
+              <li><i style="background:#0f2b23"></i>Pine · texto e faixa</li>
+              <li><i style="background:#e07b45"></i>Copper · a data</li>
+            </ul>
+          </div>
+          <div><h3>O verde</h3><p>O verdete do cobre velho: a conexão é cobre antigo que ainda conduz, e o cobre vivo marca a data.</p></div>
+          <a class="abrir" href="b/index.html">Abrir a piloto B</a>
+        </div>
+      </article>
+
+      <article class="dir c">
+        <div class="amostra">
+          <p class="letra">Versão C · pinho e lima</p>
+          <h2 class="nome">comuta</h2>
+          <p class="slogan">Switch the holder. <span>Keep the power.</span></p>
+        </div>
+        <div class="faixa" aria-hidden="true"></div>
+        <div class="corpo">
+          <div><h3>Conceito</h3><p>A troca como gesto: o topo escuro mostra a planta duas vezes, antes e depois da troca de titular, com o quadrado da data entre elas.</p></div>
+          <div><h3>Nome</h3><p>"Comuta", de comutar: trocar o circuito, na elétrica, e trocar uma coisa por outra, como o inglês "commute". Existe nas duas línguas.</p></div>
+          <div><h3>Paleta</h3>
+            <ul class="paleta">
+              <li><i style="background:#f2f4ee"></i>Bone · fundo</li>
+              <li><i style="background:#dce6da"></i>Fern · painel</li>
+              <li><i style="background:#3d5c50"></i>Spruce · texto 2</li>
+              <li><i style="background:#0b2a20"></i>Pine · topo e texto</li>
+              <li><i style="background:#173d30"></i>Forest · painel no escuro</li>
+              <li><i style="background:#c6e06a"></i>Lime · a data, só no escuro</li>
+            </ul>
+          </div>
+          <div><h3>O verde</h3><p>Toda verde. A lima é a data e só aparece sobre o pinho; no claro, a data é um cartão escuro.</p></div>
+          <a class="abrir" href="c/index.html">Abrir a piloto C</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="caixa ref" aria-labelledby="h-ref">
+      <h2 id="h-ref">Referência</h2>
+      <p>A <a href="../rodada-1/b/index.html">direção B da rodada 1</a>, na paleta neutra original, para comparar com as versões em verde.</p>
+    </section>
+
+    <section class="caixa" aria-labelledby="h-reserva">
+      <h2 id="h-reserva">Nomes de reserva, conferidos</h2>
+      <ul>
+        <li><strong>Samewire</strong> — irmão de Sameline: "o mesmo fio". Nada no setor.</li>
+        <li><strong>Permuta</strong> — troca, nas duas línguas. Ressalva: no Brasil, "permuta" é termo corrente do mercado imobiliário, e o nome se confunde com ele.</li>
+        <li><strong>Verdete</strong> — a pátina verde do cobre, casa com a versão B. Ressalva: é também o nome de uma rocha usada em fertilizante, em Minas Gerais.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,226 @@
+/* Direção A — Titular: o registro.
+   Tokens e moldura, no formato que vira pranchas/base.css.
+   Cada prancha declara só o que é dela. */
+
+:root {
+  /* Cor: nome da cor */
+  --ink: #0e1620;
+  --vault: #16212d;
+  --rule: #2a3747;
+  --paper: #ece6d9;
+  --slate: #93a0af;
+  --copper: #d08a4e;
+
+  /* Cor: papel */
+  --fundo: var(--ink);
+  --fundo-painel: var(--vault);
+  --linha: var(--rule);
+  --texto: var(--paper);
+  --texto-2: var(--slate);
+  --acento: var(--copper);
+
+  /* Tipo: serifa para a voz, mono para o registro */
+  --fonte-texto: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --fonte-mono: "DM Mono", Consolas, "Courier New", monospace;
+  --t-rotulo: 0.75rem;
+  --t-pequeno: 0.875rem;
+  --t-corpo: 1.0625rem;
+  --t-m: 1.375rem;
+  --t-g: 2rem;
+  --t-titulo: clamp(2.5rem, 5vw, 4rem);
+  --entrelinha: 1.5;
+
+  /* Espaço: base 4 px */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 32px;
+  --e-7: 48px;
+  --e-8: 72px;
+  --largura: 1280px;
+  --margem: clamp(20px, 4vw, 56px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte-texto);
+  font-size: var(--t-corpo);
+  line-height: var(--entrelinha);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+blockquote,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Moldura */
+
+.moldura {
+  width: 100%;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 0 var(--margem);
+}
+
+.rotulo {
+  font-family: var(--fonte-mono);
+  font-size: var(--t-rotulo);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+
+.topo {
+  border-bottom: 1px solid var(--linha);
+}
+
+.topo .moldura {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-5);
+  min-height: 64px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  color: var(--texto);
+}
+
+.marca svg {
+  height: 24px;
+  width: auto;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2) var(--e-5);
+  font-family: var(--fonte-mono);
+  font-size: var(--t-rotulo);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+
+.cta {
+  display: inline-block;
+  padding: var(--e-3) var(--e-5);
+  background: var(--acento);
+  color: var(--ink);
+  font-family: var(--fonte-mono);
+  font-size: var(--t-pequeno);
+  letter-spacing: 0.04em;
+}
+
+.cta-2 {
+  display: inline-block;
+  padding: var(--e-3) 0;
+  border-bottom: 1px solid var(--acento);
+  color: var(--texto);
+  font-family: var(--fonte-mono);
+  font-size: var(--t-pequeno);
+  letter-spacing: 0.04em;
+}
+
+.secao {
+  padding: var(--e-8) 0;
+  border-bottom: 1px solid var(--linha);
+}
+
+.secao-cabeca {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: var(--e-5);
+  margin-bottom: var(--e-7);
+}
+
+.secao-cabeca h2 {
+  font-size: var(--t-g);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.rodape {
+  padding: var(--e-7) 0;
+  font-family: var(--fonte-mono);
+  font-size: var(--t-rotulo);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+
+.rodape .moldura {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) repeat(3, minmax(0, 3fr));
+  gap: var(--e-5);
+  align-items: start;
+}
+
+.rodape dt {
+  margin-bottom: var(--e-1);
+}
+
+.rodape dd {
+  color: var(--texto);
+}
+
+@media (max-width: 860px) {
+  .topo .moldura {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: var(--e-4);
+    padding-bottom: var(--e-4);
+  }
+
+  .secao {
+    padding: var(--e-7) 0;
+  }
+
+  .secao-cabeca,
+  .rodape .moldura {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

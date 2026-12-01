@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 24" width="140" height="24" role="img" aria-labelledby="titulo-a">
+  <title id="titulo-a">Titular</title>
+  <!-- Símbolo: a barra da rede, a derivação e o disjuntor, em notação de diagrama unifilar. -->
+  <g fill="none" stroke="currentColor" stroke-width="3">
+    <path d="M2 4.5H22" />
+    <path d="M12 6V10.5M12 17.5V22" />
+  </g>
+  <rect x="8" y="10" width="8" height="8" fill="none" stroke="#d08a4e" stroke-width="2.5" />
+  <!-- Logotipo: letra técnica de desenho de engenharia, traço único. -->
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M36 2H48M42 2V22" />
+    <path d="M53 2V22" />
+    <path d="M58 2H70M64 2V22" />
+    <path d="M75 2V16A6 6 0 0 0 87 16V2" />
+    <path d="M92 2V22H102" />
+    <path d="M107 22L114 2L121 22M109.5 15H118.5" />
+    <path d="M126 22V2H132.5A5.5 5.5 0 0 1 132.5 13H126M132 13L138 22" />
+  </g>
+</svg>

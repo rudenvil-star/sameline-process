@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 30" width="116" height="30" role="img" aria-labelledby="titulo-c">
+  <title id="titulo-c">Desde</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..800&amp;display=swap");
+    text { font-family: "Fraunces", "Iowan Old Style", Georgia, serif; font-weight: 600; }
+  </style>
+  <!-- Símbolo: a linha da rede, o ramal que desce até o sítio e o sítio, um ponto. -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M2 7H22" stroke="currentColor" />
+    <path d="M8 7V12A6 6 0 0 0 14 18H15" stroke="#a9472a" />
+  </g>
+  <circle cx="19" cy="18" r="3.5" fill="#a9472a" />
+  <!-- Logotipo: Fraunces 600. -->
+  <text x="31" y="24" font-size="26" fill="currentColor">Desde</text>
+</svg>

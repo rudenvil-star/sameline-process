@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sameline — Your power has a date.</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* Home: só o que é desta prancha. */
+
+    .abre-pe {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-5);
+      align-items: end;
+      margin-top: var(--e-6);
+    }
+
+    .lede {
+      max-width: 30em;
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    .acoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e-2);
+      justify-content: flex-end;
+    }
+
+    .cabeca-pistas {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: end;
+      gap: var(--e-3);
+    }
+
+    .cabeca-pistas p {
+      max-width: 26em;
+      color: var(--texto-2);
+    }
+
+    .sitio {
+      margin-top: var(--e-5);
+    }
+
+    .pista {
+      margin-top: var(--e-5);
+    }
+
+    .pista h3 {
+      margin-bottom: var(--e-2);
+      font-size: var(--t-m);
+      font-weight: 700;
+    }
+
+    /* Na jornada do vendedor, o Bridge Lease ocupa os anos de espera. */
+    .vendedor .bridge {
+      grid-column: 3 / span 2;
+    }
+
+    .vendedor .data {
+      grid-column: 5;
+    }
+
+    @media (max-width: 860px) {
+      .abre-pe {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .acoes {
+        justify-content: flex-start;
+      }
+
+      .vendedor .bridge,
+      .vendedor .data {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li>Site Files</li>
+          <li>For plant owners</li>
+          <li>Investors</li>
+          <li>Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-promessa">
+      <div class="moldura">
+        <p class="olho">Validated capacity</p>
+        <h1 class="largo" id="h-promessa">Your power<br>has a date<span class="quadro" aria-hidden="true"></span></h1>
+        <div class="abre-pe">
+          <p class="lede">Years before a plant leaves, we buy the high-voltage connection contract it would let lapse. Then we deliver it to you, validated, on the date we set: tens of megawatts in a metropolis, for the inference data center you are building.</p>
+          <div class="acoes">
+            <span class="cta">Find a site by date</span>
+            <span class="cta-2">Check your contract</span>
+          </div>
+        </div>
+        <div class="linha-do-tempo" aria-hidden="true">
+          <p class="marcador">Handover</p>
+          <div class="meses">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i class="data"></i>
+            <i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i>
+          </div>
+          <p class="legenda"><span>Before: the plant runs, under Bridge Lease</span><span>After: you build, with the power in your name</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao escuro" aria-labelledby="h-numeros">
+      <div class="moldura">
+        <p class="olho">At the end of 2035</p>
+        <h2 id="h-numeros">Where we stand.</h2>
+        <div class="numeros">
+          <div>
+            <span class="grande largo">560 MW</span>
+            <p>delivered across 22 sites since 2031</p>
+          </div>
+          <div>
+            <span class="grande largo">390 MW</span>
+            <p>in Bridge Lease across 16 sites</p>
+          </div>
+        </div>
+        <ul class="miudos">
+          <li><strong class="largo">7</strong><span>regions</span></li>
+          <li><strong class="largo">8</strong><span>distribution utilities with a validated transfer</span></li>
+          <li><strong class="largo">14</strong><span>data center operators as buyers</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-lados">
+      <div class="moldura">
+        <div class="cabeca-pistas">
+          <div>
+            <p class="olho">How it works</p>
+            <h2 id="h-lados">Two sides. One date.</h2>
+          </div>
+          <p>The plant leaves and you take over on the same day, on the same site. Everything else is planned around it.</p>
+        </div>
+
+        <figure class="sitio">
+          <div class="recorte">
+            <svg viewBox="0 0 1000 440" role="img" aria-labelledby="planta-t planta-d">
+              <title id="planta-t">Site plan of a validated site</title>
+              <desc id="planta-d">A grid line runs along the top. A feeder drops to the substation inside the site. The sheds of the plant cover the parcel until handover; after it, the hall takes their place and draws power from the same substation.</desc>
+              <defs>
+                <pattern id="hachura" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                  <path class="p-hachura" d="M0 0V14" />
+                </pattern>
+              </defs>
+              <path class="p-curva" d="M0 150C160 120 300 180 480 150S820 110 1000 140" />
+              <path class="p-curva" d="M0 250C180 220 320 290 520 255S840 215 1000 245" />
+              <path class="p-curva" d="M0 350C200 325 360 385 560 350S860 320 1000 345" />
+              <path class="p-curva" d="M0 420C220 400 380 445 600 418S880 395 1000 412" />
+              <path class="p-rede" d="M0 48H1000" />
+              <path class="p-poste" d="M60 36V60M180 36V60M300 36V60M420 36V60M540 36V60M660 36V60M780 36V60M900 36V60" />
+              <rect class="p-lote" x="170" y="104" width="700" height="306" />
+              <rect class="p-fabrica" x="380" y="134" width="450" height="246" fill="url(#hachura)" />
+              <path class="p-ramal" d="M300 51V150" />
+              <rect class="p-sub" x="268" y="150" width="64" height="64" />
+              <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
+              <path class="p-ramal" d="M332 182H396V258H420" />
+              <rect class="p-galpao" x="420" y="186" width="340" height="150" />
+              <circle class="p-marco" cx="200" cy="48" r="24" />
+              <text class="p-num" x="200" y="59" text-anchor="middle">1</text>
+              <circle class="p-marco" cx="356" cy="104" r="24" />
+              <text class="p-num" x="356" y="115" text-anchor="middle">2</text>
+              <circle class="p-marco" cx="220" cy="182" r="24" />
+              <text class="p-num" x="220" y="193" text-anchor="middle">3</text>
+              <circle class="p-marco" cx="830" cy="134" r="24" />
+              <text class="p-num" x="830" y="145" text-anchor="middle">4</text>
+              <circle class="p-marco" cx="760" cy="336" r="24" />
+              <text class="p-num" x="760" y="347" text-anchor="middle">5</text>
+            </svg>
+          </div>
+          <figcaption>
+            <p>Where the two sides meet: one site, before and after handover. The grid line, the feeder and the substation stay; the plant gives way to the hall.</p>
+            <ol class="chave">
+              <li><b>1</b>Grid line</li>
+              <li><b>2</b>Feeder, the connection that changes holder</li>
+              <li><b>3</b>Substation</li>
+              <li><b>4</b>Plant, until handover</li>
+              <li><b>5</b>Hall, after handover</li>
+            </ol>
+          </figcaption>
+        </figure>
+
+        <div class="pista">
+          <h3>If you own the plant</h3>
+          <ol class="paradas vendedor">
+            <li><span class="n">01</span><span class="nome">Contract Check</span>Tell us your utility, voltage, demand, contract term and when you plan to leave. You get an indicative offer in ten business days.</li>
+            <li><span class="n">02</span><span class="nome">Pre-validation</span>Our engineers study the substation, the feeder and the fiber, and consult the utility. Six in ten sites stop here.</li>
+            <li class="bridge"><span class="n">03</span><span class="nome">Bridge Lease</span>We buy the property and your place in the contract, then lease them back. You keep running, keep the contract in your name, and pay 9% a year on the price until you leave.</li>
+            <li class="data"><span class="n">04</span><span class="nome">Exit</span>Give us 180 days’ notice of your exit date, the same notice a demand reduction takes.</li>
+          </ol>
+        </div>
+
+        <div class="pista">
+          <h3>If you run the data center</h3>
+          <ol class="paradas comprador">
+            <li><span class="n">01</span><span class="nome">Capacity Map</span>See validated megawatts by metropolis, with a delivery date on every site.</li>
+            <li><span class="n">02</span><span class="nome">Site File</span>Open the contract, substation, land, fiber, validation status, timeline and price.</li>
+            <li><span class="n">03</span><span class="nome">Reservation</span>Pay 10% of the price. It comes back if the utility rejects your load.</li>
+            <li><span class="n">04</span><span class="nome">Validation</span>We take your load profile to the utility. Once approved, the site is validated and you pay 40% more.</li>
+            <li class="data"><span class="n">05</span><span class="nome">Handover</span>On the exit day, the utility switches the holder to you. You pay the last 50% and get the land; we clear the sheds and service the substation within 90 days.</li>
+            <li><span class="n">06</span><span class="nome">The build</span>Build in 18 to 24 months, with the connection already in your name.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" aria-label="A buyer">
+      <div class="moldura">
+        <figure class="citacao">
+          <span class="quadro" aria-hidden="true"></span>
+          <blockquote>
+            <p>“We built the hall in eighteen months. When it was done, the power was already there, under our name.”</p>
+          </blockquote>
+          <figcaption><strong>Renata Okubo</strong>, Director of Infrastructure, Carnaúba Compute</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Sameline</p>
+    </div>
+  </footer>
+</body>
+</html>

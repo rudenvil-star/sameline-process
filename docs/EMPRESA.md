@@ -11,7 +11,9 @@ tamanho do portfólio, em Números de 2035. Corrigido em 30/11/2026 pelo prompt
 `fase-2-canone/03-banca.md`, com os erros que as duas bancas acharam e o
 agente principal conferiu (`evidencias/fase-2/03-sintese.md`), e com as
 cinco decisões dessa rodada, aceitas pelo proprietário na mesma data: o ativo
-quando a troca falha, o financiamento, a demanda, o dado e o nome.
+quando a troca falha, o financiamento, a demanda, o dado e o nome. O nome
+definitivo, Sameline, e o slogan entraram em 01/12/2026 pelo prompt
+`fase-3-identidade/02-identidade.md`, com a escolha do proprietário.
 
 **Convenções:**
 
@@ -27,20 +29,29 @@ quando a troca falha, o financiamento, a demanda, o dado e o nome.
 
 ## Em uma frase
 
-A Religa compra, anos antes de a fábrica sair, o contrato de conexão em alta
+A Sameline compra, anos antes de a fábrica sair, o contrato de conexão em alta
 tensão que ela deixaria caducar, e o entrega validado, na data marcada, a
 quem precisa de dezenas de megawatts numa metrópole — em 2035, operadores de
 data centers de inferência.
 
 ## Nome e marca
 
-- **Religa**, provisório: de "religar", ligar de novo à rede o que ia ser
-  desligado.
-- O nome definitivo não pode ser Religa: o nome já é de um serviço de
-  indenização por problemas com energia elétrica, o religa.me.
-- O nome definitivo, em inglês, o domínio e o slogan saem na Fase 3
-  (`ROADMAP.md` › Decisões, 29/11/2026). O endereço será `<nome>.pages.dev`.
+- **Sameline**, definitivo desde 01/12/2026: do inglês "same line", a mesma
+  linha da rede. A linha não muda; muda o titular. Escolhido pelo proprietário
+  na Fase 3 (`ROADMAP.md` › Decisões; as rodadas em `evidencias/fase-3/`).
+- **Slogan:** "Your power has a date."
+- **Endereço:** `sameline.pages.dev`. O site não mostra domínio próprio.
+- **Religa** foi o nome provisório, de "religar", ligar de novo à rede o que
+  ia ser desligado. Caiu porque já nomeia um serviço de indenização por
+  problemas com energia elétrica, o religa.me.
+- **Conferência do nome**, em 30/11 e 01/12/2026: `sameline.pages.dev` não
+  respondia, e a busca na web não achou empresa com o nome em energia, data
+  centers, infraestrutura ou imóveis. Não conferidos: INPI e CNPJ — a busca
+  automática no INPI não devolveu resultado, e a da Receita não foi feita.
+  Ver Fontes.
 - Os nomes de produto, em Produto, são descritivos e servem a qualquer nome.
+- A identidade visual — marca, paleta, tipografia e voz — está em
+  `pranchas/GUIA.md`.
 
 ## O problema em 2035
 
@@ -87,25 +98,25 @@ próximo.
 | ----------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------ |
 | Comprador   | operador de data center de inferência que precisa de 10 a 60 MW numa metrópole regional   | paga o sítio validado, por kW                               | Capacity Map, Site File, Reservation |
 | Vendedor    | dono de fábrica com contrato de 10 a 60 MW em 69 ou 138 kV, que vai se consolidar ou sair | recebe pelo imóvel e pelo contrato; paga o aluguel até sair | Contract Check, Bridge Lease         |
-| Contraparte | a distribuidora local                                                                     | não paga nem recebe da Religa                               | valida a carga e troca o titular     |
+| Contraparte | a distribuidora local                                                                     | não paga nem recebe da Sameline                               | valida a carga e troca o titular     |
 
 - **O comprador** paga e usa. Pessoa representativa: Renata Okubo, da
   Carnaúba Compute. Antes, cada metrópole nova era uma obra de rede de quatro
-  anos; com a Religa, ela escolhe o sítio pela data de entrega.
+  anos; com a Sameline, ela escolhe o sítio pela data de entrega.
 - **O vendedor** recebe e usa. Pessoa representativa: Sérgio Benevides, da
   Fiação Jacaúna. Antes, a saída da planta era uma multa e um imóvel difícil
-  de vender; com a Religa, virou caixa quase três anos antes da mudança.
+  de vender; com a Sameline, virou caixa quase três anos antes da mudança.
 - **A distribuidora** não é cliente nem parceira: cumpre a regra da troca de
   titular e responde à consulta sobre a carga.
 
 ## Produto
 
-**Validated capacity** é o que a Religa vende: um sítio com três coisas.
+**Validated capacity** é o que a Sameline vende: um sítio com três coisas.
 
 1. Um contrato de uso da distribuição vigente, que não caducou, com a demanda
    contratada e a tensão do sítio.
 2. O compromisso, que a fábrica assinou no dia da venda, de firmar com quem
-   a Religa indicar o acordo de troca de titular, que a distribuidora pede no
+   a Sameline indicar o acordo de troca de titular, que a distribuidora pede no
    ato da solicitação (REN 1.000, art. 139, II).
 3. A resposta escrita da distribuidora de que a carga do comprador cabe no
    contrato sem obra, ou seja, de que a troca não é tecnicamente impossível
@@ -121,13 +132,13 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
 1. **Contract Check.** O dono informa a distribuidora, a tensão, a demanda, o
    prazo do contrato e quando pensa em sair. Recebe uma oferta indicativa em
    dez dias úteis `[ficção]`.
-2. **Pré-validação.** Engenheiros da Religa estudam a subestação, o ramal e a
+2. **Pré-validação.** Engenheiros da Sameline estudam a subestação, o ramal e a
    fibra, e consultam a distribuidora. Seis de cada dez sítios estudados são
    recusados aqui `[ficção]`.
-3. **Bridge Lease.** A Religa compra o imóvel e a posição no contrato, e o
+3. **Bridge Lease.** A Sameline compra o imóvel e a posição no contrato, e o
    arrenda de volta. A fábrica segue operando e titular do contrato, e paga 9%
    ao ano sobre o preço até sair. No mesmo dia, assina o compromisso de troca
-   de titular e dá à Religa procuração para firmar o acordo em nome dela, e o
+   de titular e dá à Sameline procuração para firmar o acordo em nome dela, e o
    direito de pagar a demanda à distribuidora se a fábrica não pagar
    `[ficção — cláusulas do Bridge Lease]`.
 4. **Saída.** A fábrica avisa a data com 180 dias, o mesmo prazo de uma
@@ -141,11 +152,11 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
    estado da validação, linha do tempo e preço.
 3. **Reservation.** O comprador paga 10% do preço, devolvidos se a
    distribuidora recusar a carga.
-4. **Validation.** A Religa leva o perfil da carga do comprador à
+4. **Validation.** A Sameline leva o perfil da carga do comprador à
    distribuidora. Aprovado, o sítio fica *validated*, e o comprador paga mais
    40%.
 5. **Handover.** No dia da saída da fábrica, a distribuidora troca o titular.
-   O comprador paga os 50% restantes e recebe o terreno. A Religa desmonta as
+   O comprador paga os 50% restantes e recebe o terreno. A Sameline desmonta as
    naves e revisa a subestação em até 90 dias, na parte do terreno que a obra
    ainda não usa `[ficção]`. Daí em diante, o comprador paga a demanda
    contratada à distribuidora, mesmo durante a obra: é o custo de manter o
@@ -165,7 +176,7 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
   recusadas. Todas eram de cargas de treinamento, e os sítios foram vendidos a
   outros compradores `[ficção]`.
 - **Sem comprador na saída.** Se a fábrica sai antes de a carga de um
-  comprador ser aprovada, a Religa, dona do imóvel, assume a titularidade,
+  comprador ser aprovada, a Sameline, dona do imóvel, assume a titularidade,
   paga a demanda contratada e revende o sítio. O custo é a demanda de cada mês
   sem comprador `[ficção — regra do Bridge Lease]`.
 - **O contrato segue, com outro titular.** A troca encerra o vínculo da
@@ -186,7 +197,7 @@ razão de estarem onde estão e a inferência que pede potência nas metrópoles
 **O gatilho tem data: de 2029 a 2033.** O ICMS cai de 2029 a 2032 e acaba em
 2033, e a fábrica instalada pelo incentivo perde a razão de estar onde está.
 Em 2026, a regra da troca e a fila da rede já existem; falta a fábrica que
-quer sair. A Religa assina o primeiro Bridge Lease em 2028, antes do primeiro
+quer sair. A Sameline assina o primeiro Bridge Lease em 2028, antes do primeiro
 corte, porque compra anos antes da saída.
 
 | Ano       | Marco                                                                                                                   | Tipo     | Fonte                         |
@@ -199,7 +210,7 @@ corte, porque compra anos antes da saída.
 | 2026      | Primeira disputa, em 06/10: 451 MW por 228 MW em São Paulo, com lances médios de cerca de R$ 800/kW                     | fato     | eixos                         |
 | 2026      | O PDE 2036 projeta os data centers de 3 TWh, em 2026, para 30 TWh, em 2036                                              | fato     | eixos                         |
 | 2027      | Duas temporadas de acesso por ano                                                                                       | agendado | eixos                         |
-| 2027      | A Religa é fundada em São Paulo, em 15 de março                                                                         | ficção   | —                             |
+| 2027      | A Sameline é fundada em São Paulo, em 15 de março                                                                         | ficção   | —                             |
 | 2028      | Primeiro Bridge Lease: Maracanaú 01, em novembro                                                                        | ficção   | —                             |
 | 2029      | O ICMS cai a 9/10, e os benefícios com ele                                                                              | agendado | EC 132, ADCT, art. 128        |
 | 2029–2034 | Parte das plantas instaladas pelo incentivo fecha ou se consolida                                                       | premissa | Mercado › A oferta            |
@@ -207,29 +218,29 @@ corte, porque compra anos antes da saída.
 | 2031      | Primeira troca de titular: Maracanaú 01 passa à Carnaúba Compute, em julho                                              | ficção   | —                             |
 | 2033      | O ICMS acaba                                                                                                            | agendado | EC 132, ADCT, art. 129        |
 | 2035      | A carga de data centers do país chega a 6 GW médios                                                                     | premissa | Mercado › A demanda           |
-| 2035      | A Religa entregou 22 sítios e 560 MW                                                                                    | ficção   | Números de 2035               |
+| 2035      | A Sameline entregou 22 sítios e 560 MW                                                                                    | ficção   | Números de 2035               |
 
 ## Por que ela dominou
 
-**O canal.** A Religa compra o sítio anos antes de a fábrica sair, e o
+**O canal.** A Sameline compra o sítio anos antes de a fábrica sair, e o
 operador de data center não quer ser senhorio de fábrica por três anos. O
 fundo imobiliário compra o imóvel, mas não estuda a carga nem guarda o
-contrato. No fim de 2035, a Religa tem 16 sítios e 390 MW em Bridge Lease:
+contrato. No fim de 2035, a Sameline tem 16 sítios e 390 MW em Bridge Lease:
 na maior parte dos casos, quem precisa de dezenas de MW numa dessas regiões
 antes de 2039 compra dela ou espera a obra de rede.
 
 **A validação.** Foram 31 validações pedidas a oito distribuidoras desde 2030,
-com 26 aprovadas. Antes de comprar, a Religa consulta a distribuidora e só
+com 26 aprovadas. Antes de comprar, a Sameline consulta a distribuidora e só
 compra o sítio em que uma carga de inferência passa; a carga de cada comprador
 ainda vai à validação formal, e cinco foram recusadas.
 
 **O dado.** Foram 1.300 Contract Checks desde 2028. Onde estão os contratos
 de 10 a 60 MW, outros podem levantar; quando o dono pensa em sair e por quanto
-vende, só a Religa sabe.
+vende, só a Sameline sabe.
 
 **A liquidez.** Os compradores vêm porque há sítios em sete regiões, e os
 vendedores, porque há compradores. Cada temporada que passa sem margem nas
-metrópoles valoriza o mapa da Religa.
+metrópoles valoriza o mapa da Sameline.
 
 **Quem tentou competir:**
 
@@ -239,32 +250,32 @@ metrópoles valoriza o mapa da Religa.
   titular viram o contrato caducar com a saída da fábrica, e ficaram com galpão
   `[ficção]`;
 - as temporadas de acesso continuam, para cargas ligadas na rede básica. Não
-  competem com a Religa; mostram o preço da espera.
+  competem com a Sameline; mostram o preço da espera.
 
 **Riscos aceitos:**
 
-- um fundo grande, com engenharia própria, pode copiar; a vantagem da Religa
+- um fundo grande, com engenharia própria, pode copiar; a vantagem da Sameline
   é o estoque já travado, o histórico de validação com oito distribuidoras e
   o dado de saída;
-- a regra de cessão do contrato na rede básica não foi achada. A Religa não
+- a regra de cessão do contrato na rede básica não foi achada. A Sameline não
   opera nela até 2035, e o caminho seria comprar a sociedade que assina o
   contrato `[premissa]`;
 - a troca de titular encerra o vínculo da fábrica (art. 140, II) e pode
   gerar a cobrança do art. 142, uma lacuna; o cânone supõe que não gera;
 - a resposta escrita da distribuidora é `[premissa]`;
 - a fábrica, titular até sair, pode deixar de pagar a demanda ou entrar em
-  recuperação judicial, e o contrato cair; a Religa pode pagar a demanda no
+  recuperação judicial, e o contrato cair; a Sameline pode pagar a demanda no
   lugar dela;
 - a distribuidora pode recusar o acordo firmado por procuração, porque o
   art. 139, II, pede acordo entre os consumidores no ato da solicitação; a
-  Religa pede a assinatura da fábrica no dia, e a procuração é o plano B;
+  Sameline pede a assinatura da fábrica no dia, e a procuração é o plano B;
 - a ANEEL pode restringir a troca de titular quando o contrato é pago; a
-  defesa é que a Religa vende o imóvel, o preparo e a validação, e o contrato
+  defesa é que a Sameline vende o imóvel, o preparo e a validação, e o contrato
   segue pela regra pública da troca.
 
 ## Modelo de negócio
 
-A Religa compra o que vai sair e vende o que vai entrar.
+A Sameline compra o que vai sair e vende o que vai entrar.
 
 **Quem paga, quanto e quando:**
 
@@ -335,7 +346,7 @@ e fibra a 3 km.
   e a TIR do capital próprio sobe para 50% ao ano.
 - **A recusa** não atrasou a entrega, porque veio antes da saída da fábrica.
   Ela mostra o que a validação vende: o risco de a distribuidora recusar fica
-  com a Religa, não com o comprador.
+  com a Sameline, não com o comprador.
 - **Por kW,** é a média do portfólio: compra a R$ 1.600, venda a R$ 3.000.
 
 ## Mercado
@@ -372,12 +383,12 @@ consome, em média, 85% da demanda que contrata `[premissa]`.
 | --- | ------------------------------------------------------------------------------------------------------------------------- | ------- | ----------------- |
 | TAM | demanda nova de data centers de 2027 a 2035: 6 GW médios ÷ 0,85 = 7,06 GW, menos 0,40 GW de 2026 (3 TWh ÷ 8.760 h ÷ 0,85) | 6,66 GW | R$ 20,0 bi        |
 | SAM | a parte em sítios de 10 a 60 MW ligados à distribuição nas metrópoles: 35% do TAM `[premissa]`                            | 2,33 GW | R$ 7,0 bi         |
-| SOM | o que a Religa entregou de 2031 a 2035                                                                                    | 0,56 GW | R$ 1,68 bi        |
+| SOM | o que a Sameline entregou de 2031 a 2035                                                                                    | 0,56 GW | R$ 1,68 bi        |
 
-- A Religa tem **24% do SAM**: um de cada quatro MW de data center ligados em
+- A Sameline tem **24% do SAM**: um de cada quatro MW de data center ligados em
   distribuição nas metrópoles desde 2027 passou por ela.
 - **Sensibilidade:** se a carga de 2035 ficar no nível do PDE 2036, 3,42 GW
-  médios, o SAM cai para 1,27 GW, e os 560 MW da Religa viram 44% dele. A tese
+  médios, o SAM cai para 1,27 GW, e os 560 MW da Sameline viram 44% dele. A tese
   resiste ao cenário baixo; o tamanho do portfólio, não.
 - **Sensibilidade do recorte:** se os sítios de 10 a 60 MW na distribuição
   forem 20% do TAM, e não 35%, o SAM cai para 1,33 GW, e os 560 MW viram 42%
@@ -399,7 +410,7 @@ A premissa de fechamento de fábricas é segmentada `[premissa]`:
   compensação para parte dos benefícios até 2032 `[conferido só em resumo do
   texto oficial]`, e muitas plantas ficam.
 - **Consolidação industrial** em qualquer estado, inclusive São Paulo.
-- **A Religa precisou de 38 plantas em oito anos**: 33 de estados que davam
+- **A Sameline precisou de 38 plantas em oito anos**: 33 de estados que davam
   incentivo e 5 do interior de São Paulo `[ficção]`. A tese não depende de uma
   onda de fechamentos, só de algumas dezenas de saídas perto das metrópoles.
 
@@ -437,7 +448,7 @@ Tabela única. Toda prancha que mostra um número o tira daqui.
 | Contract Checks desde 2028                | 1.300                     | `[ficção]`                                                                                                     |
 | Sítios estudados, comprados e recusados   | 95, 38 e 57               | seis de cada dez recusados antes da compra                                                                     |
 | Prazo médio da reserva à troca de titular | 14 meses                  | `[ficção]`: o tempo de projetar e financiar a obra                                                             |
-| Espera evitada pelo comprador             | de 4 a 28 meses           | da decisão à energia: 42 a 60 meses pela rede, contra 14 + 18 a 24 = 32 a 38 com a Religa                      |
+| Espera evitada pelo comprador             | de 4 a 28 meses           | da decisão à energia: 42 a 60 meses pela rede, contra 14 + 18 a 24 = 32 a 38 com a Sameline                      |
 
 ## Pessoas fictícias
 
@@ -460,7 +471,7 @@ dali e receber um prazo de obra de quatro anos.
 
 - Lívia Ximenes: "We don't sell land. We sell the date the power comes on."
 - Sérgio Benevides: "In 2028, our grid contract was a penalty waiting to
-  happen. Religa paid for it, and we kept the mill running until the day we
+  happen. Sameline paid for it, and we kept the mill running until the day we
   left."
 - Renata Okubo: "We built the hall in eighteen months. When it was done, the
   power was already there, under our name."
@@ -537,3 +548,7 @@ Consultadas em 29/11/2026. A conferência, fato a fato, está em
 - [religa.me](https://religa.me/), aberto em 29/11/2026: o nome Religa já
   usado por um serviço de indenização por problemas com energia elétrica.
   Página do próprio serviço.
+- A conferência do nome Sameline, com as buscas, os links e as datas:
+  [evidencias/fase-3/rodada-2/README.md](evidencias/fase-3/rodada-2/README.md)
+  e [rodada-3/README.md](evidencias/fase-3/rodada-3/README.md), na seção
+  Conferência.

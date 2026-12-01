@@ -1,0 +1,231 @@
+/* Direção B — Antes: a data.
+   Tokens e moldura, no formato que vira pranchas/base.css.
+   Cada prancha declara só o que é dela. */
+
+:root {
+  /* Cor: nome da cor */
+  --day: #fbfaf7;
+  --mist: #ece9e2;
+  --graphite: #5c5f66;
+  --night: #121212;
+  --fog: #a3a6ad;
+  --signal: #ff5a1f;
+
+  /* Cor: papel */
+  --fundo: var(--day);
+  --fundo-painel: var(--mist);
+  --texto: var(--night);
+  --texto-2: var(--graphite);
+  --fundo-escuro: var(--night);
+  --texto-escuro: var(--day);
+  --texto-escuro-2: var(--fog);
+  --acento: var(--signal);
+
+  /* Tipo: uma família, a largura faz a hierarquia */
+  --fonte: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --t-pequeno: 0.875rem;
+  --t-corpo: 1.125rem;
+  --t-m: 1.5rem;
+  --t-g: 2.5rem;
+  --t-numero: clamp(3.5rem, 9vw, 7.5rem);
+  --t-titulo: clamp(3rem, 10.5vw, 9.5rem);
+  --entrelinha: 1.5;
+
+  /* Espaço: base 8 px */
+  --e-1: 8px;
+  --e-2: 16px;
+  --e-3: 24px;
+  --e-4: 32px;
+  --e-5: 48px;
+  --e-6: 64px;
+  --e-7: 96px;
+  --e-8: 144px;
+  --largura: 1360px;
+  --margem: clamp(20px, 4vw, 64px);
+  --raio: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte);
+  font-size: var(--t-corpo);
+  line-height: var(--entrelinha);
+  font-variation-settings: "wdth" 100;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+blockquote,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Moldura */
+
+.moldura {
+  width: 100%;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 0 var(--margem);
+}
+
+.largo {
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+}
+
+.olho {
+  font-size: var(--t-pequeno);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--texto-2);
+}
+
+.topo .moldura {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-3);
+  min-height: 88px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  color: var(--texto);
+}
+
+.marca svg {
+  height: 28px;
+  width: auto;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-1) var(--e-4);
+  font-size: var(--t-pequeno);
+  font-weight: 500;
+}
+
+.cta {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: var(--raio);
+  background: var(--acento);
+  color: var(--night);
+  font-weight: 700;
+  font-size: var(--t-pequeno);
+}
+
+.cta-2 {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 2px solid currentColor;
+  border-radius: var(--raio);
+  font-weight: 600;
+  font-size: var(--t-pequeno);
+}
+
+.secao {
+  padding: var(--e-7) 0;
+}
+
+.secao h2 {
+  margin-top: var(--e-1);
+  font-size: var(--t-g);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+}
+
+.escuro {
+  background: var(--fundo-escuro);
+  color: var(--texto-escuro);
+}
+
+.escuro .olho {
+  color: var(--texto-escuro-2);
+}
+
+.rodape {
+  padding: var(--e-6) 0 var(--e-5);
+  background: var(--fundo-escuro);
+  color: var(--texto-escuro);
+  font-size: var(--t-pequeno);
+}
+
+.rodape .moldura {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr));
+  gap: var(--e-4);
+  align-items: start;
+}
+
+.rodape .marca {
+  color: var(--texto-escuro);
+}
+
+.rodape dt {
+  color: var(--texto-escuro-2);
+}
+
+@media (max-width: 860px) {
+  .topo .moldura {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: var(--e-3);
+    padding-bottom: var(--e-3);
+  }
+
+  .secao {
+    padding: var(--e-6) 0;
+  }
+
+  .secao h2 {
+    font-size: 2rem;
+  }
+
+  .rodape .moldura {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

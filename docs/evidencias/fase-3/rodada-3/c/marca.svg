@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 36" width="158" height="36" role="img" aria-labelledby="titulo-c">
+  <title id="titulo-c">Sameline</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap");
+    text { font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-weight: 800; }
+  </style>
+  <!-- A marca vive sobre o pinho: o arquivo traz o fundo. -->
+  <rect width="158" height="36" fill="#0b2a20" />
+  <g transform="translate(4 4)">
+    <!-- Símbolo: a linha da rede, o ramal que desce e o sítio pendurado nela,
+         na cor da data, a lima. -->
+    <rect x="0" y="2" width="22" height="4" fill="#f2f4ee" />
+    <rect x="10" y="6" width="2" height="6" fill="#f2f4ee" />
+    <rect x="4" y="12" width="14" height="14" fill="#c6e06a" />
+    <!-- Logotipo: a palavra em caixa baixa, Archivo 800. -->
+    <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="#f2f4ee">sameline</text>
+  </g>
+</svg>

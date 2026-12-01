@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antes — Your power has a date.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <style>
+    /* Home da direção B: só o que é desta prancha. */
+
+    .abre {
+      padding: var(--e-6) 0 var(--e-7);
+    }
+
+    .abre h1 {
+      margin-top: var(--e-3);
+      font-size: var(--t-titulo);
+      font-weight: 800;
+      line-height: 0.92;
+      letter-spacing: -0.035em;
+    }
+
+    .abre h1 .quadro {
+      display: inline-block;
+      width: 0.62em;
+      height: 0.62em;
+      margin-left: 0.08em;
+      background: var(--acento);
+    }
+
+    .abre-pe {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-5);
+      align-items: end;
+      margin-top: var(--e-6);
+    }
+
+    .lede {
+      max-width: 30em;
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    .acoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e-2);
+      justify-content: flex-end;
+    }
+
+    .linha-do-tempo {
+      margin-top: var(--e-7);
+    }
+
+    .marcador {
+      margin-left: calc(14 / 33 * 100%);
+      margin-bottom: var(--e-1);
+      font-weight: 700;
+      font-size: var(--t-pequeno);
+      white-space: nowrap;
+    }
+
+    .meses {
+      display: grid;
+      grid-template-columns: repeat(33, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .meses i {
+      aspect-ratio: 1;
+      background: var(--mist);
+    }
+
+    .meses i.data {
+      background: var(--acento);
+    }
+
+    .meses i.depois {
+      background: var(--night);
+    }
+
+    .legenda {
+      display: grid;
+      grid-template-columns: 14fr 1fr 18fr;
+      gap: 6px;
+      margin-top: var(--e-2);
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    .legenda span:last-child {
+      grid-column: 3;
+    }
+
+    .numeros {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-5) var(--e-6);
+      margin-top: var(--e-6);
+    }
+
+    .grande {
+      display: block;
+      font-size: var(--t-numero);
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: var(--acento);
+    }
+
+    .numeros p {
+      margin-top: var(--e-2);
+      font-size: var(--t-m);
+      line-height: 1.3;
+    }
+
+    .miudos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--e-4);
+      margin-top: var(--e-6);
+      padding-top: var(--e-4);
+      border-top: 1px solid var(--graphite);
+    }
+
+    .miudos strong {
+      display: block;
+      font-size: var(--t-g);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .miudos span {
+      display: block;
+      margin-top: var(--e-1);
+      color: var(--texto-escuro-2);
+    }
+
+    .cabeca-pistas {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: end;
+      gap: var(--e-3);
+    }
+
+    .cabeca-pistas p {
+      max-width: 26em;
+      color: var(--texto-2);
+    }
+
+    .pista {
+      margin-top: var(--e-5);
+    }
+
+    .pista h3 {
+      margin-bottom: var(--e-2);
+      font-size: var(--t-m);
+      font-weight: 700;
+    }
+
+    .paradas {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: var(--e-1);
+    }
+
+    .paradas li {
+      padding: var(--e-2);
+      border-top: 4px solid var(--night);
+      background: var(--mist);
+      font-size: var(--t-pequeno);
+      line-height: 1.45;
+    }
+
+    .paradas li.data {
+      border-top-color: var(--night);
+      background: var(--acento);
+    }
+
+    .paradas .n {
+      display: block;
+      font-weight: 600;
+      color: var(--texto-2);
+    }
+
+    .paradas li.data .n {
+      color: var(--night);
+    }
+
+    .paradas .nome {
+      display: block;
+      margin: 4px 0 var(--e-1);
+      font-size: 1.0625rem;
+      font-weight: 800;
+    }
+
+    .vendedor .bridge {
+      grid-column: 3 / span 2;
+    }
+
+    .vendedor .data {
+      grid-column: 5;
+    }
+
+    .prova figure {
+      display: grid;
+      grid-template-columns: 64px minmax(0, 1fr);
+      gap: var(--e-4);
+    }
+
+    .prova .quadro {
+      width: 48px;
+      height: 48px;
+      margin-top: 12px;
+      background: var(--acento);
+    }
+
+    .prova blockquote {
+      font-size: clamp(1.75rem, 4vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+
+    .prova figcaption {
+      grid-column: 2;
+      font-size: var(--t-corpo);
+    }
+
+    .prova figcaption strong {
+      font-weight: 800;
+    }
+
+    @media (max-width: 860px) {
+      .abre {
+        padding-top: var(--e-4);
+      }
+
+      .abre-pe,
+      .numeros,
+      .miudos {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .acoes {
+        justify-content: flex-start;
+      }
+
+      .meses {
+        gap: 3px;
+      }
+
+      .legenda {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: var(--e-2);
+      }
+
+      .legenda span:last-child {
+        grid-column: 2;
+        text-align: right;
+      }
+
+      .legenda span:nth-child(2) {
+        display: none;
+      }
+
+      .paradas {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .vendedor .bridge,
+      .vendedor .data {
+        grid-column: auto;
+      }
+
+      .prova figure {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--e-3);
+      }
+
+      .prova figcaption {
+        grid-column: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 120 28" width="120" height="28" role="img" aria-label="Antes">
+          <rect x="0" y="5" width="20" height="20" fill="#ff5a1f" />
+          <text x="27" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor" style="font-family: var(--fonte); font-weight: 800">antes</text>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li>Site Files</li>
+          <li>For plant owners</li>
+          <li>Investors</li>
+          <li>Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-promessa">
+      <div class="moldura">
+        <p class="olho">Validated capacity</p>
+        <h1 class="largo" id="h-promessa">Your power<br>has a date<span class="quadro" aria-hidden="true"></span></h1>
+        <div class="abre-pe">
+          <p class="lede">Years before a plant leaves, we buy the high-voltage connection contract it would let lapse. Then we deliver it to you, validated, on the date we set: tens of megawatts in a metropolis, for the inference data center you are building.</p>
+          <div class="acoes">
+            <span class="cta">Find a site by date</span>
+            <span class="cta-2">Check your contract</span>
+          </div>
+        </div>
+        <div class="linha-do-tempo" aria-hidden="true">
+          <p class="marcador">Handover</p>
+          <div class="meses">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i class="data"></i>
+            <i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i>
+          </div>
+          <p class="legenda"><span>Before: the plant runs, under Bridge Lease</span><span></span><span>After: you build, with the power in your name</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao escuro" aria-labelledby="h-numeros">
+      <div class="moldura">
+        <p class="olho">At the end of 2035</p>
+        <h2 id="h-numeros">Where we stand.</h2>
+        <div class="numeros">
+          <div>
+            <span class="grande largo">560 MW</span>
+            <p>delivered across 22 sites since 2031</p>
+          </div>
+          <div>
+            <span class="grande largo">390 MW</span>
+            <p>in Bridge Lease across 16 sites</p>
+          </div>
+        </div>
+        <ul class="miudos">
+          <li><strong class="largo">7</strong><span>regions</span></li>
+          <li><strong class="largo">8</strong><span>distribution utilities with a validated transfer</span></li>
+          <li><strong class="largo">14</strong><span>data center operators as buyers</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-lados">
+      <div class="moldura">
+        <div class="cabeca-pistas">
+          <div>
+            <p class="olho">How it works</p>
+            <h2 id="h-lados">Two sides. One date.</h2>
+          </div>
+          <p>The plant leaves and you take over on the same day. Everything else is planned around it.</p>
+        </div>
+
+        <div class="pista">
+          <h3>If you own the plant</h3>
+          <ol class="paradas vendedor">
+            <li><span class="n">01</span><span class="nome">Contract Check</span>Tell us your utility, voltage, demand, contract term and when you plan to leave. You get an indicative offer in ten business days.</li>
+            <li><span class="n">02</span><span class="nome">Pre-validation</span>Our engineers study the substation, the feeder and the fiber, and consult the utility. Six in ten sites stop here.</li>
+            <li class="bridge"><span class="n">03</span><span class="nome">Bridge Lease</span>We buy the property and your place in the contract, then lease them back. You keep running, keep the contract in your name, and pay 9% a year on the price until you leave.</li>
+            <li class="data"><span class="n">04</span><span class="nome">Exit</span>Give us 180 days’ notice of your exit date, the same notice a demand reduction takes.</li>
+          </ol>
+        </div>
+
+        <div class="pista">
+          <h3>If you run the data center</h3>
+          <ol class="paradas comprador">
+            <li><span class="n">01</span><span class="nome">Capacity Map</span>See validated megawatts by metropolis, with a delivery date on every site.</li>
+            <li><span class="n">02</span><span class="nome">Site File</span>Open the contract, substation, land, fiber, validation status, timeline and price.</li>
+            <li><span class="n">03</span><span class="nome">Reservation</span>Pay 10% of the price. It comes back if the utility rejects your load.</li>
+            <li><span class="n">04</span><span class="nome">Validation</span>We take your load profile to the utility. Once approved, the site is validated and you pay 40% more.</li>
+            <li class="data"><span class="n">05</span><span class="nome">Handover</span>On the exit day, the utility switches the holder to you. You pay the last 50% and get the land; we clear the sheds and service the substation within 90 days.</li>
+            <li><span class="n">06</span><span class="nome">The build</span>Build in 18 to 24 months, with the connection already in your name.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao prova" aria-label="A buyer">
+      <div class="moldura">
+        <figure>
+          <span class="quadro" aria-hidden="true"></span>
+          <blockquote>
+            <p>“We built the hall in eighteen months. When it was done, the power was already there, under our name.”</p>
+          </blockquote>
+          <figcaption><strong>Renata Okubo</strong>, Director of Infrastructure, Carnaúba Compute</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 120 28" width="120" height="28" role="img" aria-label="Antes">
+          <rect x="0" y="5" width="20" height="20" fill="#ff5a1f" />
+          <text x="27" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor" style="font-family: var(--fonte); font-weight: 800">antes</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Antes</p>
+    </div>
+  </footer>
+</body>
+</html>

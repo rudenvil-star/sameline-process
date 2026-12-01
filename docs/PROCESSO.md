@@ -9,10 +9,10 @@ used" do formulário.
 Só o que foi de fato usado. Uma linha por ferramenta, atualizada a cada entrada
 nova do diário.
 
-| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                 | Fases   |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
-| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas | 0, 1, 2 |
-| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes                                                                                                                      | 1, 2    |
+| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Fases      |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas; três direções de identidade com pilotos em HTML e CSS, contraste por script e conferência de nomes na web com um subagente de pesquisa | 0, 1, 2, 3 |
+| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes                                                                                                                                                                                                                                                              | 1, 2       |
 
 ## Como registrar
 
@@ -374,3 +374,150 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Decidiu:** o proprietário aceitou as cinco recomendações, D1 a D5. A
   redação de cada uma e os números de 60% e 7% são propostas da IA. Sem
   commit: aguarda autorização.
+
+### 2026-11-30 — Fase 3 — Prompt da identidade, em rodadas
+
+- **Fiz:** escrevi o prompt `fase-3-identidade/01-direcoes.md` e atualizei a
+  Fase 3 no Roadmap e na fila de prompts.
+- **IA:** Claude Code (Claude Opus 5.5) — o desenho do prompt.
+- **Funcionou:** o pedido do proprietário virou um ciclo com regra de fim.
+  Cada rodada traz pelo menos três direções completas, e cada uma mostra a
+  mesma Home, para a comparação ser de identidade e não de conteúdo. As
+  alternativas recusadas ficam versionadas como evidência do que foi tentado.
+- **Não funcionou:** ainda nada; o risco é de prazo. A Fase 3 tinha um dia, e
+  cada rodada custa até 1h30.
+- **Decidiu:** o proprietário pediu pelo menos três alternativas por proposta,
+  com iteração até a escolha. Que cada alternativa seja uma direção inteira, a
+  mesma Home nas três, a pasta de estudo em `docs/evidencias/fase-3/` e o
+  prompt 02 para consolidar são propostas da IA.
+
+### 2026-11-30 — Fase 3 — Rodada 1: três direções de identidade
+
+- **Fiz:** três direções completas em `evidencias/fase-3/rodada-1/`, cada uma
+  com conceito, nome, slogan, marca, paleta, tipo, voz e a mesma Home:
+  A, Titular, o registro, escura e densa, com o sítio em diagrama unifilar;
+  B, Antes, a data, clara e de tipo gigante, com a linha de meses; C, Desde, o
+  lugar, editorial, com a planta de situação. Mais a página de comparação e o
+  README, com contraste, conferência dos nomes e recomendação.
+- **IA:** Claude Code (Claude Opus 5.5) — as direções, o código, o contraste
+  por script e a revisão das capturas; um subagente de pesquisa com busca na
+  web — a conferência de nove nomes no mercado.
+- **Funcionou:** sondar o `pages.dev` antes da busca na web cortou cedo 34 de
+  49 nomes, quase todas as palavras curtas e comuns. A captura achou quatro
+  defeitos que o código não mostrava, todos corrigidos.
+- **Não funcionou:** Ramal, a primeira escolha para C, tem conflito com uma
+  empresa de serviços elétricos no RS, e Relay, com uma varejista de energia
+  na Austrália: C virou Desde. Titular passou na busca, mas em inglês também
+  quer dizer "só no nome". Um resultado de busca trazia uma instrução dirigida
+  a IAs; o subagente a ignorou.
+- **Decidiu:** a IA propôs as três direções e recomendou B, com o diagrama de
+  A no Site File; a escolha é do proprietário. Sem commit.
+
+### 2026-11-30 — Fase 3 — Rodada 2: a mistura B + planta de C, em verde
+
+- **Fiz:** registrei o retorno do proprietário, palavra por palavra, no README
+  da rodada 1: "A direção B é a melhor por enquanto. Os tres nomes, nao gostei
+  de nenhum. A ideia de diagrama em C é boa também. tente usar paletas para o
+  esverdeado também." Em `evidencias/fase-3/rodada-2/`, três versões da
+  mistura, com a composição e a voz de B fixas: A, Sameline, verde-máquina, com
+  a data em laranja e a planta no topo, colada à linha de meses; B, Porvir,
+  verdete com cobre, com a planta em "como funciona"; C, Comuta, pinho e lima,
+  com a planta antes e depois da troca. Mais a comparação, com a B da rodada 1
+  como referência, e o README.
+- **IA:** Claude Code (Claude Opus 5.5) — as versões, o código, o contraste
+  por script e a revisão das capturas; um subagente de pesquisa com busca na
+  web — a conferência de oito nomes no mercado.
+- **Funcionou:** fixar o que foi aprovado e variar só o que o retorno apontou —
+  nome, verde e o lugar da planta — deixou a comparação limpa. Os três nomes
+  seguem três estratégias, para o próximo retorno dizer qual tipo de nome
+  agrada. Um recorte da planta no celular resolveu o rótulo pequeno que ficara
+  pendente na rodada 1.
+- **Não funcionou:** de 122 nomes sondados no `pages.dev`, 79 estavam
+  ocupados, inclusive Turno, Tempo, Vigor, Virada e Datum. Adiante e Enlace
+  passaram no `pages.dev` e caíram na web, por conflito com empresas de
+  infraestrutura e de incorporação. A pesquisa topou com um projeto real,
+  Vereda, descrito como plataforma de terra e energia para data centers no
+  Brasil: não verificado, mas toca a originalidade do case. De novo, um
+  resultado de busca trazia uma instrução dirigida a IAs; o subagente a
+  ignorou.
+- **Decidiu:** o proprietário escolheu a mistura, recusou os nomes e pediu o
+  verde. A leitura como mistura, as três versões e a recomendação de A,
+  Sameline, são da IA; a escolha é do proprietário. Sem commit.
+
+### 2026-11-30 — Fase 3 — Rodada 3: Sameline e "Your power has a date." em três verdes
+
+- **Fiz:** registrei o retorno do proprietário, palavra por palavra, no README
+  da rodada 2: "O nome Sameline é o melhor; o slogan Your Power hás a date é o
+  melhor". Em `evidencias/fase-3/rodada-3/`, as três versões da rodada 2 com o
+  nome, a marca e o slogan novos fixos, e só o visual variando: A,
+  verde-máquina, com a planta no topo; B, verdete, com o título gigante e a
+  planta em "como funciona"; C, pinho e lima, com o antes e depois no topo
+  escuro. Mais a comparação e o README. Conferi Sameline de novo no
+  `pages.dev` e na web.
+- **IA:** Claude Code (Claude Opus 5.5) — a troca de nome, marca e título nas
+  três pilotos, o contraste por script, a busca do nome e a revisão das
+  capturas.
+- **Funcionou:** como o conteúdo da rodada 2 estava fechado, a rodada saiu
+  quase mecânica — o nome e o slogan entraram nas três pilotos sem mudar mais
+  nada, e a comparação ficou só de visual.
+- **Não funcionou:** o slogan de B, posto nas composições de A e C, ficou com
+  outro peso: no título de C, a frase nova, mais curta, ficava pequena no
+  tamanho da rodada 2, e o título cresceu. A marca de Sameline, pensada para o
+  laranja de A, foi testada no cobre e na lima pela primeira vez nesta rodada.
+- **Decidiu:** o proprietário escolheu o nome Sameline e o slogan "Your power
+  has a date.". A leitura como mistura, as três versões e a recomendação do
+  visual A são da IA; a escolha do visual é do proprietário. Sem commit.
+
+### 2026-12-01 — Fase 3 — Rodada 4: a composição de B com a paleta de C
+
+- **Fiz:** registrei o retorno do proprietário, palavra por palavra, no README
+  da rodada 3: "B é a melhor, mas seria melhor com as paletas de cores de C".
+  Em `evidencias/fase-3/rodada-4/`, a composição de B na paleta de C, em três
+  graus de escuro: A, claro; B, topo escuro; C, escuro. Mais a comparação, com
+  o mapa de cores de cada página, e o README.
+- **IA:** Claude Code (Claude Opus 5.5) — a leitura do conflito entre a
+  composição e a paleta, um script que gerou as três versões a partir da B da
+  rodada 3 e dos tokens de C, o contraste por script e a revisão das capturas.
+- **Funcionou:** tratar o conflito como o eixo da rodada. A lima de C some no
+  claro, 1,33:1 sobre Bone, e a composição de B põe a data quase toda sobre o
+  claro; as versões variam em quanto da página fica escuro. Uma regra só, o
+  contorno pinho em toda marca de data, resolveu a lima no claro e desaparece
+  no escuro.
+- **Não funcionou:** a primeira captura mostrou dois defeitos — a marca do
+  topo de B, pinho sobre pinho, sumiu; e, em C, o cartão da data ficou 4 px
+  mais baixo que os outros, porque a borda pinho se fundia ao fundo. Os dois
+  foram corrigidos. E o cronograma: a Fase 3 era de 30/11, e a rodada 4 já
+  caiu no dia da Fase 4.
+- **Decidiu:** o proprietário escolheu a composição de B com a paleta de C. A
+  leitura do conflito, as três versões e a recomendação de B, topo escuro, são
+  da IA; a escolha é do proprietário. Sem commit.
+
+### 2026-12-01 — Fase 3 — Prompt 02: a identidade vira o sistema e a piloto
+
+- **Fiz:** registrei o retorno do proprietário no README da rodada 4: "B é a
+  escolhida, segue para o prompt 02." Escrevi o prompt
+  `fase-3-identidade/02-identidade.md` e o executei: `pranchas/base.css`, com
+  os tokens, a moldura e os componentes reaproveitáveis; `pranchas/GUIA.md`;
+  a piloto `pranchas/index.html`, com o conteúdo da versão B; e a Archivo
+  servida pelo site, em `pranchas/assets/fonts/`, com a licença OFL. No
+  cânone, o nome Sameline e o slogan, com a troca de "Religa" em 34 lugares;
+  no Roadmap, as duas decisões.
+- **IA:** Claude Code (Claude Opus 5.5) — o prompt, o sistema, a piloto, a
+  troca no cânone e a revisão das capturas.
+- **Funcionou:** as rodadas tinham deixado tokens no formato de `base.css`, e
+  a passagem foi quase direta. A captura da piloto saiu com a mesma altura da
+  versão escolhida, e a Archivo carregou da pasta local, sem internet. A linha
+  de meses virou componente, com o número de meses e o lugar da data em
+  variáveis, pronta para o Site File.
+- **Não funcionou:** a conferência do nome no INPI e no CNPJ, pendente desde a
+  rodada 2: a busca automática do INPI devolveu só o formulário, e a da
+  Receita não foi feita. Ficou declarada no cânone. O logotipo segue com texto
+  vivo, e não com caminhos: converter pedia ferramenta, e não valia o tempo.
+- **Decidiu:** o proprietário escolheu a versão B. A hospedagem da fonte no
+  site, o que entra em `base.css` e as regras do `GUIA.md` são propostas da
+  IA. No mesmo retorno, o proprietário pediu que os fundadores fictícios sejam
+  "Melon Dusk" e "Peter The'ill"; o pedido ficou na memória do Claude Code,
+  fora do cânone, porque o cânone já tem fundadores e os nomes parodiam
+  pessoas reais — a decisão volta ao proprietário.
+- **Aceite:** em 01/12/2026, o proprietário aprovou a piloto e autorizou o
+  commit da Fase 3: "Aprovada, pode fazer o commit da Fase 3".

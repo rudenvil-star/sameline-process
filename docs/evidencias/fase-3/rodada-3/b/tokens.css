@@ -1,0 +1,260 @@
+/* Rodada 3, versão B — Sameline: verdete.
+   Tokens e moldura, no formato que vira pranchas/base.css.
+   Cada prancha declara só o que é dela. */
+
+:root {
+  /* Cor: nome da cor */
+  --verdigris: #e2ece5;
+  --frost: #f4f8f5;
+  --celadon: #bcd3c5;
+  --sage: #4a5e55;
+  --pine: #0f2b23;
+  --copper: #e07b45;
+
+  /* Cor: papel */
+  --fundo: var(--verdigris);
+  --fundo-painel: var(--frost);
+  --texto: var(--pine);
+  --texto-2: var(--sage);
+  --fundo-escuro: var(--pine);
+  --texto-escuro: var(--verdigris);
+  --texto-escuro-2: var(--celadon);
+  --fundo-rodape: var(--pine);
+  --acento: var(--copper);
+  --texto-no-acento: var(--pine);
+
+  /* Tipo: uma família, a largura faz a hierarquia */
+  --fonte: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --t-pequeno: 0.875rem;
+  --t-corpo: 1.125rem;
+  --t-m: 1.5rem;
+  --t-g: 2.5rem;
+  --t-numero: clamp(3.5rem, 9vw, 7.5rem);
+  --t-titulo: clamp(3rem, 10.5vw, 9.5rem);
+  --entrelinha: 1.5;
+
+  /* Espaço: base 8 px */
+  --e-1: 8px;
+  --e-2: 16px;
+  --e-3: 24px;
+  --e-4: 32px;
+  --e-5: 48px;
+  --e-6: 64px;
+  --e-7: 96px;
+  --largura: 1360px;
+  --margem: clamp(20px, 4vw, 64px);
+  --raio: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte);
+  font-size: var(--t-corpo);
+  line-height: var(--entrelinha);
+  font-variation-settings: "wdth" 100;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+blockquote,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Moldura */
+
+.moldura {
+  width: 100%;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 0 var(--margem);
+}
+
+.largo {
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+}
+
+.olho {
+  font-size: var(--t-pequeno);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--texto-2);
+}
+
+.topo .moldura {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-3);
+  min-height: 88px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  color: var(--texto);
+}
+
+.marca svg {
+  height: 28px;
+  width: auto;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-1) var(--e-4);
+  font-size: var(--t-pequeno);
+  font-weight: 500;
+}
+
+.cta {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: var(--raio);
+  background: var(--acento);
+  color: var(--texto-no-acento);
+  font-weight: 700;
+  font-size: var(--t-pequeno);
+}
+
+.cta-2 {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 2px solid currentColor;
+  border-radius: var(--raio);
+  font-weight: 600;
+  font-size: var(--t-pequeno);
+}
+
+.secao {
+  padding: var(--e-7) 0;
+}
+
+.secao h2 {
+  margin-top: var(--e-1);
+  font-size: var(--t-g);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+}
+
+.escuro {
+  background: var(--fundo-escuro);
+  color: var(--texto-escuro);
+}
+
+.escuro .olho {
+  color: var(--texto-escuro-2);
+}
+
+.rodape {
+  padding: var(--e-6) 0 var(--e-5);
+  background: var(--fundo-rodape);
+  color: var(--texto-escuro);
+  font-size: var(--t-pequeno);
+}
+
+.rodape .moldura {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr));
+  gap: var(--e-4);
+  align-items: start;
+}
+
+.rodape .marca {
+  color: var(--texto-escuro);
+}
+
+.rodape dt {
+  color: var(--texto-escuro-2);
+}
+
+/* Elemento gráfico: a planta de situação do sítio.
+   A linha e a subestação ficam; o ramal é a conexão que muda de titular;
+   a fábrica, em hachura, dá lugar ao galpão. */
+
+.p-curva { fill: none; stroke: var(--sage); stroke-width: 1; opacity: 0.4; }
+.p-rede { fill: none; stroke: var(--pine); stroke-width: 5; }
+.p-poste { fill: none; stroke: var(--pine); stroke-width: 2; }
+.p-lote { fill: none; stroke: var(--pine); stroke-width: 1.5; stroke-dasharray: 10 7; }
+.p-fabrica { stroke: var(--sage); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.p-hachura { stroke: var(--sage); stroke-width: 1.5; opacity: 0.55; }
+.p-ramal { fill: none; stroke: var(--copper); stroke-width: 6; }
+.p-sub { fill: var(--frost); stroke: var(--pine); stroke-width: 2.5; }
+.p-galpao { fill: var(--pine); fill-opacity: 0.12; stroke: var(--pine); stroke-width: 5; }
+.p-marco { fill: var(--pine); }
+.p-num { fill: var(--verdigris); font-family: var(--fonte); font-size: 30px; font-weight: 700; }
+
+.chave b {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-right: var(--e-1);
+  border-radius: 50%;
+  background: var(--pine);
+  color: var(--verdigris);
+  font-size: 13px;
+}
+
+@media (max-width: 860px) {
+  .topo .moldura {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: var(--e-3);
+    padding-bottom: var(--e-3);
+  }
+
+  .secao {
+    padding: var(--e-6) 0;
+  }
+
+  .secao h2 {
+    font-size: 2rem;
+  }
+
+  .rodape .moldura {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
