@@ -6,18 +6,20 @@ dezembro de 2026. Meta interna de envio: 4 de dezembro, 18h (Brasília); o
 
 Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 
-| Fase | Nome          | Janela                | Estado    |
-| ---- | ------------- | --------------------- | --------- |
-| 0    | Base          | sex 27                | concluída |
-| 1    | Ideia         | sex 27 noite – sáb 28 | concluída |
-| 2    | Cânone        | dom 29                | concluída |
-| 3    | Identidade    | seg 30                | concluída |
-| 4    | Pranchas      | ter 1 – qua 2         | concluída |
-| 5    | Publicação    | qui 3                 | em curso  |
-| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
+| Fase | Nome          | Janela                | Estado            |
+| ---- | ------------- | --------------------- | ----------------- |
+| 0    | Base          | sex 27                | concluída         |
+| 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
+| 2    | Cânone        | dom 29                | concluída         |
+| 3    | Identidade    | seg 30                | concluída         |
+| 4    | Pranchas      | ter 1 – qua 2         | concluída         |
+| 5    | Publicação    | qui 3                 | aguardando aceite |
+| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
 
-**Próxima ação:** a hospedagem, o último passo da Fase 5: repositório no
-GitHub ligado ao Cloudflare Pages, servindo `pranchas/`, como em Decisões.
+**Próxima ação:** o proprietário abre `https://sameline.pages.dev/` numa aba
+anônima e no celular e aceita a Fase 5; depois, a Fase 6. O site está no ar
+desde 02/12/2026, ligado ao `main` do repositório privado
+`rudenvil-star/sameline`; a conferência do `11-hospedagem.md` passou.
 Uma tarefa por vez, sem escritores simultâneos nos mesmos arquivos.
 Aceitos em 02/12/2026: o `08-portal-validacao.md`, a revisão do Codex; o
 `09-celular.md`; o `10-valores-story.md`; o
@@ -127,8 +129,8 @@ cânone pelo prompt 05, antes de qualquer prancha usá-los.
 7. `08-portal-validacao.md`: revisão do produto, dos fatos, das interações e
    das imagens, com regressão das oito páginas; aceito em 02/12/2026,
    com o 05, 06, 07, 09 e 10 (`evidencias/fase-5/08-portal-validacao.md`).
-8. Hospedagem. Se a conferência de celular for executada depois da revisão
-   do portal e mudar CSS comum, repita a regressão do conjunto antes dela.
+8. Hospedagem: `11-hospedagem.md`, entregue em 02/12/2026; o site está em
+   `https://sameline.pages.dev/`.
 
 Os prompts estão em `Prompts/fase-5-publicacao/`. Os valores do
 `03-valores.md` foram aceitos em 02/12/2026 e estão no cânone, em
