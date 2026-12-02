@@ -31,19 +31,24 @@ templates supõem essa profundidade: `../../AGENTS.md` é a raiz.
 O estado de cada prompt. A fila é só a lista do que existe; a sequência
 oficial continua sendo `docs/ROADMAP.md`.
 
-| Prompt                              | Fase | Estado   |
-| ----------------------------------- | ---- | -------- |
-| `fase-1-ideia/01-tendencias.md`     | 1    | entregue |
-| `fase-1-ideia/02-lista-longa.md`    | 1    | entregue |
-| `fase-1-ideia/03-convergir.md`      | 1    | entregue |
-| `fase-1-ideia/03b-evidencias-ia.md` | 1    | entregue |
-| `fase-1-ideia/04-banca.md`          | 1    | entregue |
-| `fase-2-canone/01-conexao.md`       | 2    | aceito   |
-| `fase-2-canone/02-canone.md`        | 2    | aceito   |
-| `fase-2-canone/03-banca.md`         | 2    | aceito   |
-| `fase-3-identidade/01-direcoes.md`  | 3    | aceito   |
-| `fase-3-identidade/02-identidade.md` | 3   | aceito   |
-| `fase-4-pranchas/01-map.md`         | 4    | aceito   |
-| `fase-4-pranchas/01b-map-brasil.md` | 4    | aceito   |
+| Prompt                               | Fase | Estado   |
+| ------------------------------------ | ---- | -------- |
+| `fase-1-ideia/01-tendencias.md`      | 1    | entregue |
+| `fase-1-ideia/02-lista-longa.md`     | 1    | entregue |
+| `fase-1-ideia/03-convergir.md`       | 1    | entregue |
+| `fase-1-ideia/03b-evidencias-ia.md`  | 1    | entregue |
+| `fase-1-ideia/04-banca.md`           | 1    | entregue |
+| `fase-2-canone/01-conexao.md`        | 2    | aceito   |
+| `fase-2-canone/02-canone.md`         | 2    | aceito   |
+| `fase-2-canone/03-banca.md`          | 2    | aceito   |
+| `fase-3-identidade/01-direcoes.md`   | 3    | aceito   |
+| `fase-3-identidade/02-identidade.md` | 3    | aceito   |
+| `fase-4-pranchas/01-map.md`          | 4    | aceito   |
+| `fase-4-pranchas/01b-map-brasil.md`  | 4    | aceito   |
+| `fase-4-pranchas/02-site.md`         | 4    | aceito   |
+| `fase-4-pranchas/03-sell.md`         | 4    | aceito   |
+| `fase-4-pranchas/04-model.md`        | 4    | aceito   |
+| `fase-4-pranchas/05-story.md`        | 4    | aceito   |
+| `fase-4-pranchas/06-banca.md`        | 4    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.

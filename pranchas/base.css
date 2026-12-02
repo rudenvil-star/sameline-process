@@ -48,6 +48,10 @@
   /* A mesma linha sobre o claro, como na lista de sítios do Capacity Map. */
   --mes-depois-claro: var(--fern);
   --fio: var(--spruce);
+  /* Gráficos: a barra principal em Pine e a secundária em Spruce. A lima não
+     pinta barra, porque não é data. */
+  --grafico: var(--pine);
+  --grafico-2: var(--spruce);
 
   /* Tipo: uma família, a largura faz a hierarquia */
   --fonte: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -214,6 +218,37 @@ svg {
   font-size: var(--t-pequeno);
 }
 
+/* Só para o leitor de tela: o texto existe, mas não aparece. */
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Número em tabela: alinhado à direita, com algarismos de mesma largura. */
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Componente: a data em texto, com o quadrado lima antes do mês. */
+.dia {
+  white-space: nowrap;
+}
+
+.dia::before {
+  content: "";
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-right: 0.45em;
+  background: var(--acento);
+  box-shadow: inset 0 0 0 0.08em var(--borda-acento);
+}
+
 /* A abertura: a primeira tela, sempre escura. */
 
 .abre {
@@ -235,8 +270,85 @@ svg {
   letter-spacing: -0.035em;
 }
 
+/* A última palavra do h1 e o quadrado da data não se separam na quebra. */
+.junto {
+  white-space: nowrap;
+}
+
+/* O parágrafo que segue o h1. */
+.lede {
+  max-width: 30em;
+  font-size: var(--t-m);
+  line-height: 1.4;
+}
+
+/* Componente: os fatos em linha da abertura, com o rótulo em cima. */
+.resumo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-3) var(--e-6);
+  margin-top: var(--e-6);
+  padding-top: var(--e-4);
+  border-top: 1px solid var(--fio);
+}
+
+.resumo dt {
+  font-size: var(--t-pequeno);
+  color: var(--texto-topo-2);
+}
+
+.resumo dd {
+  margin-top: 4px;
+  font-size: var(--t-m);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* Componente: o cartão da data, lima com o contorno pinho. */
+.cartao-data {
+  background: var(--acento);
+  color: var(--texto-no-acento);
+  box-shadow: inset 0 0 0 2px var(--borda-acento);
+}
+
+/* Componente: um painel de leitura no claro, em Fern, com o fio no alto. */
+.painel {
+  padding: var(--e-3);
+  border-top: 4px solid var(--texto);
+  background: var(--fundo-painel);
+  font-size: var(--t-pequeno);
+}
+
+.painel h3 {
+  font-size: var(--t-corpo);
+  font-weight: 800;
+}
+
 .secao {
   padding: var(--e-7) 0;
+}
+
+/* Duas seções claras seguidas: a segunda não repete o espaço de cima. */
+.secao.sem-topo {
+  padding-top: 0;
+}
+
+/* A cabeça de uma seção: o olho e o h2 de um lado, um parágrafo do outro. */
+.cabeca {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: var(--e-3);
+}
+
+.cabeca > p {
+  max-width: 34em;
+  color: var(--texto-2);
+}
+
+.escuro .cabeca > p {
+  color: var(--texto-escuro-2);
 }
 
 .secao h2 {
@@ -322,6 +434,51 @@ svg {
 
 .meses i.depois {
   background: var(--mes-depois);
+}
+
+/* A mesma linha sobre o claro: os meses de depois em Fern. */
+.linha-do-tempo.claro .meses i.depois {
+  background: var(--mes-depois-claro);
+}
+
+/* Para a linha que termina na data: um rótulo em cada ponta, em cima, e uma
+   legenda só, de ponta a ponta, embaixo. */
+.rotulos {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--e-2);
+  margin-bottom: var(--e-1);
+  font-size: var(--t-pequeno);
+  font-weight: 700;
+}
+
+.legenda.unica span:first-child {
+  grid-column: 1 / -1;
+  text-align: left;
+}
+
+/* A linha com o eixo dos anos, que no celular vira calendário: uma linha por
+   ano, com o rótulo do ano (b) e casas vazias (.vazio) antes do primeiro mês.
+   Os dois só aparecem no celular. Cada ano do eixo ocupa --n meses. */
+.calendario .meses b,
+.calendario .meses .vazio {
+  display: none;
+}
+
+.anos-linha {
+  display: grid;
+  grid-template-columns: repeat(var(--meses), minmax(0, 1fr));
+  gap: 6px;
+  margin-top: var(--e-1);
+  font-size: var(--t-pequeno);
+  color: var(--texto-2);
+}
+
+.anos-linha span {
+  grid-column: span var(--n, 12);
+  padding-left: 6px;
+  border-left: 1px solid var(--fio);
+  white-space: nowrap;
 }
 
 /* Duas legendas: a de antes, sob os meses de antes; a de depois, a partir do
@@ -530,6 +687,10 @@ svg {
     font-size: 2rem;
   }
 
+  .resumo {
+    gap: var(--e-2) var(--e-4);
+  }
+
   .numeros,
   .miudos,
   .sitio {
@@ -554,6 +715,37 @@ svg {
 
   .meses {
     gap: 3px;
+  }
+
+  .calendario .marcador {
+    margin-left: 0;
+  }
+
+  .rotulos {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .calendario .meses {
+    grid-template-columns: 2.75rem repeat(12, minmax(0, 1fr));
+    gap: 4px;
+    align-items: center;
+  }
+
+  .calendario .meses b {
+    display: block;
+    font-size: var(--t-pequeno);
+    font-weight: 600;
+    color: var(--texto-2);
+  }
+
+  .calendario .meses .vazio {
+    display: block;
+    visibility: hidden;
+  }
+
+  .anos-linha {
+    display: none;
   }
 
   .legenda {

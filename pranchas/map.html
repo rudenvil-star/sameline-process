@@ -6,36 +6,9 @@
   <title>Capacity Map — Sameline</title>
   <link rel="stylesheet" href="base.css">
   <style>
-    /* Capacity Map: só o que é desta prancha. */
-
-    .so-leitor {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-      white-space: nowrap;
-    }
-
-    /* A data em texto: o quadrado lima antes do mês. */
-    .dia {
-      white-space: nowrap;
-    }
-
-    .dia::before {
-      content: "";
-      display: inline-block;
-      width: 0.6em;
-      height: 0.6em;
-      margin-right: 0.45em;
-      background: var(--acento);
-      box-shadow: inset 0 0 0 0.08em var(--borda-acento);
-    }
-
-    .num {
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
+    /* Capacity Map: só o que é desta prancha. A data em texto (.dia), o
+       texto só para leitor de tela, o número de tabela, o lede e a cabeça de
+       seção estão no base.css. */
 
     /* Abertura */
 
@@ -45,12 +18,6 @@
       gap: var(--e-5);
       align-items: end;
       margin-top: var(--e-6);
-    }
-
-    .lede {
-      max-width: 30em;
-      font-size: var(--t-m);
-      line-height: 1.4;
     }
 
     .total .grande {
@@ -171,19 +138,6 @@
     }
 
     /* A lista de sítios, no claro */
-
-    .cabeca {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: end;
-      gap: var(--e-3);
-    }
-
-    .cabeca > p {
-      max-width: 34em;
-      color: var(--texto-2);
-    }
 
     .chave-linha {
       display: flex;
@@ -833,8 +787,8 @@
               <th scope="row" class="nome">16 sites</th>
               <td class="regiao">7 regions</td>
               <td class="mw">390 MW</td>
-              <td class="estado">4 validated, 12 open</td>
-              <td class="data">2 confirmed, 14 planned</td>
+              <td class="estado"><span class="junto">4 validated,</span> <span class="junto">12 open</span></td>
+              <td class="data"><span class="junto">2 confirmed,</span> <span class="junto">14 planned</span></td>
               <td class="quando"></td>
             </tr>
           </tfoot>

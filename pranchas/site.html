@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site File: Maracanaú 01 — Sameline</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* Site File: só o que é desta prancha. */
+
+    /* Abertura */
+
+    .abre-pe {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--e-5);
+      align-items: end;
+      margin-top: var(--e-6);
+    }
+
+    .estado {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e-1);
+    }
+
+    .estado div {
+      padding: 12px 20px 14px;
+    }
+
+    .estado dt {
+      font-size: var(--t-pequeno);
+      font-weight: 600;
+    }
+
+    .estado dd {
+      font-size: var(--t-m);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .selo {
+      background: var(--fundo-escuro);
+    }
+
+    .selo dt {
+      color: var(--texto-escuro-2);
+    }
+
+    /* A ficha: painéis em Fern (.painel e .resumo estão no base.css) */
+
+    .ficha {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .painel.largo2 {
+      grid-column: span 2;
+    }
+
+    .painel dl {
+      display: grid;
+      gap: var(--e-2);
+      margin-top: var(--e-2);
+    }
+
+    .painel.largo2 dl {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .painel dt {
+      color: var(--texto-2);
+    }
+
+    .painel dd {
+      font-size: var(--t-corpo);
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .painel .nota {
+      margin-top: var(--e-2);
+      color: var(--texto-2);
+    }
+
+    .preco-kw {
+      display: block;
+      margin-top: var(--e-2);
+      font-size: var(--t-g);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .parcelas {
+      width: 100%;
+      margin-top: var(--e-3);
+      border-collapse: collapse;
+    }
+
+    .parcelas th,
+    .parcelas td {
+      padding: 10px var(--e-2) 10px 0;
+      text-align: left;
+      font-weight: 400;
+      border-bottom: 1px solid var(--fio);
+    }
+
+    .parcelas th:last-child,
+    .parcelas td:last-child {
+      padding-right: 0;
+    }
+
+    .parcelas thead th {
+      font-weight: 600;
+      color: var(--texto-2);
+    }
+
+    .parcelas tbody th {
+      font-weight: 700;
+    }
+
+    .parcelas tfoot th,
+    .parcelas tfoot td {
+      border-bottom: 0;
+      border-top: 2px solid var(--texto);
+      font-weight: 800;
+    }
+
+    .parcelas .num {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .documentos {
+      margin-top: var(--e-2);
+    }
+
+    .documentos li {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--e-2);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--fio);
+    }
+
+    .documentos li:last-child {
+      border-bottom: 0;
+    }
+
+    .documentos time {
+      flex: none;
+      font-weight: 700;
+    }
+
+    /* Antes e depois: a mesma planta duas vezes */
+
+    .dupla {
+      grid-template-columns: minmax(0, 1fr);
+      align-items: start;
+      margin-top: var(--e-5);
+    }
+
+    .duas {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-4);
+    }
+
+    .vista-t {
+      margin-bottom: var(--e-2);
+      font-size: var(--t-pequeno);
+      color: var(--texto-escuro-2);
+    }
+
+    .vista-t strong {
+      display: block;
+      font-size: var(--t-m);
+      font-weight: 800;
+      color: var(--texto-escuro);
+    }
+
+    .dupla figcaption {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: var(--e-4);
+      padding-top: var(--e-3);
+      border-top: 1px solid var(--fio);
+    }
+
+    .dupla .chave {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--e-1) var(--e-4);
+      margin-top: 0;
+    }
+
+    /* A linha do tempo: 51 meses, de novembro de 2028 a janeiro de 2033.
+       O calendário do celular e o eixo dos anos estão no base.css. */
+
+    .calendario {
+      margin-top: var(--e-6);
+    }
+
+    /* Janeiro de 2033 é o último mês e o único do ano: o rótulo fecha a
+       linha na margem direita, sem traço, para não passar dela. */
+    .anos-linha .fim {
+      justify-self: end;
+      padding-left: 0;
+      border-left: 0;
+    }
+
+    .marcos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--e-5);
+      margin-top: var(--e-6);
+    }
+
+    .marcos h3 {
+      padding-bottom: var(--e-1);
+      border-bottom: 2px solid var(--texto);
+      font-size: var(--t-corpo);
+      font-weight: 800;
+    }
+
+    .marcos li {
+      display: grid;
+      grid-template-columns: 6.5rem minmax(0, 1fr);
+      gap: var(--e-2);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--fundo-painel);
+      font-size: var(--t-pequeno);
+    }
+
+    .marcos li > :first-child {
+      font-weight: 700;
+    }
+
+    /* A recusa, na faixa escura */
+
+    .recusa h2 {
+      max-width: 13em;
+    }
+
+    .passos-recusa {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .passos-recusa li {
+      padding: var(--e-3);
+      border-top: 4px solid var(--texto-escuro);
+      background: var(--fundo-topo);
+      color: var(--texto-escuro);
+      font-size: var(--t-pequeno);
+    }
+
+    .passos-recusa .quando {
+      display: block;
+      margin-bottom: var(--e-2);
+      font-size: var(--t-m);
+      font-weight: 800;
+    }
+
+    .passos-recusa strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: var(--t-corpo);
+    }
+
+    .passos-recusa li.data {
+      border-top-color: var(--borda-acento);
+      background: var(--acento);
+      color: var(--texto-no-acento);
+    }
+
+    .moral {
+      max-width: 40em;
+      margin-top: var(--e-5);
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    /* As duas pontas */
+
+    .pontas {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-6);
+      margin-top: var(--e-5);
+    }
+
+    .pontas .citacao {
+      grid-template-columns: 40px minmax(0, 1fr);
+      gap: var(--e-3);
+    }
+
+    .pontas .citacao .quadro {
+      width: 32px;
+      height: 32px;
+      margin-top: 8px;
+      box-shadow: inset 0 0 0 3px var(--borda-acento);
+    }
+
+    .pontas blockquote {
+      font-size: clamp(1.375rem, 2.2vw, 2rem);
+    }
+
+    .pontas figcaption {
+      margin-top: var(--e-3);
+      color: var(--texto-2);
+    }
+
+    .pontas figcaption strong {
+      color: var(--texto);
+    }
+
+    @media (max-width: 860px) {
+      .abre-pe,
+      .ficha,
+      .duas,
+      .dupla figcaption,
+      .dupla .chave,
+      .marcos,
+      .passos-recusa,
+      .pontas {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .painel.largo2 {
+        grid-column: auto;
+      }
+
+      .painel.largo2 dl {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .marcos {
+        gap: var(--e-4);
+      }
+
+      .pontas {
+        gap: var(--e-5);
+      }
+
+      .pontas .citacao {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--e-2);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li aria-current="page">Site Files</li>
+          <li>For plant owners</li>
+          <li>Investors</li>
+          <li>Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-sitio">
+      <div class="moldura">
+        <p class="olho">Site File</p>
+        <h1 class="largo" id="h-sitio">Maracanaú 01<span class="quadro" aria-hidden="true"></span></h1>
+        <div class="abre-pe">
+          <p class="lede">Our first site. The Fiação Jacaúna mill kept running here for 32 months under Bridge Lease. On the day it left, its grid connection passed to Carnaúba Compute, an inference operator from Fortaleza.</p>
+          <dl class="estado">
+            <div class="selo">
+              <dt>Status</dt>
+              <dd>Delivered</dd>
+            </div>
+            <div class="cartao-data">
+              <dt>Handover</dt>
+              <dd class="largo">July 2031</dd>
+            </div>
+          </dl>
+        </div>
+        <dl class="resumo">
+          <div><dt>Contracted demand</dt><dd class="largo">32 MW</dd></div>
+          <div><dt>Voltage</dt><dd class="largo">69 kV</dd></div>
+          <div><dt>Land</dt><dd class="largo">14 ha</dd></div>
+          <div><dt>Fiber</dt><dd class="largo">3 km away</dd></div>
+          <div><dt>Region</dt><dd class="largo">Greater Fortaleza, CE</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-ficha">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">The file</p>
+            <h2 id="h-ficha">Read the file.</h2>
+          </div>
+          <p>Contract, substation, land, fiber, validation and price: what a buyer opens before reserving. This site was delivered in July 2031.</p>
+        </div>
+
+        <div class="ficha">
+          <section class="painel largo2" aria-labelledby="h-contrato">
+            <h3 id="h-contrato">Contract</h3>
+            <dl>
+              <div><dt>Type</dt><dd>Distribution use contract with the local utility</dd></div>
+              <div><dt>Demand and voltage</dt><dd>32 MW at 69 kV</dd></div>
+              <div><dt>Holder until July 2031</dt><dd>Fiação Jacaúna</dd></div>
+              <div><dt>Holder since July 2031</dt><dd>Carnaúba Compute</dd></div>
+            </dl>
+            <p class="nota">Same demand, new holder. The contract never lapsed.</p>
+          </section>
+
+          <section class="painel" aria-labelledby="h-sub">
+            <h3 id="h-sub">Substation</h3>
+            <dl>
+              <div><dt>Voltage</dt><dd>69/13.8 kV, on site</dd></div>
+              <div><dt>Transformers</dt><dd>2 × 20 MVA, 40 MVA in all</dd></div>
+            </dl>
+            <p class="nota">32 MW at a 0.92 power factor needs 34.8 MVA: 15% to spare.</p>
+          </section>
+
+          <section class="painel" aria-labelledby="h-ramal">
+            <h3 id="h-ramal">Feeder</h3>
+            <dl>
+              <div><dt>Line</dt><dd>1.2 km at 69 kV</dd></div>
+              <div><dt>Runs</dt><dd>From the local utility’s line to the substation</dd></div>
+            </dl>
+          </section>
+
+          <section class="painel" aria-labelledby="h-terreno">
+            <h3 id="h-terreno">Land and sheds</h3>
+            <dl>
+              <div><dt>Land</dt><dd>14 ha</dd></div>
+              <div><dt>Sheds</dt><dd>5.6 ha, 40% of the land</dd></div>
+            </dl>
+            <p class="nota">We cleared the sheds and serviced the substation from August to October 2031.</p>
+          </section>
+
+          <section class="painel" aria-labelledby="h-fibra">
+            <h3 id="h-fibra">Fiber</h3>
+            <dl>
+              <div><dt>Distance</dt><dd>3 km away</dd></div>
+            </dl>
+          </section>
+
+          <section class="painel largo2" aria-labelledby="h-validacao">
+            <h3 id="h-validacao">Validation</h3>
+            <dl>
+              <div><dt>Load profile</dt><dd>Inference, up to the contracted demand</dd></div>
+              <div><dt>Pre-validation</dt><dd>June 2028</dd></div>
+              <div><dt>Formal validation</dt><dd>May 2031</dd></div>
+              <div><dt>Approved by the utility</dt><dd>June 2031</dd></div>
+            </dl>
+          </section>
+
+          <section class="painel largo2" aria-labelledby="h-preco">
+            <h3 id="h-preco">Price</h3>
+            <span class="preco-kw largo">R$&nbsp;3,000 per kW</span>
+            <table class="parcelas">
+              <caption class="so-leitor">Payments for Maracanaú 01, in millions of reais</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Payment</th>
+                  <th scope="col" class="num">Share</th>
+                  <th scope="col">Paid</th>
+                  <th scope="col" class="num">R$&nbsp;million</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Reservation</th><td class="num">10%</td><td>Apr 2031</td><td class="num">9.6</td></tr>
+                <tr><th scope="row">Validation</th><td class="num">40%</td><td>Jun 2031</td><td class="num">38.4</td></tr>
+                <tr><th scope="row">Handover</th><td class="num">50%</td><td><span class="dia">Jul 2031</span></td><td class="num">48.0</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><th scope="row">32,000 kW × R$&nbsp;3,000</th><td class="num">100%</td><td></td><td class="num">96.0</td></tr>
+              </tfoot>
+            </table>
+          </section>
+
+          <section class="painel largo2" aria-labelledby="h-docs">
+            <h3 id="h-docs">Documents on file</h3>
+            <ul class="documentos">
+              <li><span>Distribution use contract, 32 MW at 69 kV</span></li>
+              <li><span>Pre-validation: the utility’s prior answer for an inference load</span><time datetime="2028-06">Jun 2028</time></li>
+              <li><span>Holder-transfer commitment, signed with the Bridge Lease</span><time datetime="2028-11">Nov 2028</time></li>
+              <li><span>Utility response: training load refused</span><time datetime="2031-02">Feb 2031</time></li>
+              <li><span>Utility response: inference load approved</span><time datetime="2031-06">Jun 2031</time></li>
+              <li><span>Holder transfer to Carnaúba Compute</span><time class="dia" datetime="2031-07">Jul 2031</time></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-antes">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Before and after</p>
+            <h2 id="h-antes">Same line. New holder.</h2>
+          </div>
+          <p>The grid line, the feeder and the substation stayed where they were. The mill gave way to the hall.</p>
+        </div>
+
+        <figure class="sitio dupla">
+          <div class="duas">
+            <div>
+              <p class="vista-t"><strong>Before</strong>Fiação Jacaúna, holder until July 2031</p>
+              <div class="recorte">
+                <svg viewBox="0 0 1000 440" role="img" aria-labelledby="antes-t antes-d">
+                  <title id="antes-t">Maracanaú 01 before handover</title>
+                  <desc id="antes-d">The local utility’s grid line runs along the top. A 1.2 km feeder at 69 kV drops to the 69/13.8 kV substation on the site. The mill’s sheds cover 5.6 of the 14 hectares.</desc>
+                  <defs>
+                    <pattern id="hachura" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                      <path class="p-hachura" d="M0 0V14" />
+                    </pattern>
+                  </defs>
+                  <path class="p-curva" d="M0 150C160 120 300 180 480 150S820 110 1000 140" />
+                  <path class="p-curva" d="M0 250C180 220 320 290 520 255S840 215 1000 245" />
+                  <path class="p-curva" d="M0 350C200 325 360 385 560 350S860 320 1000 345" />
+                  <path class="p-curva" d="M0 420C220 400 380 445 600 418S880 395 1000 412" />
+                  <path class="p-rede" d="M0 48H1000" />
+                  <path class="p-poste" d="M60 36V60M180 36V60M300 36V60M420 36V60M540 36V60M660 36V60M780 36V60M900 36V60" />
+                  <rect class="p-lote" x="170" y="104" width="700" height="306" />
+                  <rect class="p-fabrica" x="420" y="150" width="408" height="210" fill="url(#hachura)" />
+                  <path class="p-ramal" d="M300 51V150" />
+                  <rect class="p-sub" x="268" y="150" width="64" height="64" />
+                  <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
+                  <path class="p-ramal" d="M332 182H396V258H420" />
+                  <circle class="p-marco" cx="200" cy="48" r="24" />
+                  <text class="p-num" x="200" y="59" text-anchor="middle">1</text>
+                  <circle class="p-marco" cx="356" cy="104" r="24" />
+                  <text class="p-num" x="356" y="115" text-anchor="middle">2</text>
+                  <circle class="p-marco" cx="220" cy="182" r="24" />
+                  <text class="p-num" x="220" y="193" text-anchor="middle">3</text>
+                  <circle class="p-marco" cx="300" cy="410" r="24" />
+                  <text class="p-num" x="300" y="421" text-anchor="middle">4</text>
+                  <circle class="p-marco" cx="828" cy="150" r="24" />
+                  <text class="p-num" x="828" y="161" text-anchor="middle">5</text>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <p class="vista-t"><strong>After</strong>Carnaúba Compute, holder since <span class="dia">July 2031</span>. The hall powered on in January 2033.</p>
+              <div class="recorte">
+                <svg viewBox="0 0 1000 440" role="img" aria-labelledby="depois-t depois-d">
+                  <title id="depois-t">Maracanaú 01 after handover</title>
+                  <desc id="depois-d">The same grid line, feeder and substation. The sheds are gone, and the data center hall of Carnaúba Compute draws power from the same substation.</desc>
+                  <path class="p-curva" d="M0 150C160 120 300 180 480 150S820 110 1000 140" />
+                  <path class="p-curva" d="M0 250C180 220 320 290 520 255S840 215 1000 245" />
+                  <path class="p-curva" d="M0 350C200 325 360 385 560 350S860 320 1000 345" />
+                  <path class="p-curva" d="M0 420C220 400 380 445 600 418S880 395 1000 412" />
+                  <path class="p-rede" d="M0 48H1000" />
+                  <path class="p-poste" d="M60 36V60M180 36V60M300 36V60M420 36V60M540 36V60M660 36V60M780 36V60M900 36V60" />
+                  <rect class="p-lote" x="170" y="104" width="700" height="306" />
+                  <path class="p-ramal" d="M300 51V150" />
+                  <rect class="p-sub" x="268" y="150" width="64" height="64" />
+                  <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
+                  <path class="p-ramal" d="M332 182H396V258H420" />
+                  <rect class="p-galpao" x="420" y="186" width="340" height="150" />
+                  <circle class="p-marco" cx="200" cy="48" r="24" />
+                  <text class="p-num" x="200" y="59" text-anchor="middle">1</text>
+                  <circle class="p-marco" cx="356" cy="104" r="24" />
+                  <text class="p-num" x="356" y="115" text-anchor="middle">2</text>
+                  <circle class="p-marco" cx="220" cy="182" r="24" />
+                  <text class="p-num" x="220" y="193" text-anchor="middle">3</text>
+                  <circle class="p-marco" cx="300" cy="410" r="24" />
+                  <text class="p-num" x="300" y="421" text-anchor="middle">4</text>
+                  <circle class="p-marco" cx="760" cy="336" r="24" />
+                  <text class="p-num" x="760" y="347" text-anchor="middle">6</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <p>Site plan, schematic. The grid line, the feeder and the substation stay; the contract changes holder.</p>
+            <ol class="chave">
+              <li><b>1</b>Grid line of the local utility</li>
+              <li><b>2</b>Feeder, 1.2 km at 69 kV</li>
+              <li><b>3</b>Substation, 69/13.8 kV</li>
+              <li><b>4</b>Land, 14 ha</li>
+              <li><b>5</b>Mill sheds, 5.6 ha, cleared from August to October 2031</li>
+              <li><b>6</b>Data center hall, powered on in January 2033</li>
+            </ol>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-tempo">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Timeline</p>
+            <h2 id="h-tempo">March 2028 to January 2033.</h2>
+          </div>
+          <p>From the Bridge Lease to power at the data center: 32 months of the mill running, the handover, then 18 months of build.</p>
+        </div>
+
+        <div class="linha-do-tempo claro calendario" style="--meses: 51; --antes: 32" aria-hidden="true">
+          <p class="marcador">Handover, July 2031</p>
+          <div class="meses">
+            <b>2028</b><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i></i><i></i>
+            <b>2029</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>2030</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>2031</b><i></i><i></i><i></i><i></i><i></i><i></i><i class="data"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i>
+            <b>2032</b><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i><i class="depois"></i>
+            <b>2033</b><i class="depois"></i>
+          </div>
+          <p class="anos-linha"><span style="--n: 2">2028</span><span>2029</span><span>2030</span><span>2031</span><span>2032</span><span class="fim" style="--n: 1">2033</span></p>
+          <p class="legenda"><span>Before: the mill runs, under Bridge Lease</span><span>After: Carnaúba builds</span></p>
+        </div>
+
+        <div class="marcos">
+          <section aria-labelledby="h-m1">
+            <h3 id="h-m1">Before the Bridge Lease</h3>
+            <ol>
+              <li><time datetime="2028-03">Mar 2028</time><span>Fiação Jacaúna asks for a Contract Check.</span></li>
+              <li><time datetime="2028-06">Jun 2028</time><span>Pre-validation: we study the substation and the feeder, and consult the local utility.</span></li>
+            </ol>
+          </section>
+          <section aria-labelledby="h-m2">
+            <h3 id="h-m2">Under Bridge Lease</h3>
+            <ol>
+              <li><time datetime="2028-11">Nov 2028</time><span>Bridge Lease and holder-transfer commitment signed.</span></li>
+              <li><span>Dec 2028<br>to Jul 2031</span><span>The mill keeps running and pays rent: 32 months.</span></li>
+              <li><time datetime="2030-09">Sep 2030</time><span>A training cluster reserves the site. Its 10% is held in deposit.</span></li>
+              <li><time datetime="2031-02">Feb 2031</time><span>The utility refuses the swinging load. The deposit goes back.</span></li>
+              <li><time datetime="2031-04">Apr 2031</time><span>Carnaúba Compute reserves the site, for inference.</span></li>
+              <li><time datetime="2031-05">May 2031</time><span>Formal validation.</span></li>
+              <li><time datetime="2031-06">Jun 2031</time><span>The utility approves the load.</span></li>
+            </ol>
+          </section>
+          <section aria-labelledby="h-m3">
+            <h3 id="h-m3">Handover and build</h3>
+            <ol>
+              <li><time class="dia" datetime="2031-07">Jul 2031</time><span>The mill leaves, and the utility switches the holder: handover.</span></li>
+              <li><span>Aug to Oct 2031</span><span>We clear the sheds and service the substation.</span></li>
+              <li><time datetime="2033-01">Jan 2033</time><span>The Carnaúba data center powers on, 18 months after handover.</span></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao escuro recusa" aria-labelledby="h-recusa">
+      <div class="moldura">
+        <p class="olho">The refusal</p>
+        <h2 id="h-recusa">Refused in February. Delivered in July.</h2>
+        <ol class="passos-recusa">
+          <li><span class="quando largo">Sep 2030</span><strong>A training cluster reserves.</strong>Its 10% is held in deposit.</li>
+          <li><span class="quando largo">Feb 2031</span><strong>The utility says no.</strong>A training load swings in seconds, and on a 69 kV feeder it tends to be refused. The deposit goes back.</li>
+          <li><span class="quando largo">Apr 2031</span><strong>Carnaúba Compute reserves.</strong>An inference load: steady, up to the contracted demand.</li>
+          <li class="data"><span class="quando largo">Jul 2031</span><strong>Handover, on the date.</strong>The refusal came before the mill left, so the date never moved.</li>
+        </ol>
+        <p class="moral">That is what validation sells. If the utility says no, the risk stays with us, not with you.</p>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-pontas">
+      <div class="moldura">
+        <p class="olho">Both ends</p>
+        <h2 id="h-pontas">Both sides of the date.</h2>
+        <div class="pontas">
+          <figure class="citacao">
+            <span class="quadro" aria-hidden="true"></span>
+            <blockquote>
+              <p>“In 2028, our grid contract was a penalty waiting to happen. Sameline paid for it, and we kept the mill running until the day we left.”</p>
+            </blockquote>
+            <figcaption><strong>Sérgio Benevides</strong>, CFO, Fiação Jacaúna. Sold the plant in 2028 and moved production to another plant in 2031.</figcaption>
+          </figure>
+          <figure class="citacao">
+            <span class="quadro" aria-hidden="true"></span>
+            <blockquote>
+              <p>“We built the hall in eighteen months. When it was done, the power was already there, under our name.”</p>
+            </blockquote>
+            <figcaption><strong>Renata Okubo</strong>, Director of Infrastructure, Carnaúba Compute. Bought Maracanaú 01 in 2031.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Sameline</p>
+    </div>
+  </footer>
+</body>
+</html>

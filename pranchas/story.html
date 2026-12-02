@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Story — Sameline</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* Story: só o que é desta prancha. */
+
+    /* Abertura: a citação sobre o escuro */
+
+    .abre .citacao {
+      max-width: 1080px;
+      margin-top: var(--e-6);
+    }
+
+    .abre .citacao figcaption {
+      color: var(--texto-topo-2);
+    }
+
+    .abre .citacao figcaption strong {
+      color: var(--texto-topo);
+    }
+
+    /* A origem */
+
+    .origem-texto {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-6);
+      margin-top: var(--e-5);
+    }
+
+    .origem-texto p {
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    .origem-texto p + p {
+      margin-top: var(--e-3);
+    }
+
+    .origem-texto .ideia p {
+      font-size: var(--t-corpo);
+      line-height: var(--entrelinha);
+      color: var(--texto-2);
+    }
+
+    .origem-texto .ideia p + p {
+      margin-top: var(--e-2);
+    }
+
+    .origem-texto .ideia strong {
+      color: var(--texto);
+    }
+
+    .espera {
+      margin-top: var(--e-6);
+    }
+
+    /* Os anos */
+
+    .anos-historia {
+      margin-top: var(--e-5);
+      border-bottom: 1px solid var(--fio);
+    }
+
+    .anos-historia li {
+      display: grid;
+      grid-template-columns: 12rem minmax(0, 1fr);
+      gap: var(--e-4);
+      padding: var(--e-3) 0;
+      border-top: 1px solid var(--fio);
+    }
+
+    .anos-historia time {
+      font-size: var(--t-g);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .anos-historia p {
+      max-width: 40em;
+      font-size: var(--t-m);
+      line-height: 1.35;
+    }
+
+    .anos-historia p + p {
+      margin-top: var(--e-1);
+    }
+
+    .anos-historia small {
+      display: block;
+      margin-top: var(--e-1);
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    /* Hoje: quatro números na faixa escura */
+
+    .hoje .numeros {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    /* Os fundadores: nome e biografia, sem retrato */
+
+    .fundadores {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .fundadores .painel {
+      padding: var(--e-4);
+      font-size: var(--t-corpo);
+    }
+
+    .fundadores h3 {
+      font-size: var(--t-g);
+      line-height: 1;
+    }
+
+    .fundadores .cargo {
+      margin-top: var(--e-1);
+      font-weight: 700;
+      color: var(--texto-2);
+    }
+
+    .fundadores .bio {
+      margin-top: var(--e-3);
+    }
+
+    @media (max-width: 860px) {
+      .origem-texto,
+      .fundadores {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .origem-texto {
+        gap: var(--e-4);
+      }
+
+      .origem-texto p {
+        font-size: var(--t-corpo);
+      }
+
+      /* Quatro anos de obra: uma linha por ano, com o rótulo do ano. */
+      .espera .meses {
+        grid-template-columns: 3.75rem repeat(12, minmax(0, 1fr));
+      }
+
+      .anos-historia li {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--e-1);
+      }
+
+      .anos-historia time {
+        font-size: 2rem;
+      }
+
+      .anos-historia p {
+        font-size: var(--t-corpo);
+      }
+
+      .hoje .numeros {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      }
+
+      .fundadores .painel {
+        padding: var(--e-3);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li>Site Files</li>
+          <li>For plant owners</li>
+          <li>Investors</li>
+          <li aria-current="page">Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-historia">
+      <div class="moldura">
+        <p class="olho">Story</p>
+        <h1 class="largo" id="h-historia">The power<br>was <span class="junto">there<span class="quadro" aria-hidden="true"></span></span></h1>
+        <figure class="citacao">
+          <span class="quadro" aria-hidden="true"></span>
+          <blockquote>
+            <p>“We don’t sell land. We sell the date the power comes on.”</p>
+          </blockquote>
+          <figcaption><strong>Melon Dusk</strong>, co-founder and CEO</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-origem">
+      <div class="moldura">
+        <p class="olho">2026</p>
+        <h2 id="h-origem">Three kilometers. Four years.</h2>
+        <div class="origem-texto">
+          <div>
+            <p>In 2026, Melon Dusk watched a 30 MW plant end its grid contract.</p>
+            <p>Months later, three kilometers away, a data center asked to connect. The answer was four years of works.</p>
+          </div>
+          <div class="ideia">
+            <p>The capacity had disappeared between one owner and the next. The rule to keep it already existed. <strong>Since 2021, a high-voltage contract can change holder on the same terms</strong>, when both consumers agree (ANEEL Normative Resolution 1,000, art. 139).</p>
+            <p>What was missing were plants with a reason to leave. The tax reform of 2023 was about to supply them: <strong>the state ICMS tax would fall from 2029 and end in 2033</strong>, and with it the reason many plants were where they were (Constitutional Amendment 132).</p>
+            <p>So we buy the contract years before the plant leaves, and hand it over, validated, on the day it does.</p>
+          </div>
+        </div>
+
+        <div class="linha-do-tempo claro calendario espera" style="--meses: 48; --antes: 47" aria-hidden="true">
+          <p class="rotulos"><span>Months later: a data center asks to connect</span><span>Four years later: the works end</span></p>
+          <div class="meses">
+            <b>Year 1</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>Year 2</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>Year 3</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>Year 4</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="data"></i>
+          </div>
+          <p class="anos-linha"><span>Year 1</span><span>Year 2</span><span>Year 3</span><span>Year 4</span></p>
+          <p class="legenda unica"><span>Four years of grid works, three kilometers from a connection that had lapsed months before. Each square is a month.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao sem-topo" aria-labelledby="h-anos">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">2026 to 2035</p>
+            <h2 id="h-anos">From one site to seven regions.</h2>
+          </div>
+          <p>The years in order, from the first idea to the end of 2035.</p>
+        </div>
+        <ol class="anos-historia">
+          <li>
+            <time>2026</time>
+            <div><p>A 30 MW plant ends its contract. Months later, a data center three kilometers away is told to wait four years.</p></div>
+          </li>
+          <li>
+            <time>2027</time>
+            <div><p>On 15 March, Melon Dusk and Peter The’ill found Sameline in São Paulo.</p></div>
+          </li>
+          <li>
+            <time>2028</time>
+            <div>
+              <p>In November, we sign the first Bridge Lease: Maracanaú 01, a 32 MW mill in Greater Fortaleza.</p>
+              <p>The same year, we open the Fortaleza office.</p>
+            </div>
+          </li>
+          <li>
+            <time>2029</time>
+            <div><p>The first ICMS cut: the tax falls to nine tenths, and the incentives with it. Our first site was already signed.</p></div>
+          </li>
+          <li>
+            <time>2031<span class="quadro" aria-hidden="true"></span></time>
+            <div>
+              <p>In July, the first handover. The mill at Maracanaú 01 leaves, and the local utility switches the holder to Carnaúba Compute, an inference operator from Fortaleza.</p>
+            </div>
+          </li>
+          <li>
+            <time>2032</time>
+            <div><p>We open the Curitiba office.</p></div>
+          </li>
+          <li>
+            <time>2033</time>
+            <div><p>ICMS ends, as the 2023 reform set, and plants built for the incentive lose their reason to stay.</p></div>
+          </li>
+          <li>
+            <time>2035</time>
+            <div><p>22 sites and 560 MW delivered since 2031.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao escuro hoje" aria-labelledby="h-hoje">
+      <div class="moldura">
+        <p class="olho">Today, at the end of 2035</p>
+        <h2 id="h-hoje">Where we are now.</h2>
+        <div class="numeros">
+          <div>
+            <span class="grande largo">80</span>
+            <p>people</p>
+          </div>
+          <div>
+            <span class="grande largo">7</span>
+            <p>regions</p>
+          </div>
+          <div>
+            <span class="grande largo">14</span>
+            <p>data center operators as buyers</p>
+          </div>
+          <div>
+            <span class="grande largo">8</span>
+            <p>distribution utilities with a validated transfer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-fundadores">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Founders</p>
+            <h2 id="h-fundadores">An engineer and a financier.</h2>
+          </div>
+          <p>They founded Sameline in São Paulo, on 15 March 2027.</p>
+        </div>
+        <div class="fundadores">
+          <section class="painel" aria-labelledby="h-dusk">
+            <h3 class="largo" id="h-dusk">Melon Dusk</h3>
+            <p class="cargo">Co-founder and CEO</p>
+            <p class="bio">An electrical engineer from Fortaleza. Eleven years in connection studies at a distribution utility in Brazil’s Northeast.</p>
+          </section>
+          <section class="painel" aria-labelledby="h-theill">
+            <h3 class="largo" id="h-theill">Peter The’ill</h3>
+            <p class="cargo">Co-founder and CFO</p>
+            <p class="bio">Nine years at an infrastructure fund, structuring sale-and-leaseback deals. Designed the Bridge Lease.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Sameline</p>
+    </div>
+  </footer>
+</body>
+</html>

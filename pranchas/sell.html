@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For plant owners — Sameline</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* For plant owners: só o que é desta prancha. */
+
+    .abre .lede {
+      margin-top: var(--e-6);
+    }
+
+
+    /* Duas saídas */
+
+    .saidas {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .saidas .painel {
+      padding: var(--e-4);
+    }
+
+    .saidas h3 {
+      font-size: var(--t-m);
+    }
+
+    .saidas ol {
+      margin-top: var(--e-3);
+    }
+
+    .saidas li {
+      padding: var(--e-2) 0;
+      border-top: 1px solid var(--fio);
+      font-size: var(--t-corpo);
+    }
+
+    .saidas li strong {
+      display: block;
+      font-size: var(--t-pequeno);
+      font-weight: 700;
+      color: var(--texto-2);
+    }
+
+    .regra {
+      display: block;
+      margin-top: 4px;
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    /* A saída com a Sameline: o painel escuro, como a planta. */
+    .saidas .com {
+      border-top-color: var(--borda-acento);
+      background: var(--fundo-topo);
+      color: var(--texto-topo);
+    }
+
+    .saidas .com li {
+      border-top-color: var(--fio);
+    }
+
+    .saidas .com li strong {
+      color: var(--texto-topo-2);
+    }
+
+    .fonte-regra {
+      margin-top: var(--e-3);
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    /* A oferta: os quatro passos do vendedor */
+
+    .oferta .paradas {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
+      margin-top: var(--e-5);
+    }
+
+    .paradas .lista {
+      margin: var(--e-1) 0;
+      padding-left: 1.1em;
+      list-style: disc;
+    }
+
+    /* A lista dentro do cartão não é cartão. */
+    .paradas .lista li {
+      padding: 0;
+      border: 0;
+      background: none;
+    }
+
+    .paradas p + p {
+      margin-top: var(--e-1);
+    }
+
+    /* O caso */
+
+    .caso .linha-do-tempo {
+      margin-top: var(--e-5);
+    }
+
+    /* A linha do caso termina na data: os rótulos das pontas e a legenda
+       única estão no base.css. */
+
+    .contas {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .contas > div {
+      padding: var(--e-3);
+    }
+
+    .contas .painel {
+      font-size: var(--t-corpo);
+    }
+
+    .contas strong {
+      display: block;
+      margin-bottom: var(--e-1);
+      font-size: var(--t-g);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .contas .conta {
+      display: block;
+      margin-top: var(--e-1);
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    .contas .cartao-data .conta {
+      color: var(--texto-no-acento);
+    }
+
+    /* Quem pode vender */
+
+    .criterios {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .criterios strong {
+      display: block;
+      margin-bottom: var(--e-1);
+      font-size: var(--t-m);
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    @media (max-width: 860px) {
+      .saidas,
+      .oferta .paradas,
+      .contas,
+      .criterios {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .saidas .painel {
+        padding: var(--e-3);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li>Capacity Map</li>
+          <li>Site Files</li>
+          <li aria-current="page">For plant owners</li>
+          <li>Investors</li>
+          <li>Story</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-vender">
+      <div class="moldura">
+        <p class="olho">For plant owners</p>
+        <h1 class="largo" id="h-vender">Sell now.<br>Leave later<span class="quadro" aria-hidden="true"></span></h1>
+        <p class="lede">We buy your property and your place in the grid contract years before you move. You keep running the plant, with the contract in your name, until the day you leave.</p>
+        <dl class="resumo">
+          <div><dt>Indicative offer</dt><dd class="largo">10 business days</dd></div>
+          <div><dt>Rent while you stay</dt><dd class="largo">9% a year on the price</dd></div>
+          <div><dt>Exit notice</dt><dd class="largo">180 days</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-saidas">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Leaving</p>
+            <h2 id="h-saidas">Two ways to leave.</h2>
+          </div>
+          <p>Your grid contract has rules for the plant that leaves. They are public.</p>
+        </div>
+
+        <div class="saidas">
+          <section class="painel" aria-labelledby="h-sozinho">
+            <h3 id="h-sozinho">On your own</h3>
+            <ol>
+              <li><strong>To reduce demand</strong>Give the utility 180 days’ notice.<span class="regra">ANEEL REN 1,000, art. 155</span></li>
+              <li><strong>To end the contract early</strong>Pay 6 months of demand, at 69 or 138 kV. A minimum for the months left can be added.<span class="regra">ANEEL REN 1,000, art. 140, § 7, and art. 142, I</span></li>
+              <li><strong>When the contract ends</strong>The connection is deactivated until someone asks for a new one.<span class="regra">ANEEL REN 1,000, art. 140, § 9</span></li>
+            </ol>
+          </section>
+          <section class="painel com" aria-labelledby="h-com">
+            <h3 id="h-com">With Sameline</h3>
+            <ol>
+              <li><strong>Years before you move</strong>We pay you on the day you sign the Bridge Lease.</li>
+              <li><strong>Until you leave</strong>You keep running, as the holder, and pay 9% a year on the price.</li>
+              <li><strong>On your exit day</strong>The contract carries on with the next holder: same demand, same terms.</li>
+            </ol>
+          </section>
+        </div>
+        <p class="fonte-regra">Rules: ANEEL Normative Resolution 1,000/2021. Its art. 139 lets a group A contract, such as yours at 69 or 138 kV, change holder on the same terms when both consumers agree.</p>
+      </div>
+    </section>
+
+    <section class="secao oferta" aria-labelledby="h-oferta">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">The offer</p>
+            <h2 id="h-oferta">Four steps. One date.</h2>
+          </div>
+          <p>You set the last date: your exit.</p>
+        </div>
+        <ol class="paradas">
+          <li>
+            <span class="n">01</span><span class="nome">Contract Check</span>
+            <p>Tell us:</p>
+            <ul class="lista">
+              <li>your utility</li>
+              <li>your voltage</li>
+              <li>your contracted demand</li>
+              <li>your contract term</li>
+              <li>when you plan to leave</li>
+            </ul>
+            <p>You get an indicative offer in ten business days.</p>
+          </li>
+          <li>
+            <span class="n">02</span><span class="nome">Pre-validation</span>
+            <p>Our engineers study the substation, the feeder and the fiber, and consult the utility about an inference load up to your contracted demand.</p>
+            <p>Six in ten sites stop here.</p>
+          </li>
+          <li>
+            <span class="n">03</span><span class="nome">Bridge Lease</span>
+            <p>We buy the property and your place in the contract, then lease them back. On average, we pay R$&nbsp;1,600 per kW of contracted demand.</p>
+            <p>On the same day, you sign the commitment to agree the holder transfer with the buyer we name. You give us a power of attorney to sign that agreement for you, and the right to pay the demand to the utility if you don’t.</p>
+            <p>You keep running and keep the contract in your name. You pay 9% a year on the price, every month, until you leave.</p>
+          </li>
+          <li class="data">
+            <span class="n">04</span><span class="nome">Exit</span>
+            <p>Give us 180 days’ notice of your exit date, the same notice a demand reduction takes.</p>
+            <p>On that day, the utility switches the holder, and you leave.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao caso" aria-labelledby="h-caso">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">A case: Maracanaú 01, Greater Fortaleza, CE</p>
+            <h2 id="h-caso">Paid in 2028. Out in 2031.</h2>
+          </div>
+          <p>Fiação Jacaúna ran a 32 MW mill in Maracanaú. It asked for a Contract Check in March 2028 and signed the Bridge Lease in November. In 2031, it moved production to another plant.</p>
+        </div>
+
+        <div class="linha-do-tempo claro calendario" style="--meses: 33; --antes: 32" aria-hidden="true">
+          <p class="rotulos"><span>Nov 2028: Bridge Lease, paid on signing</span><span>Jul 2031: exit</span></p>
+          <div class="meses">
+            <b>2028</b><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i class="vazio"></i><i></i><i></i>
+            <b>2029</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>2030</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <b>2031</b><i></i><i></i><i></i><i></i><i></i><i></i><i class="data"></i>
+          </div>
+          <p class="anos-linha"><span style="--n: 2">2028</span><span>2029</span><span>2030</span><span style="--n: 7">2031</span></p>
+          <p class="legenda unica"><span>The mill keeps running, under Bridge Lease. Each square is a month.</span></p>
+        </div>
+
+        <div class="contas">
+          <div class="painel">
+            <strong class="largo">R$&nbsp;51.2 million</strong>
+            paid on signing, in November 2028, for the property and the contract
+          </div>
+          <div class="painel">
+            <strong class="largo">R$&nbsp;384,000</strong>
+            rent a month for 32 months: R$&nbsp;12.3 million in all
+            <span class="conta">9% a year on R$&nbsp;51.2 million, paid monthly</span>
+          </div>
+          <div class="cartao-data">
+            <strong class="largo">July 2031</strong>
+            exit, on the date
+            <span class="conta">The utility switched the holder to Carnaúba Compute, an inference operator.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao escuro" aria-labelledby="h-numeros">
+      <div class="moldura">
+        <p class="olho">Since 2028</p>
+        <h2 id="h-numeros">Six in ten stop before we buy.</h2>
+        <div class="numeros">
+          <div>
+            <span class="grande largo">1,300</span>
+            <p>Contract Checks since 2028</p>
+          </div>
+          <div>
+            <span class="grande largo">38 of 95</span>
+            <p>sites bought, of the sites we studied</p>
+          </div>
+        </div>
+        <ul class="miudos">
+          <li><strong class="largo">57</strong><span>sites refused at pre-validation</span></li>
+          <li><strong class="largo">33 of 38</strong><span>plants in states that offered ICMS tax incentives, phased out from 2029 and ended in 2033</span></li>
+          <li><strong class="largo">5 of 38</strong><span>plants in inland São Paulo, consolidating</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-quem">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Who can sell</p>
+            <h2 id="h-quem">Check your contract.</h2>
+          </div>
+          <p>If your plant fits all four, ask for a Contract Check.</p>
+        </div>
+        <ul class="criterios">
+          <li class="painel"><strong class="largo">10 to 60 MW</strong>of contracted demand</li>
+          <li class="painel"><strong class="largo">69 or 138 kV</strong>connection voltage</li>
+          <li class="painel"><strong class="largo">Consolidating or leaving</strong>a plant you plan to close or merge into another</li>
+          <li class="painel"><strong class="largo">Distribution only</strong>on the local utility’s grid; we don’t buy sites on the transmission grid</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao sem-topo" aria-label="A seller">
+      <div class="moldura">
+        <figure class="citacao">
+          <span class="quadro" aria-hidden="true"></span>
+          <blockquote>
+            <p>“In 2028, our grid contract was a penalty waiting to happen. Sameline paid for it, and we kept the mill running until the day we left.”</p>
+          </blockquote>
+          <figcaption><strong>Sérgio Benevides</strong>, CFO, Fiação Jacaúna</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Sameline</p>
+    </div>
+  </footer>
+</body>
+</html>

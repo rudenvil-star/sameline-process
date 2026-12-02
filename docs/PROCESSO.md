@@ -9,10 +9,10 @@ used" do formulário.
 Só o que foi de fato usado. Uma linha por ferramenta, atualizada a cada entrada
 nova do diário.
 
-| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Fases         |
-| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas; três direções de identidade com pilotos em HTML e CSS, contraste por script e conferência de nomes na web com um subagente de pesquisa; a lista de sítios do Capacity Map, com as contas conferidas por script, e as pranchas, com o mapa do Brasil gerado do Natural Earth por script | 0, 1, 2, 3, 4 |
-| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes                                                                                                                                                                                                                                                                                                                                                                                                              | 1, 2          |
+| Ferramenta                    | Para quê                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Fases         |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| Claude Code (Claude Opus 5.5) | análise do modelo de operação, roadmap, documentos-guia, templates, script de captura; pesquisa de tendências com três subagentes em paralelo e busca na web; consolidação; evidências finais e dossiê das candidatas; pesquisa normativa e de mercado com agentes de leitura; o cânone e as contas dele; crítica do cânone com a banca isolada, conferência dos achados nas fontes, correções e síntese das duas bancas; três direções de identidade com pilotos em HTML e CSS, contraste por script e conferência de nomes na web com um subagente de pesquisa; a lista de sítios do Capacity Map, com as contas conferidas por script, e as pranchas, com o mapa do Brasil gerado do Natural Earth por script; o Site File, For plant owners, Investors e Story, com a skill de visualização de dados e o validador de paleta nos gráficos, e um subagente de leitura conferindo cada prancha contra o cânone em paralelo; a crítica do site com a banca isolada, a reabertura das fontes dos achados com subagentes de leitura da web, as correções e a síntese das duas bancas | 0, 1, 2, 3, 4 |
+| Codex                         | geração independente de 25 empresas, registro bruto e organização da lista longa; crítica independente das quatro finalistas com pesquisa web, síntese e comparação dos pareceres das IAs; crítica independente do cânone com banca isolada, contas refeitas e conferência de fontes e concorrentes; crítica independente do site com banca isolada, leitura de capturas desktop/mobile, conferência de contas e nomes e preservação do parecer bruto                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 1, 2, 4       |
 
 ## Como registrar
 
@@ -614,3 +614,210 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Aceite:** em 01/12/2026, o proprietário aprovou o `map.html`, com a lista
   dos 16 sítios no cânone e o mapa do Brasil, e autorizou o commit:
   "aprovada, pode fazer o commit".
+
+### 2026-12-01 — Fase 4 — Os prompts do resto da fase
+
+- **Fiz:** escrevi, sem executar, cinco prompts em `Prompts/fase-4-pranchas/`:
+  `02-site` (Site File de Maracanaú 01), `03-sell` (For plant owners),
+  `04-model` (Investors), `05-banca` (a banca lê o site, no Codex e no Claude
+  Code) e `06-story` (opcional, o primeiro corte).
+- **IA:** Claude Code (Claude Opus 5.5) — os prompts, com a releitura do
+  enunciado e do cânone e as contas que cada prancha vai pedir.
+- **Funcionou:** reler o enunciado achou uma lacuna: "what makes it possible
+  in 2035" não aparece em nenhuma página do núcleo, e a Story, onde caberia, é
+  a primeira a cair no corte. O prompt do Investors passou a levar o "por que
+  2035". Cada prompt diz a única adição ao cânone que autoriza: a ficha
+  técnica de Maracanaú 01 e a coluna do estoque em Bridge Lease por ano.
+- **Não funcionou:** as contas acharam um risco de narrativa que o cânone não
+  responde: o estoque em Bridge Lease cai desde o pico de 2032, e 2036 tem só
+  quatro entregas, contra seis em 2035. Um investidor perguntaria "e depois de
+  2035?". O prompt do Investors não mostra a curva futura até o proprietário
+  decidir a resposta.
+- **Decidiu:** o proprietário pediu os prompts. Propostas da IA, à espera de
+  aceite: o "por que 2035" no Investors, a Story opcional, a banca depois do
+  núcleo, nas duas IAs, e o Investors sem curva depois de 2035. Sem commit.
+
+### 2026-12-01 — Fase 4 — O proprietário decide sobre os prompts
+
+- **Fiz:** registrei as decisões do proprietário sobre os prompts da fase. O
+  "por que 2035" entrou na descrição do Investors, na lista de pranchas do
+  Roadmap. A Story deixou de ser opcional e trocou de lugar com a banca: virou
+  `05-story`, e a banca, `06-banca`, para ler o site inteiro.
+- **IA:** Claude Code (Claude Opus 5.5) — a renumeração e os registros.
+- **Funcionou:** com a troca de ordem, a única página com os fundadores-paródia
+  passa pela banca antes da publicação: o risco de recepção que o diário já
+  apontava ganha um leitor de fora.
+- **Não funcionou:** nada na execução. O prompt da banca ganhou uma regra:
+  achado sobre os fundadores vai ao proprietário, sem mudar a página, porque a
+  decisão já é dele.
+- **Decidiu:** o proprietário: "pode atualizar", para o "por que 2035" no
+  Investors, e "Pode manter, o tempo vai dar", para a Story. A pergunta "e
+  depois de 2035?" espera o parecer da banca. Sem commit.
+
+### 2026-12-01 — Fase 4 — Site File: a ficha de Maracanaú 01 e a prancha
+
+- **Fiz:** executei `fase-4-pranchas/02-site.md`, o primeiro de quatro prompts
+  que o proprietário pediu em sequência, do 02 ao 05. Primeiro o cânone: a
+  lista Ficha, ao fim de Um sítio completo: Maracanaú 01, com o preço de
+  R$ 96,0 mi nas três parcelas, a subestação de 69/13,8 kV com dois
+  transformadores de 20 MVA, o ramal de 1,2 km e as naves de 5,6 ha. Depois
+  `pranchas/site.html`: a abertura com a troca em lima, a ficha em painéis, a
+  planta antes e depois com as naves a 40% do lote, a linha de 51 meses, a
+  recusa na faixa escura e as duas citações. A data em texto (`.dia`) e outros
+  quatro componentes do `map.html` foram para o `base.css`, e o `map.html`
+  manteve as alturas na captura.
+- **IA:** Claude Code (Claude Opus 5.5) — a ficha e as contas, a prancha e a
+  revisão das capturas. Em paralelo, um subagente de leitura (Explore, que não
+  tem ferramenta de edição) conferiu a página contra o cânone enquanto eu
+  escrevia a prancha seguinte.
+- **Funcionou:** os 51 meses viravam quadrados de 4 px no celular, como o
+  prompt previa. A linha virou um calendário, uma linha por ano, e o mês da
+  troca caiu sozinho na linha de 2031. O componente foi para o `base.css` e
+  serviu também ao For plant owners e à Story.
+- **Não funcionou:** a conferência de fora achou um erro que eu não vi. A
+  planta dizia "hall, since July 2031" e "sheds, until handover", mas as naves
+  foram desmontadas de agosto a outubro de 2031, e o galpão ligou em janeiro de
+  2033. Ela também tirou "This file is closed", que não é estado do cânone, e
+  trocou o Bridge Lease da lista de documentos, contrato do lado da Sameline,
+  pelo compromisso de troca. Rejeitei um achado: a linha começa em novembro de
+  2028 porque o prompt a pede "do Bridge Lease à energia". Na primeira
+  captura, a coluna de reais das parcelas saiu alinhada à esquerda, porque a
+  regra da tabela vencia o `.num`.
+- **Decidiu:** o proprietário pediu o 02 ao 05 em sequência, "ou
+  paralelizando o que puder"; como o `AGENTS.md` não deixa subagente editar,
+  só a conferência foi paralela. Propostas da IA, à espera de aceite: os dois
+  transformadores de 20 MVA, o ramal de 1,2 km, as naves de 5,6 ha, o
+  calendário no celular e o título "Same line. New holder." Sem commit.
+
+### 2026-12-01 — Fase 4 — For plant owners
+
+- **Fiz:** executei `fase-4-pranchas/03-sell.md`: `pranchas/sell.html`, com
+  "Sell now. Leave later.", as duas saídas lado a lado (as regras da REN 1.000,
+  com o artigo de cada uma, contra a saída com a Sameline), os quatro passos
+  com o Contract Check em lista e a saída em lima, o caso da Fiação Jacaúna com
+  a linha de 32 meses, a faixa dos números, quem pode vender e a citação de
+  Sérgio Benevides. Sem mudança no cânone.
+- **IA:** Claude Code (Claude Opus 5.5) — a prancha e a revisão das capturas;
+  um subagente de leitura conferiu a página contra o cânone.
+- **Funcionou:** a conferência contou 59 fatos, nenhum fora do cânone, e as
+  contas fecham na tela: 9% ao ano sobre R$ 51,2 mi dá R$ 384 mil por mês, e
+  32 meses dão os R$ 12,3 mi do cânone.
+- **Não funcionou:** "The contract carries on with a data center" prometia
+  mais que o cânone. Se a fábrica sai antes de haver comprador validado, a
+  titular passa a ser a própria Sameline (Produto › Por trás); virou "the next
+  holder". Na primeira captura, a lista do Contract Check herdou o estilo de
+  cartão do `.paradas`, e "R$" quebrava longe do número no celular.
+- **Decidiu:** propostas da IA, à espera de aceite: o título "Sell now. Leave
+  later."; a compra média de R$ 1.600 por kW na página do vendedor, dita como
+  média, como o prompt permite; e a saída com a Sameline num painel escuro.
+  Sem commit.
+
+### 2026-12-01 — Fase 4 — Investors: o estoque por ano no cânone e a prancha
+
+- **Fiz:** executei `fase-4-pranchas/04-model.md`. Primeiro o cânone: a
+  coluna "Em Bridge Lease no fim do ano" em Lugares e datas › Por ano, com a
+  conta acumulada abaixo, conferida por script contra a própria tabela; deu o
+  pico de 503 MW em 2032 e os 16 sítios e 390 MW de 2035 que o cânone já
+  tinha. Depois `pranchas/model.html`: os três números de 2035; quem paga,
+  quanto e quando; a cascata de um kW; o portfólio ano a ano, com a tabela ao
+  lado; a faixa de 2035, da receita ao resultado; o mercado; o "por que 2035"
+  numa grade de anos por frente (a regra, a reforma, a fila e a carga, a
+  Sameline); por que ela lidera; e Maracanaú 01 do começo ao fim. No
+  `base.css`, os tokens `--grafico` e `--grafico-2`, com a regra no `GUIA.md`.
+- **IA:** Claude Code (Claude Opus 5.5) — a coluna e as contas; a skill
+  `dataviz`, carregada antes do primeiro gráfico, com o validador de paleta;
+  a prancha; um script descartável que mediu a rolagem horizontal; e um
+  subagente de leitura que conferiu a página contra o cânone.
+- **Funcionou:** a conferência de fora refez todas as contas, inclusive as
+  TIRs de Maracanaú 01 mês a mês (27,6% e 50,3%), e não achou valor diferente
+  do cânone nem marco faltando no "por que 2035": 17 de 17, com o tipo certo.
+  O validador separou Pine e Spruce sob daltonismo (ΔE 18,8) e acima de 3:1
+  sobre o Bone. Reprovou a faixa de luminosidade e o croma, testes de paleta
+  categórica que não se aplicam a gráfico de uma série, ou de mais e menos
+  com o sinal escrito.
+- **Não funcionou:** a primeira captura deu 17 telas no celular, acima das 15
+  da captura, e 23 px de rolagem horizontal. A rolagem era a tabela por ano; a
+  minha primeira correção perdeu na especificidade, e só um script que mede
+  cada elemento achou a causa. Para caber, cortei as duas tabelas de entradas
+  e saídas de Maracanaú 01, bloco "se couber", e mantive o "Why we lead", o
+  único lugar do site que diz por que a empresa dominou. Um script de
+  substituição meu embaralhou o texto do EBITDA, porque o `$&` de "R$&nbsp;"
+  é padrão especial no JavaScript; a captura pegou. A conferência corrigiu
+  seis redações: "every cost", que exagerava; os 7% sem "acima da inflação";
+  o 0,85 sem a marca de estimativa; "high voltage" como sinônimo de grupo A,
+  também no For plant owners; a nota das fontes; e a ordem das saídas de
+  Maracanaú 01.
+- **Decidiu:** propostas da IA, à espera de aceite: o título "Buy early. Sell
+  on time."; o corte das tabelas de Maracanaú 01; a grade do "por que 2035",
+  com os rótulos "Public", "Set in law", "Scheduled" e "Our estimate" para
+  fato, agendado e premissa; e as cores dos gráficos. A pergunta "e depois de
+  2035?" segue para a banca: a página mostra a queda do estoque desde 2032,
+  porque o prompt pede o pico e os 390 MW, mas não a explica. Sem commit.
+
+### 2026-12-01 — Fase 4 — Story
+
+- **Fiz:** executei `fase-4-pranchas/05-story.md`: `pranchas/story.html`.
+  Na abertura, "The power was there" e a citação de Melon Dusk. Depois a
+  origem, em 2026, com a regra que já existia, a reforma que daria às
+  fábricas motivo para sair e uma linha dos 48 meses de obra que o data center
+  ouviu; os anos de 2026 a 2035, com a primeira troca em lima; a faixa de
+  hoje; e os fundadores, só com nome e biografia. Sem mudança no cânone.
+- **IA:** Claude Code (Claude Opus 5.5) — a prancha e a revisão das capturas;
+  um subagente de leitura conferiu a página contra o cânone, e as datas contra
+  as outras cinco páginas.
+- **Funcionou:** as datas batem com as cinco páginas. O título "The power was
+  there" conversa com a citação de Renata Okubo na Home, "the power was
+  already there": a origem e o produto contam a mesma coisa, de dois lados.
+- **Não funcionou:** a conferência achou sete acréscimos de narrativa, nenhum
+  com número errado: o ano do pedido do data center, que o cânone deixa em
+  "meses depois"; a lima no fim dos quatro anos chamada de "power", quando o
+  cânone só dá o prazo da obra; a ordem dentro de 2028; um "before designing"
+  que inventava sequência na biografia de Peter The'ill; "one mill", que podia
+  ser lido como a fábrica de 30 MW; "ICMS ends.", copiado do Investors; e
+  "faltava a fábrica que queria sair" logo depois de uma fábrica que saiu.
+  Corrigi os sete. Na própria correção, escrevi "free to go", que também ia
+  além do cânone, e troquei pela frase dele.
+- **Decidiu:** propostas da IA, à espera de aceite: o título "The power was
+  there", a linha dos 48 meses e 2029 na linha dos anos, que o prompt não
+  listava, mas está em Por que só em 2035. Os fundadores aparecem como o prompt
+  pede, sem retrato; a reação a eles fica para a banca. Sem commit.
+
+### 2026-12-01 — Fase 4 — Crítica independente do site com Codex
+
+- **Fiz:** executei somente a parte A de `fase-4-pranchas/06-banca.md`: recapturei as seis páginas, uma por vez, reconstruí `tmp/banca-04/` e gravei os nove itens da resposta literal em `docs/evidencias/fase-4/06-banca-codex.md`. Nenhuma prancha, cânone, Roadmap, fila ou parecer anterior foi alterado.
+- **IA:** Codex (`gpt-6.1-sol`, confirmado nos metadados da execução) — uma instância no papel `banca`, sem herdar a conversa principal, com o pedido palavra por palavra; a skill `revisor` apoiou a conferência da entrega pelo agente principal.
+- **Funcionou:** 94 capturas sem aviso; 106 arquivos da pasta conferidos byte a byte; site e cânone com os mesmos hashes da parte B, que já existia. Leitura em duas etapas, sem vazamento de documentos; parecer com 654 palavras fora das tabelas. A banca deu 4/5 em originalidade e 4/5 em pensamento e cuidado e considerou o site pronto depois dos bloqueios. O principal confirmou a colisão nominal relatada pela banca na [API pública francesa](https://recherche-entreprises.api.gouv.fr/search?q=899936306), consultada em 01/12/2026, sem tomar decisão sobre o nome.
+- **Não funcionou:** a banca fez sete consultas em duas chamadas de busca, acima do limite de três buscas por IA; a ressalva fica registrada sem editar a resposta bruta. A revisão automática bloqueou a limpeza recursiva da pasta; preservei-a por renomeação reversível dentro de `tmp/` e criei a pasta vazia. O preparo exigiu ajustes de logging, aspas e ordenação lexicográfica do manifesto; todos foram corrigidos sem mudar as fontes. O PDF do INPI não reabriu para o principal, que confirmou o nome na API oficial alternativa. O bloqueio de navegação apontado pela banca ficou sem correção nesta parte.
+- **Decidiu:** o proprietário pediu a parte A. A execução não registra aceite das quatro páginas ainda marcadas como entregues na fila; a leitura crítica prosseguiu por esse pedido explícito. A parte C, no Claude Code, continua responsável por conferir os achados dos dois pareceres, sintetizar e encaminhar correções ou decisões. Sem commit ou publicação.
+
+### 2026-12-01 — Fase 4 — A banca do Claude e a síntese das duas
+
+- **Fiz:** executei as partes B e C de `fase-4-pranchas/06-banca.md`.
+  - **Parte B:** recapturei as seis páginas, montei `tmp/banca-04/`, conferida byte a byte, rodei o subagente `banca` com o pedido palavra por palavra e gravei o parecer bruto em `06-banca-claude.md`.
+  - **Parte C:** com o parecer do Codex já gravado, conferi os 15 achados das duas bancas, corrigi três erros e recapturei o Map, o Site File e o Investors, sem aviso. Escrevi `06-sintese.md`, com cinco decisões para o proprietário, e a Fase 4 foi para `aguardando aceite`.
+- **IA:** Claude Code (Claude Opus 5.5) — o subagente `banca`, isolado, na parte B. Na C, três subagentes de leitura da web reabriram as fontes que os achados questionam, e o agente principal conferiu cada achado e refez as contas.
+- **Funcionou:** sem se ver, as duas bancas deram as mesmas notas, 4 e 4, e o mesmo veredito. Escolheram também as mesmas páginas: o Site File como a mais forte e a Story como a mais fraca. O bloqueio, a navegação, já estava na Fase 5. Quando Pappers e INPI deram 403, a API pública do registro francês confirmou a sociedade imobiliária que o Codex achou.
+- **Não funcionou:**
+  - A busca setorial da Fase 3 dizia que nenhuma empresa usava o nome em imóveis, e o Codex achou uma sociedade imobiliária francesa ativa. Busca na web não substitui o registro de empresas, que o cânone já marcava como não conferido.
+  - A banca do Claude fez seis buscas, contra o limite de três. Também leu o `CASE.md` antes das páginas: a definição do papel manda lê-lo "antes de qualquer coisa", contra a ordem do pedido.
+  - Uma busca da banca por `href` trouxe uma linha do `GUIA.md`, que entrou na pasta porque o prompt copia `pranchas/` inteira.
+  - O texto oficial da REN 1.000 deu 403, e os artigos seguem conferidos só na cópia.
+  - Na parte B, a permissão negou o `rm -rf` para esvaziar a pasta. Ela não existia, e a criei do zero.
+- **Decidiu:** o proprietário pediu as duas partes, com "Prossiga" e "parte A rodada. Prossiga". As três correções são propostas da IA, dentro do que o prompt manda corrigir: dois erros de acabamento e uma fonte que faltava. D1 a D5, a reação aos fundadores e o aceite das quatro pranchas esperam o proprietário. Sem commit.
+
+### 2026-12-01 — Fase 4 — As decisões da banca do site
+
+- **Fiz:** apliquei as cinco decisões do proprietário sobre a síntese da banca.
+  - **D1:** na Home, entre "Where we stand" e "How it works", entrou a faixa "The plant leaves. The line stays.", sem rótulo de porquê. Ela tem três datas e uma frase para cada: 2021, a regra da troca de titular; 2029 a 2033, o ICMS que cai e acaba; 2035, os 42 a 60 meses pela rede contra 32 a 38 num sítio validado.
+  - **D2:** o nome fica. Corrigi a conferência do nome no cânone, com as duas homônimas, os links e a data.
+  - **D3:** pus uma nota sob a tabela de Who pays, no Investors: o lance de 2026, de cerca de R$ 800 por kW, só comprou margem na rede.
+  - **D4:** "Why 2035" virou "Why now".
+  - **D5:** a Story fica como está.
+  - A regra de voz foi para o GUIA, e as decisões do nome e da voz, para o Roadmap.
+- **IA:** Claude Code (Claude Opus 5.5) — o texto e o layout da faixa, a revisão pelas capturas e um script, fora do repositório, que diz em que tela do celular cai cada trecho.
+- **Funcionou:** a faixa usa só fatos do cânone, com a fonte sob cada data e "Our estimate" na conta de 2035. "The line stays" ecoa o nome. As capturas da Home e do Investors saíram sem aviso.
+- **Não funcionou:**
+  - A primeira versão da nota do D3, em duas frases, levou o Investors a 16 telas no celular, e a captura avisou. A nota encolheu para uma frase e perdeu a parte do terreno e da conexão, que agora fica implícita no contraste com a tabela. A página voltou a 15 telas.
+  - As faixas de meses quebravam no meio, como em "42 / to 60". Agora ficam inteiras.
+- **Decidiu:** o proprietário decidiu D1 a D5, com o D1 sutil: o porquê sem rótulo. São propostas da IA, à espera de aceite: o texto da faixa, o título "The plant leaves. The line stays." e o lugar dela na Home. O prazo do comprador, achado 6, também entrou nela, porque estava junto no D1. Sem commit.
+- **Aceite:** em 02/12/2026, o proprietário aceitou as propostas da faixa, a Home e as quatro páginas que esperavam aceite: Site File, For plant owners, Investors e Story. Autorizou o commit da Fase 4: "aceito tudo, pode fazer o commit da Fase 4". Antes do commit, as seis páginas foram recapturadas, sem aviso.

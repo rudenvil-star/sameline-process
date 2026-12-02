@@ -64,6 +64,8 @@ energia chega. Não é cor de destaque genérico, nem de link, nem de alerta.
 - Toda marca de data em lima leva o contorno pinho (`--borda-acento`). No
   claro, ele desenha a borda que a lima não tem; sobre o pinho, some.
 - Os números grandes ficam em lima só sobre o escuro.
+- Gráfico não usa lima: a barra principal é Pine (`--grafico`), e a
+  secundária, Spruce (`--grafico-2`). As duas passam de 3:1 sobre o Bone.
 
 ## Tipografia
 
@@ -89,6 +91,9 @@ diretores financeiros.
 - Microcopy: "Find a site by date."
 - Evite: adjetivo de energia limpa ("green", "sustainable"), jargão de IA,
   exclamação, superlativo sem número.
+- O site nunca diz "Why 2035": o porquê aparece na voz de 2035, como data e
+  fato. Na Home, ele vem sem rótulo, na faixa "The plant leaves. The line
+  stays."; no Investors, sob o olho "Why now".
 
 ## Composição
 
@@ -108,19 +113,30 @@ diretores financeiros.
 
 Em `base.css`, prontos para usar:
 
-| Classe                      | O que é                                                                       |
-| --------------------------- | ----------------------------------------------------------------------------- |
-| `.topo`, `.nav`, `.marca`   | o cabeçalho; a página atual leva `aria-current="page"`                         |
-| `.abre`                     | a primeira seção, escura, com o `h1`                                          |
-| `.quadro`                   | o quadrado da data, no lugar do ponto de um título                            |
-| `.linha-do-tempo`           | a linha de meses; `--meses` e `--antes` dizem quantos meses e onde cai a data |
-| `.secao`, `.escuro`         | uma seção clara; uma faixa escura                                             |
-| `.numeros`, `.grande`, `.miudos` | os números grandes e os pequenos                                         |
-| `.paradas`, `li.data`       | os cartões de uma jornada; o da data em lima                                  |
-| `.sitio`, `.chave`, `.p-*`  | a planta de situação, num painel escuro, com chave numerada                   |
-| `.citacao`                  | uma citação com o quadrado da data                                            |
-| `.cta`, `.cta-2`            | o botão da data e o botão secundário                                          |
-| `.rodape`                   | o rodapé                                                                      |
+| Classe                           | O que é                                                                       |
+| -------------------------------- | ----------------------------------------------------------------------------- |
+| `.topo`, `.nav`, `.marca`        | o cabeçalho; a página atual leva `aria-current="page"`                        |
+| `.abre`                          | a primeira seção, escura, com o `h1`                                          |
+| `.quadro`                        | o quadrado da data, no lugar do ponto de um título                            |
+| `.linha-do-tempo`                | a linha de meses; `--meses` e `--antes` dizem quantos meses e onde cai a data |
+| `.secao`, `.escuro`              | uma seção clara; uma faixa escura                                             |
+| `.numeros`, `.grande`, `.miudos` | os números grandes e os pequenos                                              |
+| `.paradas`, `li.data`            | os cartões de uma jornada; o da data em lima                                  |
+| `.sitio`, `.chave`, `.p-*`       | a planta de situação, num painel escuro, com chave numerada                   |
+| `.citacao`                       | uma citação com o quadrado da data                                            |
+| `.cta`, `.cta-2`                 | o botão da data e o botão secundário                                          |
+| `.rodape`                        | o rodapé                                                                      |
+| `.lede`, `.resumo`               | o parágrafo sob o `h1`; os fatos em linha da abertura, com o rótulo em cima   |
+| `.junto`                         | prende a última palavra do `h1` ao quadrado da data                           |
+| `.cabeca`                        | a cabeça de seção: o olho e o `h2` de um lado, um parágrafo do outro          |
+| `.sem-topo`                      | a segunda de duas seções claras seguidas, sem repetir o espaço de cima        |
+| `.painel`                        | um painel de leitura em Fern, com o fio no alto                               |
+| `.cartao-data`                   | o cartão da data, em lima com o contorno pinho                                |
+| `.dia`                           | a data em texto, com o quadrado lima antes do mês                             |
+| `.claro`, `.calendario`          | a linha de meses sobre o claro; no celular, um calendário, uma linha por ano  |
+| `.anos-linha`                    | o eixo dos anos sob a linha de meses; cada ano ocupa `--n` meses              |
+| `.rotulos`, `.legenda.unica`     | para a linha que termina na data: um rótulo em cada ponta e uma legenda só    |
+| `.so-leitor`, `.num`             | texto só para leitor de tela; número de tabela, alinhado à direita            |
 
 ## A planta de situação
 

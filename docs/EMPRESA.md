@@ -46,9 +46,15 @@ data centers de inferência.
   problemas com energia elétrica, o religa.me.
 - **Conferência do nome**, em 30/11 e 01/12/2026: `sameline.pages.dev` não
   respondia, e a busca na web não achou empresa com o nome em energia, data
-  centers, infraestrutura ou imóveis. Não conferidos: INPI e CNPJ — a busca
-  automática no INPI não devolveu resultado, e a da Receita não foi feita.
-  Ver Fontes.
+  centers ou infraestrutura. Os registros de empresas acham duas homônimas,
+  as duas fora do Brasil e fora de energia: a SAMELINE francesa, sociedade
+  civil imobiliária ativa, de aluguel de terrenos e outros imóveis, em
+  Verneuil-sur-Vienne, sem assalariado declarado; e a SAMELINE LTD britânica,
+  agente de têxteis, dissolvida em 2017. A francesa foi achada pela banca do
+  Codex. O nome fica, por decisão do proprietário. Corrigido em 01/12/2026
+  pelo prompt `fase-4-pranchas/06-banca.md`. Não conferidos: INPI e CNPJ — a
+  busca automática no INPI não devolveu resultado, e a da Receita não foi
+  feita. Ver Fontes.
 - Os nomes de produto, em Produto, são descritivos e servem a qualquer nome.
 - A identidade visual — marca, paleta, tipografia e voz — está em
   `pranchas/GUIA.md`.
@@ -349,6 +355,19 @@ e fibra a 3 km.
   com a Sameline, não com o comprador.
 - **Por kW,** é a média do portfólio: compra a R$ 1.600, venda a R$ 3.000.
 
+**Ficha** `[ficção]`, que o Site File mostra. Entrou em 01/12/2026 pelo prompt
+`fase-4-pranchas/02-site.md`.
+
+- **Preço do sítio:** 32.000 kW × R$ 3.000 = R$ 96,0 mi, nas três parcelas
+  da tabela: 10% na reserva, R$ 9,6 mi; 40% na validação, R$ 38,4 mi; 50% na
+  troca de titular, R$ 48,0 mi. 9,6 + 38,4 + 48,0 = 96,0.
+- **Subestação:** 69/13,8 kV, no terreno, com dois transformadores de 20 MVA,
+  40 MVA no total. Os 32 MW pedem pelo menos 34,8 MVA, com fator de potência
+  de 0,92: 32 ÷ 0,92 = 34,8. Os 40 MVA dão 15% de folga: 40 ÷ 34,8 = 1,15.
+- **Ramal:** 1,2 km de linha de 69 kV, da linha da distribuidora à
+  subestação.
+- **Naves:** 5,6 ha de área construída, 40% dos 14 ha do terreno.
+
 ## Mercado
 
 ### A demanda
@@ -511,17 +530,34 @@ Sítios · MW.
 
 Sítios · MW.
 
-| Ano       | Bridge Leases assinados | Trocas de titular |
-| --------- | ----------------------- | ----------------- |
-| 2028      | 3 · 78                  | —                 |
-| 2029      | 5 · 121                 | —                 |
-| 2030      | 6 · 152                 | —                 |
-| 2031      | 6 · 149                 | 2 · 54            |
-| 2032      | 5 · 128                 | 3 · 71            |
-| 2033      | 5 · 122                 | 5 · 128           |
-| 2034      | 4 · 100                 | 6 · 147           |
-| 2035      | 4 · 100                 | 6 · 160           |
-| **Total** | **38 · 950**            | **22 · 560**      |
+| Ano       | Bridge Leases assinados | Trocas de titular | Em Bridge Lease no fim do ano |
+| --------- | ----------------------- | ----------------- | ----------------------------- |
+| 2028      | 3 · 78                  | —                 | 3 · 78                        |
+| 2029      | 5 · 121                 | —                 | 8 · 199                       |
+| 2030      | 6 · 152                 | —                 | 14 · 351                      |
+| 2031      | 6 · 149                 | 2 · 54            | 18 · 446                      |
+| 2032      | 5 · 128                 | 3 · 71            | 20 · 503                      |
+| 2033      | 5 · 122                 | 5 · 128           | 20 · 497                      |
+| 2034      | 4 · 100                 | 6 · 147           | 18 · 450                      |
+| 2035      | 4 · 100                 | 6 · 160           | 16 · 390                      |
+| **Total** | **38 · 950**            | **22 · 560**      | **16 · 390**                  |
+
+**Em Bridge Lease no fim do ano** `[ficção]`: assinados menos trocas,
+acumulado. Entrou em 01/12/2026 pelo prompt `fase-4-pranchas/04-model.md`,
+para o Investors.
+
+- 2028: 3 · 78.
+- 2029: 3 + 5 = 8 sítios; 78 + 121 = 199 MW.
+- 2030: 8 + 6 = 14; 199 + 152 = 351.
+- 2031: 14 + 6 − 2 = 18; 351 + 149 − 54 = 446.
+- 2032: 18 + 5 − 3 = 20; 446 + 128 − 71 = 503, o pico.
+- 2033: 20 + 5 − 5 = 20; 503 + 122 − 128 = 497.
+- 2034: 20 + 4 − 6 = 18; 497 + 100 − 147 = 450.
+- 2035: 18 + 4 − 6 = 16; 450 + 100 − 160 = 390.
+
+Bate com o pico de 503 MW em 2032, que custou R$ 804,8 mi (Modelo de negócio
+› O financiamento), e com os 16 sítios e 390 MW de Números de 2035: 38 − 22
+e 950 − 560.
 
 ### Sítios em Bridge Lease no fim de 2035
 
@@ -635,3 +671,8 @@ Consultadas em 29/11/2026. A conferência, fato a fato, está em
   [evidencias/fase-3/rodada-2/README.md](evidencias/fase-3/rodada-2/README.md)
   e [rodada-3/README.md](evidencias/fase-3/rodada-3/README.md), na seção
   Conferência.
+- [Recherche d'entreprises](https://recherche-entreprises.api.gouv.fr/search?q=899936306),
+  API pública do governo francês, aberta em 01/12/2026: a SAMELINE, SIREN
+  899936306. Registro público.
+- [Companies House](https://find-and-update.company-information.service.gov.uk/company/08685843),
+  aberta em 01/12/2026: a SAMELINE LTD, dissolvida. Registro público.
