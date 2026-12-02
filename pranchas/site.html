@@ -351,6 +351,81 @@
         gap: var(--e-2);
       }
     }
+
+    /* O pulso nas duas plantas, em laço de 7,1 s (prompt 14). No antes, o
+       pulso chega à fiação; depois, pelo mesmo caminho, ao galpão. Nada some:
+       a volta começa e termina no desenho de hoje. O pulso corre a 360
+       unidades por segundo. Com movimento reduzido, nada disso roda. */
+
+    @keyframes r3a-rede {
+      0% { stroke-dashoffset: 46; }
+      5.634% { stroke-dashoffset: 46; animation-timing-function: linear; }
+      16.745% { stroke-dashoffset: -242; }
+      100% { stroke-dashoffset: -242; }
+    }
+
+    @keyframes r3a-descida {
+      0% { stroke-dashoffset: 32; }
+      15.023% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      20.07% { stroke-dashoffset: -101; }
+      100% { stroke-dashoffset: -101; }
+    }
+
+    @keyframes r3a-saida {
+      0% { stroke-dashoffset: 32; }
+      21.401% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      28.991% { stroke-dashoffset: -166; }
+      100% { stroke-dashoffset: -166; }
+    }
+
+    @keyframes r3b-rede {
+      0% { stroke-dashoffset: 46; }
+      36.268% { stroke-dashoffset: 46; animation-timing-function: linear; }
+      47.379% { stroke-dashoffset: -242; }
+      100% { stroke-dashoffset: -242; }
+    }
+
+    @keyframes r3b-descida {
+      0% { stroke-dashoffset: 32; }
+      45.657% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      50.704% { stroke-dashoffset: -101; }
+      100% { stroke-dashoffset: -101; }
+    }
+
+    @keyframes r3b-saida {
+      0% { stroke-dashoffset: 32; }
+      52.034% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      59.624% { stroke-dashoffset: -166; }
+      100% { stroke-dashoffset: -166; }
+    }
+
+    /* A carga acusa a chegada do pulso: a fiação, depois o galpão. */
+    @keyframes r3-fabrica {
+      0% { opacity: 0; }
+      27.817% { opacity: 0; animation-timing-function: ease-out; }
+      32.746% { opacity: 0.16; animation-timing-function: ease-in-out; }
+      43.31% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    @keyframes r3-galpao-recebe {
+      0% { fill-opacity: 0.16; }
+      58.451% { fill-opacity: 0.16; animation-timing-function: ease-out; }
+      63.38% { fill-opacity: 0.4; animation-timing-function: ease-in-out; }
+      73.944% { fill-opacity: 0.16; }
+      100% { fill-opacity: 0.16; }
+    }
+
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .antes .pz-a .pz-rede { animation: r3a-rede 7100ms infinite; }
+      .antes .pz-a .pz-descida { animation: r3a-descida 7100ms infinite; }
+      .antes .pz-a .pz-saida { animation: r3a-saida 7100ms infinite; }
+      .depois .pz-b .pz-rede { animation: r3b-rede 7100ms infinite; }
+      .depois .pz-b .pz-descida { animation: r3b-descida 7100ms infinite; }
+      .depois .pz-b .pz-saida { animation: r3b-saida 7100ms infinite; }
+      .antes .pz-carga { animation: r3-fabrica 7100ms infinite; }
+      .depois .p-galpao { animation: r3-galpao-recebe 7100ms infinite; }
+    }
   </style>
 </head>
 <body>
@@ -525,7 +600,7 @@
             <div>
               <p class="vista-t"><strong>Before</strong>Fiação Jacaúna, holder until July&nbsp;2031</p>
               <div class="recorte">
-                <svg viewBox="0 0 1000 440" role="img" aria-labelledby="antes-t antes-d">
+                <svg class="antes" viewBox="0 0 1000 440" role="img" aria-labelledby="antes-t antes-d">
                   <title id="antes-t">Maracanaú 01 before handover</title>
                   <desc id="antes-d">The local utility’s grid line runs along the top. A 1.2 km feeder at 69 kV drops to the 69/13.8 kV substation on the site. The mill’s sheds cover 5.6 of the 14 hectares.</desc>
                   <defs>
@@ -541,10 +616,16 @@
                   <path class="p-poste" d="M60 36V60M180 36V60M300 36V60M420 36V60M540 36V60M660 36V60M780 36V60M900 36V60" />
                   <rect class="p-lote" x="170" y="104" width="700" height="306" />
                   <rect class="p-fabrica" x="420" y="150" width="408" height="210" fill="url(#hachura)" />
+                  <rect class="pz-carga" x="420" y="150" width="408" height="210" aria-hidden="true" />
                   <path class="p-ramal" d="M300 51V150" />
                   <rect class="p-sub" x="268" y="150" width="64" height="64" />
                   <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
                   <path class="p-ramal" d="M332 182H396V258H420" />
+                  <g class="pz-pulso pz-a" aria-hidden="true">
+                    <path class="pz pz-rede" d="M60 48H300" />
+                    <path class="pz pz-descida" d="M300 51V150" />
+                    <path class="pz pz-saida" d="M332 182H396V258H420" />
+                  </g>
                   <circle class="p-marco" cx="200" cy="48" r="24" />
                   <text class="p-num" x="200" y="59" text-anchor="middle">1</text>
                   <circle class="p-marco" cx="356" cy="104" r="24" />
@@ -561,7 +642,7 @@
             <div>
               <p class="vista-t"><strong>After</strong>Carnaúba Compute, holder since <span class="dia">July&nbsp;2031</span>. The hall powered on in January&nbsp;2033.</p>
               <div class="recorte">
-                <svg viewBox="0 0 1000 440" role="img" aria-labelledby="depois-t depois-d">
+                <svg class="depois" viewBox="0 0 1000 440" role="img" aria-labelledby="depois-t depois-d">
                   <title id="depois-t">Maracanaú 01 after handover</title>
                   <desc id="depois-d">The same grid line, feeder and substation. The sheds are gone, and the data center hall of Carnaúba Compute draws power from the same substation.</desc>
                   <path class="p-curva" d="M0 150C160 120 300 180 480 150S820 110 1000 140" />
@@ -575,6 +656,11 @@
                   <rect class="p-sub" x="268" y="150" width="64" height="64" />
                   <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
                   <path class="p-ramal" d="M332 182H396V258H420" />
+                  <g class="pz-pulso pz-b" aria-hidden="true">
+                    <path class="pz pz-rede" d="M60 48H300" />
+                    <path class="pz pz-descida" d="M300 51V150" />
+                    <path class="pz pz-saida" d="M332 182H396V258H420" />
+                  </g>
                   <rect class="p-galpao" x="420" y="186" width="340" height="150" />
                   <circle class="p-marco" cx="200" cy="48" r="24" />
                   <text class="p-num" x="200" y="59" text-anchor="middle">1</text>

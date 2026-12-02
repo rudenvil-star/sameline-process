@@ -182,6 +182,92 @@
         grid-column: auto;
       }
     }
+
+    /* O pulso na planta, em laço de 8,9 s (prompt 14). A volta começa e
+       termina no desenho de hoje: o galpão sai, o pulso chega à fábrica; na
+       data, o galpão volta, e o mesmo pulso, pela mesma linha, chega a ele.
+       O pulso corre a 360 unidades por segundo; os tempos saem do
+       comprimento de cada caminho. Com movimento reduzido, nada disso roda. */
+
+    @keyframes r1a-rede {
+      0% { stroke-dashoffset: 46; }
+      14.607% { stroke-dashoffset: 46; animation-timing-function: linear; }
+      23.471% { stroke-dashoffset: -242; }
+      100% { stroke-dashoffset: -242; }
+    }
+
+    @keyframes r1a-descida {
+      0% { stroke-dashoffset: 32; }
+      22.097% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      26.124% { stroke-dashoffset: -101; }
+      100% { stroke-dashoffset: -101; }
+    }
+
+    @keyframes r1a-saida {
+      0% { stroke-dashoffset: 32; }
+      27.185% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      33.24% { stroke-dashoffset: -166; }
+      100% { stroke-dashoffset: -166; }
+    }
+
+    @keyframes r1b-rede {
+      0% { stroke-dashoffset: 46; }
+      46.91% { stroke-dashoffset: 46; animation-timing-function: linear; }
+      55.774% { stroke-dashoffset: -242; }
+      100% { stroke-dashoffset: -242; }
+    }
+
+    @keyframes r1b-descida {
+      0% { stroke-dashoffset: 32; }
+      54.401% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      58.427% { stroke-dashoffset: -101; }
+      100% { stroke-dashoffset: -101; }
+    }
+
+    @keyframes r1b-saida {
+      0% { stroke-dashoffset: 32; }
+      59.488% { stroke-dashoffset: 32; animation-timing-function: linear; }
+      65.543% { stroke-dashoffset: -166; }
+      100% { stroke-dashoffset: -166; }
+    }
+
+    /* O galpão sai no começo da volta e volta na data. */
+    @keyframes r1-galpao {
+      0% { opacity: 1; }
+      4.494% { opacity: 1; animation-timing-function: ease-in-out; }
+      11.236% { opacity: 0; }
+      36.798% { opacity: 0; animation-timing-function: ease-in-out; }
+      43.539% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+
+    /* A carga acusa a chegada do pulso: a fábrica, depois o galpão. */
+    @keyframes r1-fabrica {
+      0% { opacity: 0; }
+      32.303% { opacity: 0; animation-timing-function: ease-out; }
+      36.236% { opacity: 0.16; animation-timing-function: ease-in-out; }
+      44.663% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    @keyframes r1-galpao-recebe {
+      0% { fill-opacity: 0.16; }
+      64.607% { fill-opacity: 0.16; animation-timing-function: ease-out; }
+      68.539% { fill-opacity: 0.4; animation-timing-function: ease-in-out; }
+      76.966% { fill-opacity: 0.16; }
+      100% { fill-opacity: 0.16; }
+    }
+
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .sitio .pz-a .pz-rede { animation: r1a-rede 8900ms infinite; }
+      .sitio .pz-a .pz-descida { animation: r1a-descida 8900ms infinite; }
+      .sitio .pz-a .pz-saida { animation: r1a-saida 8900ms infinite; }
+      .sitio .pz-b .pz-rede { animation: r1b-rede 8900ms infinite; }
+      .sitio .pz-b .pz-descida { animation: r1b-descida 8900ms infinite; }
+      .sitio .pz-b .pz-saida { animation: r1b-saida 8900ms infinite; }
+      .sitio .pz-carga { animation: r1-fabrica 8900ms infinite; }
+      .sitio .pz-pulso ~ .p-galpao { animation: r1-galpao 8900ms infinite, r1-galpao-recebe 8900ms infinite; }
+    }
   </style>
 </head>
 <body>
@@ -312,6 +398,17 @@
               <rect class="p-sub" x="268" y="150" width="64" height="64" />
               <path class="p-poste" d="M268 150L332 214M332 150L268 214" />
               <path class="p-ramal" d="M332 182H396V258H420" />
+              <rect class="pz-carga" x="380" y="134" width="450" height="246" aria-hidden="true" />
+              <g class="pz-pulso pz-a" aria-hidden="true">
+                <path class="pz pz-rede" d="M60 48H300" />
+                <path class="pz pz-descida" d="M300 51V150" />
+                <path class="pz pz-saida" d="M332 182H396V258H420" />
+              </g>
+              <g class="pz-pulso pz-b" aria-hidden="true">
+                <path class="pz pz-rede" d="M60 48H300" />
+                <path class="pz pz-descida" d="M300 51V150" />
+                <path class="pz pz-saida" d="M332 182H396V258H420" />
+              </g>
               <rect class="p-galpao" x="420" y="186" width="340" height="150" />
               <circle class="p-marco" cx="200" cy="48" r="24" />
               <text class="p-num" x="200" y="59" text-anchor="middle">1</text>

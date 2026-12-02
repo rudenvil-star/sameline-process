@@ -66,9 +66,11 @@ energia chega. Não é cor de destaque genérico, nem de link, nem de alerta.
 - Os números grandes ficam em lima só sobre o escuro.
 - Gráfico não usa lima: a barra principal é Pine (`--grafico`), e a
   secundária, Spruce (`--grafico-2`). As duas passam de 3:1 sobre o Bone.
-- A única exceção vem da piloto: o sublinhado lima da página atual no
-  cabeçalho escuro (`.nav a[aria-current]`). Nenhum outro link usa lima, nem
-  no hover nem no foco.
+- Duas exceções. A primeira vem da piloto: o sublinhado lima da página atual
+  no cabeçalho escuro (`.nav a[aria-current]`). Nenhum outro link usa lima,
+  nem no hover nem no foco. A segunda é o brilho dos sítios no Capacity Map
+  (`.m-brilho`), decisão do proprietário em 02/12/2026: só em movimento, os
+  16 juntos, por baixo dos quadrados; parado, não aparece.
 
 ## Tipografia
 
@@ -153,6 +155,12 @@ galpão. O ramal e o galpão são lima, porque são o que muda de titular.
 - Para mostrar antes e depois, como no Site File, desenhe o mesmo SVG duas
   vezes e esconda o galpão no antes e a fábrica no depois.
 - Texto alternativo: `title` e `desc` dizendo o que o desenho mostra.
+- O pulso (`.pz-*`, em `base.css`): um trecho mais grosso da própria linha,
+  na cor dela, Bone na rede e lima no ramal, que corre da rede até a carga.
+  Não brilha nem desenha a linha surgindo, porque a conexão já existe. Roda
+  em laço, e cada volta começa e termina no desenho de hoje; o ciclo fica no
+  `<style>` da página, dentro de `prefers-reduced-motion: no-preference`.
+  Parado, a planta é a de sempre.
 
 ## Uma prancha nova
 

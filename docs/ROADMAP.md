@@ -16,10 +16,11 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** rodar o `12-movimento.md`, de preferência numa sessão nova
-ou no Codex; o `13-fontes.md` foi aceito em 02/12/2026; depois, o prompt da pessoa
-nova formada no ITA em Fortaleza. Tudo antes da Fase 6, até quinta à tarde;
-o que não couber fica de fora, a começar pelo relatório anual da Sameline.
+**Próxima ação:** o proprietário confere o movimento no ar, em
+`https://sameline.pages.dev/`; o `14-movimento-site.md` foi entregue e
+publicado em 02/12/2026 com a autorização dele. Depois, o prompt da pessoa
+nova formada no ITA em Fortaleza.
+Tudo antes da Fase 6, até quinta à tarde; o que não couber fica de fora, a começar pelo relatório anual da Sameline.
 A Fase 5 foi aceita em 02/12/2026: o site está em
 `https://sameline.pages.dev/`, ligado ao `main` do repositório privado
 `rudenvil-star/sameline`, e o proprietário o abriu no celular; depois do
@@ -138,7 +139,11 @@ cânone pelo prompt 05, antes de qualquer prancha usá-los.
 9. `12-movimento.md`: exploração de movimento ligado a energia, pedida pelo
    proprietário depois do aceite da fase. Propõe e não muda o site; a
    implementação, se aceita, vem num prompt próprio. É extra: cai primeiro
-   se o prazo apertar.
+   se o prazo apertar. Aceito em 02/12/2026, na versão 3
+   (`evidencias/fase-5/12-movimento.md`).
+10. `14-movimento-site.md`: leva ao site o R1, o R3 e o R2 da versão 3, só
+    com CSS. Entregue e publicado em 02/12/2026
+    (`evidencias/fase-5/14-movimento-site.md`).
 
 Depois do aceite da fase, o proprietário aceitou em 02/12/2026 três
 acréscimos, nesta ordem, cada um com seu prompt: as fontes reais com link
@@ -194,3 +199,4 @@ diário, na data indicada.
 | 2026-12-01 | Voz: o site nunca diz "Why 2035"; a Home traz o porquê sem rótulo, e o Investors usa "Why now" (`pranchas/GUIA.md` › Voz)                                                       | decidida |
 | 2026-12-02 | Portal do cliente: Maracanaú 02 em 03/12/2035, Carnaúba compradora, fábrica sem nome; duas telas na moldura compacta; bloco na Home (`evidencias/fase-5/04-portal-proposta.md`) | decidida |
 | 2026-12-02 | Fundadores e fontes: o ITA em Fortaleza entra numa pessoa nova, não na Melon; sem MBA em Harvard; sem parceria ou artigo fictício; fontes reais com link no Investors           | decidida |
+| 2026-12-02 | Movimento: o pulso em laço nas plantas da Home e do Site File; o brilho lima dos 16 sítios no Capacity Map, com exceção no GUIA; o tempo comprimido do R1 aceito (`evidencias/fase-5/12-movimento.md`) | decidida |

@@ -20,7 +20,7 @@ recapturadas uma por vez, sem aviso.
 | Papel            | Arquivo                                              | SHA-256                                                            |
 | ---------------- | ---------------------------------------------------- | ------------------------------------------------------------------ |
 | fonte HTML       | `pranchas/portal-buyer.html`                         | `2a53b3b09f73ad7f4b47669c3a043fe2aaf92ea79c0b625f0c327c690db9b92b` |
-| fonte CSS        | `pranchas/base.css`                                  | `47a81701d36076e61bb7b03385613924c7d4b4b2e494edcab265c4c5b24b01b4` |
+| fonte CSS        | `pranchas/base.css`                                  | `d7050c73ed689473097a8a7386ebf820e9b8cac2518cf6eeb36d834b53dcf05d` |
 | captura, desktop | `tmp/capturas/pranchas__portal-buyer/desktop-01.png` | `7c8709efffee7dff80d5da6f541cb198aab4ff7d2245a68d1a7b42a5461e1ed8` |
 | destino, desktop | `pranchas/assets/portal/buyer-desktop.png`           | `7c8709efffee7dff80d5da6f541cb198aab4ff7d2245a68d1a7b42a5461e1ed8` |
 | captura, celular | `tmp/capturas/pranchas__portal-buyer/mobile-01.png`  | `9dafe0f7a459062ce90e115516fa0943e1b6be01af066d270592816c5b1c51d9` |
@@ -28,6 +28,12 @@ recapturadas uma por vez, sem aviso.
 
 Os destinos são idênticos às capturas, byte a byte. Se `portal-buyer.html` ou
 `base.css` mudar, as duas imagens são recapturadas e esta tabela, refeita.
+
+Refeita em 02/12/2026 pelo `fase-5-publicacao/14-movimento-site.md`: o
+`base.css` ganhou as regras do pulso da planta, e o hash dele mudou. A captura
+nova de `portal-buyer.html` saiu idêntica à anterior, byte a byte, e as duas
+imagens ficaram como estavam; o `base.css` de antes era
+`47a81701d36076e61bb7b03385613924c7d4b4b2e494edcab265c4c5b24b01b4`.
 
 ## Enquadramento
 

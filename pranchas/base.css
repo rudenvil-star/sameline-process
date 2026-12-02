@@ -739,6 +739,17 @@ a:focus-visible {
 .p-marco { fill: var(--bone); }
 .p-num { fill: var(--pine); font-family: var(--fonte); font-size: 30px; font-weight: 700; }
 
+/* O pulso da planta (GUIA.md › A planta de situação): um trecho mais grosso
+   da própria linha, na cor dela, que corre da rede pelo ramal até a carga.
+   Parado, fica antes do começo do caminho e não aparece; o véu sobre a
+   fábrica também. O ciclo de cada página, em laço, fica no <style> dela e só
+   existe sem movimento reduzido. */
+.pz { fill: none; stroke-linecap: butt; stroke-linejoin: miter; }
+.pz-rede { stroke: var(--bone); stroke-width: 14; stroke-dasharray: 44 2000; stroke-dashoffset: 46; }
+.pz-descida,
+.pz-saida { stroke: var(--lime); stroke-width: 20; stroke-dasharray: 30 2000; stroke-dashoffset: 32; }
+.pz-carga { fill: var(--fern); opacity: 0; }
+
 /* Interfaces do portal: a moldura compacta das duas páginas do portal do
    cliente (GUIA.md › Interfaces do portal). Só as páginas portal-*.html usam
    estas classes; as páginas públicas não mudam. */
