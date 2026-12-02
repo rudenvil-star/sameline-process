@@ -16,8 +16,8 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** escrever e rodar o prompt das fontes reais com link no
-Investors; depois, rodar o `12-movimento.md`; depois, o prompt da pessoa
+**Próxima ação:** rodar o `12-movimento.md`, de preferência numa sessão nova
+ou no Codex; o `13-fontes.md` foi aceito em 02/12/2026; depois, o prompt da pessoa
 nova formada no ITA em Fortaleza. Tudo antes da Fase 6, até quinta à tarde;
 o que não couber fica de fora, a começar pelo relatório anual da Sameline.
 A Fase 5 foi aceita em 02/12/2026: o site está em

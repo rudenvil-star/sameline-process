@@ -746,7 +746,9 @@ validados. Os municípios são reais e entram como lugar, que é contexto
 ## Fontes
 
 Consultadas em 29/11/2026. A conferência, fato a fato, está em
-[evidencias/fase-2/02-fontes.md](evidencias/fase-2/02-fontes.md).
+[evidencias/fase-2/02-fontes.md](evidencias/fase-2/02-fontes.md). No site, o
+Investors liga cada citação pública à fonte desta lista, desde 02/12/2026
+([evidencias/fase-5/13-fontes.md](evidencias/fase-5/13-fontes.md)).
 
 - [Decreto 12.772/2025](https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12772-5-dezembro-2025-798435-publicacaooriginal-177264-pe.html),
   Câmara dos Deputados. Primária.

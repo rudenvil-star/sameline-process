@@ -1054,3 +1054,24 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Não funcionou:** a semente do ITA conflita com o cânone. A Sameline é fundada em 15/03/2027, e Melon Dusk chega com 11 anos de estudos de conexão numa distribuidora; o curso de Engenharia de Energia do ITA em Fortaleza começa a receber alunos em 2027, segundo o [Diário do Nordeste](https://diariodonordeste.verdesmares.com.br/ceara/com-ita-ceara-instituto-aumenta-numero-de-vagas-e-cotas-para-vestibular-2027-veja-cronograma-1.3768337) e o [folheto do MEC](https://www.gov.br/mec/pt-br/centrais-de-conteudo/publicacoes/institucionais/documentos/flyer-ita-ce.pdf), consultados nesta data. As fontes divergem sobre quando as turmas chegam a Fortaleza.
 - **Decidiu:** o proprietário pediu o prompt e a avaliação. São propostas da IA, à espera dele: o ITA numa pessoa nova, e não na Melon; não acrescentar o MBA em Harvard; e, no lugar de parcerias ou artigos fictícios, que a regra de ficção honesta não permite com instituições reais, as fontes reais de 2026 com link no Investors e, se houver tempo, um relatório anual da própria Sameline. O prompt fica em `rascunho`; a Fase 5 voltou a `em curso`. Sem commit.
 - **Aceite:** em 02/12/2026, o proprietário aceitou as recomendações e autorizou commit e push: "aceito as recomendações, pode commitar e fazer o push". Valem o `12-movimento.md` como está; o ITA numa pessoa nova, e não na Melon; nenhum MBA em Harvard; nenhuma parceria ou artigo fictício; as fontes reais com link no Investors e, se houver tempo, um relatório anual da Sameline. A ordem: fontes, movimento, pessoa nova. Cada uma ganha um prompt; o cânone só muda pelo prompt que a autorizar.
+
+### 2026-12-02 — Fase 5 — Prompt das fontes no Investors
+
+- **Fiz:** escrevi `fase-5-publicacao/13-fontes.md`: as citações de fonte pública que o Investors já mostra viram links para os endereços de `EMPRESA.md` › Fontes, com um mapa citação a citação antes do HTML.
+- **IA:** Claude Code (Claude Opus 5.5) — leitura das citações de `model.html`, do limite de telas da captura e das alturas do 09.
+- **Funcionou:** a página já cita as fontes por nome nos `<small>` de "Why now", no "(eixos)" de "Who pays" e na Bloomberg de "Market"; o link na citação não muda texto nem altura.
+- **Não funcionou:** a lista no pé, que eu tinha recomendado e o proprietário aceitou, não cabe: no celular o Investors tem 12.638 px, 15 telas, o limite da captura, com 22 px de folga. Só vi isso ao escrever o prompt.
+- **Decidiu:** o proprietário pediu o prompt. É proposta da IA, à espera de aceite: o link na citação no lugar da lista no pé. O prompt fica em `rascunho`. Sem commit.
+- **Aceite:** em 02/12/2026, o proprietário aprovou o link na citação: "Pode ser". O prompt passou a `ativo`.
+
+### 2026-12-02 — Fase 5 — Fontes com link no Investors
+
+- **Fiz:** rodei `fase-5-publicacao/13-fontes.md`. As 12 citações de fonte pública do Investors viraram links para os endereços de `EMPRESA.md` › Fontes; o mapa citação a citação está em `evidencias/fase-5/13-fontes.md`. No cânone, só uma frase em Fontes, apontando o uso no site.
+- **IA:** Claude Code (Claude Opus 5.5) — `02-fontes.md` para ligar cada fato à sua notícia; `tmp/fontes-links.mjs`, sem dependência, que abre cada fonte no Edge e procura o número citado; captura antes e depois.
+- **Funcionou:** sete das oito fontes responderam 200 e ainda trazem o número citado. A altura não mudou, 8099 px e 12.638 px, com 15 telas no celular e sem aviso; sem as tags `<a>`, o HTML é idêntico ao do commit. Os links usam a regra comum de `a`: herdam a cor, são sublinhados e têm o foco do teclado.
+- **Não funcionou:**
+  - A ANEEL devolve 403 a navegador automático, com a verificação do Cloudflare. O link ficou na fonte primária, como o prompt pede; o proprietário já tinha aberto e salvo o texto pelo navegador hoje. A página também não tem âncora por artigo.
+  - A primeira aplicação corrompeu duas linhas: no `replace` do JavaScript, o `$&` de "R$&nbsp;" quer dizer "o texto encontrado". A captura acusou na hora, com 68 px a mais e 16 telas no celular. Restaurei a página do commit e refiz com uma função de substituição.
+  - Eu disse ao proprietário que seriam 13 links; são 12.
+- **Decidiu:** o proprietário aprovou o link na citação. São escolhas da IA: o nome da fonte como texto do link, e não a citação inteira; o "(eixos)" da nota de "Who pays" para a matéria da disputa, de 07/10, que traz os R$ 800; "Scheduled · eixos" para a mesma matéria. Fora do escopo, no handoff: o "PDE 2036" do cenário baixo, citado pelo nome do plano, e as leis do For plant owners. Sem commit.
+- **Aceite:** em 02/12/2026, o proprietário aceitou a entrega: "Aceito o 13". O `12-movimento.md` vai rodar em outra sessão.

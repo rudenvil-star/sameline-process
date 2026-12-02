@@ -62,5 +62,6 @@ oficial continua sendo `docs/ROADMAP.md`.
 | `fase-5-publicacao/10-valores-story.md`    | 5    | aceito   |
 | `fase-5-publicacao/11-hospedagem.md`       | 5    | aceito   |
 | `fase-5-publicacao/12-movimento.md`        | 5    | ativo    |
+| `fase-5-publicacao/13-fontes.md`           | 5    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.
