@@ -967,6 +967,7 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   - O levantamento e a primeira versão do script não viram "Aug to Oct / 2031": o script não conhecia mês abreviado.
 - **Decidiu:** o proprietário pediu a execução. As correções seguem o prompt; vai ao proprietário D1, a fileira 80 · 14 · 8 do Investors, com a recomendação de manter. As alturas do desktop ficaram iguais; o Investors cresceu 16 px no celular e cabe em 15 telas. Sem commit.
 - **Aceite:** em 02/12/2026, o proprietário aceitou a D1 na versão recomendada: "aceito D1 do 09 e D1 do 07 na versão recomendada". A fileira 80 · 14 · 8 fica como está no celular; nenhuma prancha mudou. Sem commit.
+- **Aceite da entrega:** em 02/12/2026, depois da revisão do Codex no 08, o proprietário aceitou a entrega: "aceito 09, 10, 05, 06 e 07".
 
 ### 2026-12-02 — Fase 5 — Os valores na Story
 
@@ -975,6 +976,7 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Funcionou:** os cinco fatos do bloco já estavam no cânone: seis de cada dez, a demanda paga sem comprador, a regra pública, a distribuidora fora de cliente e parceira, a mesma demanda. O bloco entrou palavra por palavra, sem fato novo. Os três valores ficam lado a lado no desktop, com fio fino e sem painel, e empilham no celular; o título herdou o `balance` do 09, "What we / won’t trade.". A Story foi de 3921 para 4289 px no desktop e de 5299 para 6025 px no celular, sem aviso e sem achado no script.
 - **Não funcionou:** não houve falha. O prompt manda não mexer no resto do Roadmap, e a próxima ação ficou apontando para este prompt até o 05 rodar.
 - **Decidiu:** o proprietário aceitou os valores, a redação e a posição em 02/12/2026; a seção do cânone é a do prompt, que o proprietário mandou executar. Sem commit.
+- **Aceite da entrega:** em 02/12/2026, depois da revisão do Codex no 08, o proprietário aceitou a entrega: "aceito 09, 10, 05, 06 e 07".
 
 ### 2026-12-02 — Fase 5 — Portal do cliente: o comprador
 
@@ -991,6 +993,7 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   - No celular, as células numéricas da tabela de pagamentos herdavam o alinhamento à direita e desencontravam da lista; na lista, tudo vai à esquerda.
   - O teste de interação falhou três vezes por defeito do próprio teste, não da página: juntou os dois "Back to the site" pelo texto, mandou Enter sem o caractere e tocou uma âncora fora da tela.
 - **Decidiu:** o proprietário pediu a execução, e o aceite de D1–D3 cobre o caso, os fatos e a moldura. São escolhas reversíveis da IA: a próxima ação como primeiro painel do corpo, antes das etapas; etapas e pagamentos em tabela que vira lista com rótulo no celular; a próxima etapa em Fern; o trilho com quatro âncoras, sem "Next for you", que já abre o corpo; uma frase por documento, escrita só com fatos do cânone; o símbolo do rodapé sem link, porque a volta já está ao lado. Sem commit.
+- **Aceite da entrega:** em 02/12/2026, depois da revisão do Codex no 08, o proprietário aceitou a entrega: "aceito 09, 10, 05, 06 e 07". Ficam aceitas também as escolhas reversíveis acima.
 
 ### 2026-12-02 — Fase 5 — Portal do cliente: a fábrica
 
@@ -1001,6 +1004,7 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   - No celular, o estado longo "Paid through November 2035" espremia o nome da linha em três palavras por linha. A regra local que o desce para uma linha própria perdeu na especificidade para a de `base.css`; entrou com o seletor completo.
   - O teste de âncora falhou na primeira rodada porque a tela é curta: a rolagem acaba antes de "Documents" chegar ao topo. O título fica visível, a 208 px; o teste passou a aceitar o fim da página.
 - **Decidiu:** o proprietário pediu a execução; caso, fatos e moldura vêm do aceite de D1–D3. Escolhas reversíveis da IA: a nota de cada etapa sob o nome dela, e não numa coluna; "Contract holder: You, until your exit" no resumo; a tabela do dinheiro com "Paid to you on signing" e "Rent you pay" lado a lado. Sem commit.
+- **Aceite da entrega:** em 02/12/2026, depois da revisão do Codex no 08, o proprietário aceitou a entrega: "aceito 09, 10, 05, 06 e 07". Ficam aceitas também as escolhas reversíveis acima.
 
 ### 2026-12-02 — Fase 5 — O portal na Home
 
@@ -1010,6 +1014,7 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Não funcionou:** no celular, a primeira tela da interface mostra sítio, estado e data, mas a tarefa fica logo abaixo. Resolver pede mudar a abertura do portal no celular, e o prompt devolve mudança de composição ao proprietário: virou D1, com a recomendação de manter.
 - **Decidiu:** o proprietário pediu a execução; bloco, textos e posição vêm do aceite de D3. Vai ao proprietário a D1 da imagem do celular. Escolhas reversíveis da IA: a troca de imagem em 860 px, o mesmo ponto do bloco de celular de `base.css`; o fio fino em volta da captura, para separar a interface escura do fundo claro. Sem commit.
 - **Aceite:** em 02/12/2026, o proprietário aceitou a D1 na versão recomendada, na mesma frase do aceite da D1 do 09. A imagem do celular continua a primeira tela da interface, com sítio, estado e data; a tarefa fica na imagem do desktop e na própria interface. Nenhuma prancha ou imagem mudou. Sem commit.
+- **Aceite da entrega:** em 02/12/2026, depois da revisão do Codex no 08, o proprietário aceitou a entrega: "aceito 09, 10, 05, 06 e 07". Ficam aceitas também as escolhas reversíveis acima.
 
 ### 2026-12-02 — Fase 5 — Revisão independente do portal e regressão do conjunto
 
@@ -1018,6 +1023,7 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Funcionou:** 140 casos de interação passaram: todos os 33 controles dos portais com mouse, toque e teclado nos dois tamanhos, mais os dois caminhos pela Home. As oito páginas geraram 117 imagens sem aviso, com 72 href conferidos; todas as 33 imagens da Home e das interfaces foram abertas, além da moldura das outras páginas e dos detalhes expandidos. HTML, CSS e os dois assets da Home conservam os hashes da proveniência anterior; as imagens publicadas são idênticas às capturas atuais. Datas, parcelas, aluguel e permissões por perfil conferem.
 - **Não funcionou:** a tentativa pelo navegador conectado encontrou o pipe nativo indisponível; o teste seguiu pelo mesmo motor local da captura. O primeiro extrator tentou ler `cssRules` no CSS ligado por `file://`, bloqueado pelo navegador; foi corrigido para extrair texto/atributos e conferir os pseudoelementos por estilo computado. São falhas da ferramenta de revisão, não das pranchas. A primeira impressão também confirmou a tarefa fora da imagem mobile, limitação já aceita na D1 do 07, mantida no relatório.
 - **Decidiu:** recursos, caso, moldura e bloco permanecem nas D1–D3 aceitas pelo proprietário; o recorte mobile permanece na opção A já aceita. O veredito da IA é pronto para aceite, com zero bloqueio pendente; o aceite do conjunto ainda cabe ao proprietário. Cânone, identidade e evidências anteriores não foram alterados; sem commit, push ou publicação.
+- **Aceite:** em 02/12/2026, o proprietário aceitou a revisão e o conjunto: "aceito o 08, pode commitar". Com o 05, 06, 07, 09 e 10 já aceitos, o portal fica fechado; a próxima ação é a hospedagem.
 
 ### 2026-12-02 — Fase 5 — Commit autorizado do conjunto revisado
 

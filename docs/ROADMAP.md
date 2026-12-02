@@ -16,17 +16,15 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** aceite do conjunto do portal, com a revisão em
-`evidencias/fase-5/08-portal-validacao.md`: pronto para aceite, sem bloqueio
-pendente e com as oito páginas sem aviso; depois a hospedagem. Uma tarefa
-por vez, sem escritores simultâneos nos mesmos arquivos.
-Entregues em 02/12/2026, à espera de aceite: o `09-celular.md`; o
-`10-valores-story.md`; o `05-portal-comprador.md`, com a tela do comprador, o
-portal no cânone e a moldura no GUIA; o `06-portal-vendedor.md`, com a tela
-da fábrica; o `07-portal-no-site.md`, com o bloco na Home; e o
-`08-portal-validacao.md`, com a validação do conjunto. As D1 do 09 e do
-07 foram aceitas em 02/12/2026 na versão recomendada: a fileira 80 · 14 · 8 e
-a imagem do celular ficam como estão.
+**Próxima ação:** a hospedagem, o último passo da Fase 5: repositório no
+GitHub ligado ao Cloudflare Pages, servindo `pranchas/`, como em Decisões.
+Uma tarefa por vez, sem escritores simultâneos nos mesmos arquivos.
+Aceitos em 02/12/2026: o `08-portal-validacao.md`, a revisão do Codex; o
+`09-celular.md`; o `10-valores-story.md`; o
+`05-portal-comprador.md`, com a tela do comprador, o portal no cânone e a
+moldura no GUIA; o `06-portal-vendedor.md`, com a tela da fábrica; e o
+`07-portal-no-site.md`, com o bloco na Home. As D1 do 09 e do 07 ficaram na
+versão recomendada: a fileira 80 · 14 · 8 e a imagem do celular como estão.
 A proposta do portal, com D1–D3, foi aceita em 02/12/2026 e vale para os
 prompts 05 a 08, sem nova consulta.
 A navegação e a revisão cruzada, com D1 e D2, foram aceitas em 02/12/2026.
@@ -127,8 +125,8 @@ cânone pelo prompt 05, antes de qualquer prancha usá-los.
 6. `07-portal-no-site.md`: capturas reais das interfaces, bloco na Home e
    caminhos de entrada e retorno.
 7. `08-portal-validacao.md`: revisão do produto, dos fatos, das interações e
-   das imagens, com regressão das oito páginas; entregue em 02/12/2026,
-   aguardando aceite do conjunto (`evidencias/fase-5/08-portal-validacao.md`).
+   das imagens, com regressão das oito páginas; aceito em 02/12/2026,
+   com o 05, 06, 07, 09 e 10 (`evidencias/fase-5/08-portal-validacao.md`).
 8. Hospedagem. Se a conferência de celular for executada depois da revisão
    do portal e mudar CSS comum, repita a regressão do conjunto antes dela.
 

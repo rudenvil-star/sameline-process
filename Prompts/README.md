@@ -54,11 +54,11 @@ oficial continua sendo `docs/ROADMAP.md`.
 | `fase-5-publicacao/02-revisao-cruzada.md`  | 5    | aceito   |
 | `fase-5-publicacao/03-valores.md`          | 5    | aceito   |
 | `fase-5-publicacao/04-portal-proposta.md`  | 5    | aceito   |
-| `fase-5-publicacao/05-portal-comprador.md` | 5    | entregue |
-| `fase-5-publicacao/06-portal-vendedor.md`  | 5    | entregue |
-| `fase-5-publicacao/07-portal-no-site.md`   | 5    | entregue |
-| `fase-5-publicacao/08-portal-validacao.md` | 5    | entregue |
-| `fase-5-publicacao/09-celular.md`          | 5    | entregue |
-| `fase-5-publicacao/10-valores-story.md`    | 5    | entregue |
+| `fase-5-publicacao/05-portal-comprador.md` | 5    | aceito   |
+| `fase-5-publicacao/06-portal-vendedor.md`  | 5    | aceito   |
+| `fase-5-publicacao/07-portal-no-site.md`   | 5    | aceito   |
+| `fase-5-publicacao/08-portal-validacao.md` | 5    | aceito   |
+| `fase-5-publicacao/09-celular.md`          | 5    | aceito   |
+| `fase-5-publicacao/10-valores-story.md`    | 5    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.
