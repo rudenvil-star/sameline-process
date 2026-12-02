@@ -16,11 +16,10 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** escrever o prompt da revisão cruzada do site contra o
-cânone. Os artigos da REN 1.000 precisam ser conferidos no texto oficial, e
-quem abre é o proprietário, porque o site da ANEEL recusa leitura automática.
-Depois vêm a conferência em 390×844 e a hospedagem. A navegação, do prompt
-`fase-5-publicacao/01-navegacao.md`, foi aceita em 02/12/2026.
+**Próxima ação:** a conferência em 390×844, e depois a hospedagem. Ela
+recebe da revisão cruzada a quebra "138 / kV." no celular do For plant
+owners. A navegação e a revisão cruzada, com D1 e D2, foram aceitas em
+02/12/2026.
 
 ## Fase 0 — Base
 

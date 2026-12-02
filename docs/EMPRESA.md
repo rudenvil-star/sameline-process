@@ -13,7 +13,11 @@ agente principal conferiu (`evidencias/fase-2/03-sintese.md`), e com as
 cinco decisões dessa rodada, aceitas pelo proprietário na mesma data: o ativo
 quando a troca falha, o financiamento, a demanda, o dado e o nome. O nome
 definitivo, Sameline, e o slogan entraram em 01/12/2026 pelo prompt
-`fase-3-identidade/02-identidade.md`, com a escolha do proprietário.
+`fase-3-identidade/02-identidade.md`, com a escolha do proprietário. Em
+02/12/2026, pelo prompt `fase-5-publicacao/02-revisao-cruzada.md`, a REN 1.000
+passou a ser citada pelo texto oficial da ANEEL, e o proprietário aceitou as
+duas decisões dessa revisão: a troca de titular sem encerramento contratual
+deixou de ser premissa, e o mínimo do art. 142, I, b, saiu.
 
 **Convenções:**
 
@@ -78,9 +82,9 @@ US$ 10,75 por watt em 2026 `[fato — notícia]`. A conta está em Mercado.
 **Do outro lado, a fábrica que sai perde o que tem de mais escasso.** Ao
 fechar, o contrato com a distribuidora vira custo: reduzir a demanda pede 180
 dias de aviso, e encerrar antes do fim custa 6 meses de demanda, em 69 ou 138
-kV, e pode somar um mínimo pelos meses que faltam `[fato — REN 1.000, art.
-155, art. 140, § 7º, e art. 142, I; cópia de terceiro]`. Se o contrato acaba, a instalação fica desativada até alguém
-pedir conexão nova (art. 140, § 9º). A capacidade some entre um dono e o
+kV `[fato — REN 1.000, art. 155, art. 140, § 7º, e art. 142, I]`. Se o
+contrato acaba, a instalação fica desativada até alguém pedir conexão nova
+(art. 140, § 9º). A capacidade some entre um dono e o
 próximo.
 
 **Por que as saídas anteriores não bastaram:**
@@ -187,9 +191,10 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
   sem comprador `[ficção — regra do Bridge Lease]`.
 - **O contrato segue, com outro titular.** A troca encerra o vínculo da
   fábrica (REN 1.000, art. 140, II), e o contrato continua com o comprador,
-  nas mesmas condições (art. 139, I). Que a cobrança por encerramento
-  antecipado não se aplique, porque o contrato segue vigente, é `[premissa —
-  lacuna em evidencias/fase-2/01-conexao.md]`.
+  nas mesmas condições (art. 139, I). No grupo A, a troca se faz "não se
+  aplicando o encerramento da relação contratual" (art. 139, caput), e a
+  cobrança do art. 142 é só do encerramento contratual antecipado: a troca não
+  a gera `[fato — REN 1.000, texto oficial]`.
 
 **Nomes de produto**, em inglês no site: Validated capacity, Capacity Map,
 Site File, Reservation, Validation, Handover, Contract Check e Bridge Lease.
@@ -266,8 +271,6 @@ metrópoles valoriza o mapa da Sameline.
 - a regra de cessão do contrato na rede básica não foi achada. A Sameline não
   opera nela até 2035, e o caminho seria comprar a sociedade que assina o
   contrato `[premissa]`;
-- a troca de titular encerra o vínculo da fábrica (art. 140, II) e pode
-  gerar a cobrança do art. 142, uma lacuna; o cânone supõe que não gera;
 - a resposta escrita da distribuidora é `[premissa]`;
 - a fábrica, titular até sair, pode deixar de pagar a demanda ou entrar em
   recuperação judicial, e o contrato cair; a Sameline pode pagar a demanda no
@@ -642,8 +645,18 @@ Consultadas em 29/11/2026. A conferência, fato a fato, está em
 
 - [Decreto 12.772/2025](https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12772-5-dezembro-2025-798435-publicacaooriginal-177264-pe.html),
   Câmara dos Deputados. Primária.
+- [REN ANEEL 1.000/2021](https://www2.aneel.gov.br/cedoc/ren20211000.html),
+  ANEEL. Primária: texto compilado, com alterações até a REN 1.150, de
+  27/01/2026, salvo pelo proprietário no navegador em 02/12/2026, porque o
+  site recusa leitura automática. Os trechos citados estão em
+  `evidencias/fase-5/02-revisao-cruzada.md`.
 - [REN ANEEL 1.000/2021](https://www.legisweb.com.br/legislacao/?id=490988),
-  com alterações até a RN 1.174/2026, LegisWeb. Cópia de terceiro.
+  com alterações até a RN 1.174, de 27/10/2026, LegisWeb. Cópia de terceiro,
+  usada só para as alterações posteriores à REN 1.150: elas não tocam os
+  arts. 63, 139 e 155, e nos arts. 140 e 142 só acrescentam incisos fora dos
+  trechos citados. Pela cópia, a RN 1.174 revogou o art. 148, ou ao menos
+  os valores mínimos dele, a que o art. 142, I, b, remete; não conferido no
+  texto oficial. Por isso o cânone não usa esse mínimo.
 - [Emenda Constitucional 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/Emc132.htm),
   Planalto. Primária.
 - [Agência iNFRA, 07/07/2026](https://agenciainfra.com/blog/datacenters-devem-exigir-35-gw-em-2030-diz-ons/):
