@@ -606,8 +606,16 @@
         color: var(--texto-2);
       }
 
+      /* Um respiro curto entre um item e o fio do seguinte; a página cabe em
+         15 telas. */
       .tentaram {
-        gap: 0;
+        gap: var(--e-1);
+      }
+
+      /* Mês e ano juntos só no celular: no desktop, juntá-los acrescenta uma
+         linha e uma tela ao Investors. */
+      .junto-celular {
+        white-space: nowrap;
       }
 
       /* Os três números miúdos cabem lado a lado. */
@@ -697,11 +705,11 @@
               <th scope="row">The plant<small>the seller</small></th>
               <td data-rotulo="For what">The Bridge Lease, until it leaves</td>
               <td data-rotulo="Per kW" class="preco">R$&nbsp;144 a year</td>
-              <td data-rotulo="When">Monthly: 9% a year on the purchase price, R$&nbsp;1,600 per kW on average</td>
+              <td data-rotulo="When">Monthly: 9% a year on the purchase price, R$&nbsp;1,600&nbsp;per&nbsp;kW on average</td>
             </tr>
           </tbody>
         </table>
-        <p class="notas">In 2026, auction bids averaged about R$&nbsp;800 per kW (eixos), for grid margin only.</p>
+        <p class="notas">In 2026, auction bids averaged about R$&nbsp;800&nbsp;per&nbsp;kW (eixos), for grid margin only.</p>
       </div>
     </section>
 
@@ -712,7 +720,7 @@
             <p class="olho">One kW</p>
             <h2 id="h-kw">From study to delivery.</h2>
           </div>
-          <p>What one kW earns over a site’s life: the sale, three years of rent, and the site’s costs, from the first study to the handover. In R$ per kW.</p>
+          <p>What one kW earns over a site’s life: the sale, three years of rent, and the site’s costs, from the first study to the handover. In R$&nbsp;per&nbsp;kW.</p>
         </div>
 
         <figure class="cascata">
@@ -739,7 +747,7 @@
               <span class="valor">−300</span>
             </li>
             <li class="menos">
-              <span class="rotulo">Studies of the sites we refused<small>57 sites at R$&nbsp;0.4 million each, over 950 MW bought</small></span>
+              <span class="rotulo">Studies of the sites we refused<small>57 sites at R$&nbsp;0.4&nbsp;million each, over 950&nbsp;MW bought</small></span>
               <span class="barra-c" aria-hidden="true"><i style="--de: 1508; --val: 24"></i></span>
               <span class="valor">−24</span>
             </li>
@@ -754,7 +762,7 @@
               <span class="valor">1,388</span>
             </li>
           </ol>
-          <figcaption>Costs: 1,600 + 300 + 24 + 120 = R$&nbsp;2,044 per kW. Margin: 3,000 + 432 − 2,044 = R$&nbsp;1,388, 46% of R$&nbsp;3,000. This margin counts a site’s whole life, with three years of rent, before interest and company expenses. The 32% margin of 2035, below, counts that year’s sales only.</figcaption>
+          <figcaption>Costs: 1,600 + 300 + 24 + 120 = R$&nbsp;2,044&nbsp;per&nbsp;kW. Margin: 3,000 + 432 − 2,044 = R$&nbsp;1,388, 46% of R$&nbsp;3,000. This margin counts a site’s whole life, with three years of rent, before interest and company expenses. The 32% margin of 2035, below, counts that year’s sales only.</figcaption>
         </figure>
       </div>
     </section>
@@ -786,8 +794,8 @@
               <p class="anos-col"><span>2028</span><span>2029</span><span>2030</span><span>2031</span><span>2032</span><span>2033</span><span>2034</span><span>2035</span></p>
             </div>
             <figcaption>
-              <p><strong>Peak, 2032:</strong> 503 MW in 20 sites, R$&nbsp;805 million of capital: R$&nbsp;483 million of debt and R$&nbsp;322 million of equity.</p>
-              <p><strong>End of 2035:</strong> 390 MW in 16 sites, R$&nbsp;624 million of capital, with handovers from 2036 to 2038.</p>
+              <p><strong>Peak, 2032:</strong> 503&nbsp;MW in 20 sites, R$&nbsp;805&nbsp;million of capital: R$&nbsp;483&nbsp;million of debt and R$&nbsp;322&nbsp;million of equity.</p>
+              <p><strong>End of 2035:</strong> 390&nbsp;MW in 16 sites, R$&nbsp;624&nbsp;million of capital, with handovers from 2036 to 2038.</p>
             </figcaption>
           </figure>
 
@@ -824,12 +832,12 @@
         <p class="olho">2035, in R$ million</p>
         <h2 id="h-2035">From revenue to result.</h2>
         <div class="contas-2035">
-          <p><strong class="largo">536</strong><span class="o-que">Revenue</span><span class="conta">480 from 160 MW sold at R$&nbsp;3,000 per kW, plus 56 of rent at R$&nbsp;144 on the 390 MW in Bridge Lease at year end</span></p>
-          <p><strong class="largo">153</strong><span class="o-que">Gross margin on sales, 32%</span><span class="conta">160,000 kW × (R$&nbsp;3,000 − R$&nbsp;2,044). Sales only, without rent.</span></p>
-          <p><strong class="largo">161</strong><span class="o-que">EBITDA, 30% of revenue</span><span class="conta">153 + 56 of rent − 48 of company expenses: 80 people at R$&nbsp;0.6 million a year each, with charges</span></p>
+          <p><strong class="largo">536</strong><span class="o-que">Revenue</span><span class="conta">480 from 160&nbsp;MW sold at R$&nbsp;3,000&nbsp;per&nbsp;kW, plus 56 of rent at R$&nbsp;144 on the 390&nbsp;MW in Bridge Lease at year end</span></p>
+          <p><strong class="largo">153</strong><span class="o-que">Gross margin on sales, 32%</span><span class="conta">160,000&nbsp;kW × (R$&nbsp;3,000 − R$&nbsp;2,044). Sales only, without rent.</span></p>
+          <p><strong class="largo">161</strong><span class="o-que">EBITDA, 30% of revenue</span><span class="conta">153 + 56 of rent − 48 of company expenses: 80 people at R$&nbsp;0.6&nbsp;million a year each, with charges</span></p>
           <p><strong class="largo">26</strong><span class="o-que">Interest</span><span class="conta">7% a year above inflation on 374 of debt</span></p>
           <p><strong class="largo">135</strong><span class="o-que">Result after interest</span><span class="conta">161 − 26, before taxes</span></p>
-          <p><strong class="largo">624</strong><span class="o-que">Capital in the 16 sites</span><span class="conta">390,000 kW × R$&nbsp;1,600. Debt: 374, or 60%.</span></p>
+          <p><strong class="largo">624</strong><span class="o-que">Capital in the 16 sites</span><span class="conta">390,000&nbsp;kW × R$&nbsp;1,600. Debt: 374, or 60%.</span></p>
         </div>
         <ul class="miudos">
           <li><strong class="largo">80</strong><span>people</span></li>
@@ -853,27 +861,27 @@
           <li>
             <span class="sigla largo">TAM</span>
             <span class="barra-m" style="--gw: 6.66" aria-hidden="true"><i></i></span>
-            <span class="valor">6.66 GW · R$&nbsp;20.0 billion</span>
-            <p>New data center demand in Brazil from 2027 to 2035: 6 GW average ÷ 0.85 = 7.06 GW, less 0.40 GW already running in 2026. The 6 GW is our estimate.</p>
+            <span class="valor">6.66&nbsp;GW · R$&nbsp;20.0&nbsp;billion</span>
+            <p>New data center demand in Brazil from 2027 to 2035: 6&nbsp;GW average ÷ 0.85 = 7.06&nbsp;GW, less 0.40&nbsp;GW already running in 2026. The 6&nbsp;GW is our estimate.</p>
           </li>
           <li>
             <span class="sigla largo">SAM</span>
             <span class="barra-m" style="--gw: 2.33" aria-hidden="true"><i></i></span>
-            <span class="valor">2.33 GW · R$&nbsp;7.0 billion</span>
-            <p>The part in sites of 10 to 60 MW on distribution grids in the metropolises: 35% of the TAM, our estimate.</p>
+            <span class="valor">2.33&nbsp;GW · R$&nbsp;7.0&nbsp;billion</span>
+            <p>The part in sites of 10 to 60&nbsp;MW on distribution grids in the metropolises: 35% of the TAM, our estimate.</p>
           </li>
           <li class="som">
             <span class="sigla largo">SOM</span>
             <span class="barra-m" style="--gw: 0.56" aria-hidden="true"><i></i></span>
-            <span class="valor">0.56 GW · R$&nbsp;1.68 billion</span>
-            <p>What we delivered from 2031 to 2035: 560 MW in 22 sites. In reais, at R$&nbsp;3,000 per kW.</p>
+            <span class="valor">0.56&nbsp;GW · R$&nbsp;1.68&nbsp;billion</span>
+            <p>What we delivered from 2031 to 2035: 560&nbsp;MW in 22 sites. In reais, at R$&nbsp;3,000&nbsp;per&nbsp;kW.</p>
           </li>
         </ol>
 
         <div class="linhas-mercado">
-          <p class="painel"><strong class="largo">24% of the SAM</strong>0.56 GW ÷ 2.33 GW.</p>
-          <p class="painel"><strong class="largo">44% in the low case</strong>If the 2035 load had stayed at the level of the 2026 ten-year plan, PDE 2036, 3.42 GW average, the SAM would be 1.27 GW, and our 560 MW, 44% of it.</p>
-          <p class="painel"><strong class="largo">Under a tenth of the build</strong>R$&nbsp;3,000 per kW is 4.7% to 9.3% of building the data center at US$&nbsp;10.75 per watt, the São Paulo cost of 2026 (Bloomberg Línea), with the dollar at R$&nbsp;4.50 to R$&nbsp;6.00 and a PUE of 1.0 to 1.5.</p>
+          <p class="painel"><strong class="largo">24% of the SAM</strong>0.56&nbsp;GW ÷ 2.33&nbsp;GW.</p>
+          <p class="painel"><strong class="largo">44% in the low case</strong>If the 2035 load had stayed at the level of the 2026 ten-year plan, PDE 2036, 3.42&nbsp;GW average, the SAM would be 1.27&nbsp;GW, and our 560&nbsp;MW, 44% of it.</p>
+          <p class="painel"><strong class="largo">Under a tenth of the build</strong>R$&nbsp;3,000&nbsp;per&nbsp;kW is 4.7% to 9.3% of building the data center at US$&nbsp;10.75&nbsp;per&nbsp;watt, the São Paulo cost of 2026 (Bloomberg Línea), with the dollar at R$&nbsp;4.50 to R$&nbsp;6.00 and a PUE of 1.0 to 1.5.</p>
         </div>
       </div>
     </section>
@@ -891,27 +899,27 @@
         <ol class="anos-2035">
           <li>
             <time>2021</time>
-            <p class="f1"><span class="faixa">The rule</span>ANEEL Normative Resolution 1,000: a group A contract, such as the high-voltage ones we buy, changes holder on the same terms when both consumers agree.<small>Public · REN 1,000, art. 139</small></p>
+            <p class="f1"><span class="faixa">The rule</span>ANEEL Normative Resolution 1,000: a group A contract, such as the high-voltage ones we buy, changes holder on the same terms when both consumers agree.<small>Public · REN 1,000, art.&nbsp;139</small></p>
           </li>
           <li>
             <time>2023</time>
-            <p class="f2"><span class="faixa">The reform</span>Constitutional Amendment 132: ICMS falls to 9/10, 8/10, 7/10 and 6/10 from 2029 to 2032, its tax benefits fall in the same proportion, and it ends in 2033.<small>Public · EC 132, ADCT arts. 128 and 129</small></p>
+            <p class="f2"><span class="faixa">The reform</span>Constitutional Amendment 132: ICMS falls to 9/10, 8/10, 7/10 and 6/10 from 2029 to 2032, its tax benefits fall in the same proportion, and it ends in 2033.<small>Public · EC 132, ADCT arts.&nbsp;128 and 129</small></p>
           </li>
           <li>
             <time>2025</time>
-            <p class="f3"><span class="faixa">The queue and the load</span>Data center requests to connect to transmission reach 26.2 GW in November.<small>Public · Cenário Energia, opinion piece</small></p>
+            <p class="f3"><span class="faixa">The queue and the load</span>Data center requests to connect to transmission reach 26.2&nbsp;GW in November.<small>Public · Cenário Energia, opinion piece</small></p>
             <p class="f3"><span class="faixa">The queue and the load</span>Decree 12,772: access to transmission goes by seasons, with an auction where margin is short.<small>Public · Decree 12,772/2025</small></p>
           </li>
           <li>
             <time>2026</time>
-            <p class="f3"><span class="faixa">The queue and the load</span>The projected data center load for 2030 rises 2.2 GW in four months, to 5.6 GW.<small>Public · Agência iNFRA</small></p>
-            <p class="f3"><span class="faixa">The queue and the load</span>First auction, on 6 October: 451 MW bid for 228 MW in São Paulo, at about R$&nbsp;800 per kW on average.<small>Public · eixos</small></p>
-            <p class="f3"><span class="faixa">The queue and the load</span>The PDE 2036 plan takes data centers from 3 TWh in 2026 to 30 TWh in 2036.<small>Public · eixos</small></p>
+            <p class="f3"><span class="faixa">The queue and the load</span>The projected data center load for 2030 rises 2.2&nbsp;GW in four months, to 5.6&nbsp;GW.<small>Public · Agência iNFRA</small></p>
+            <p class="f3"><span class="faixa">The queue and the load</span>First auction, on 6&nbsp;October: 451&nbsp;MW bid for 228&nbsp;MW in São Paulo, at about R$&nbsp;800&nbsp;per&nbsp;kW on average.<small>Public · eixos</small></p>
+            <p class="f3"><span class="faixa">The queue and the load</span>The PDE 2036 plan takes data centers from 3&nbsp;TWh in 2026 to 30&nbsp;TWh in 2036.<small>Public · eixos</small></p>
           </li>
           <li>
             <time>2027</time>
             <p class="f3"><span class="faixa">The queue and the load</span>Two access seasons a year.<small>Scheduled · eixos</small></p>
-            <p class="f4"><span class="faixa">Sameline</span>Sameline is founded in São Paulo, on 15 March.</p>
+            <p class="f4"><span class="faixa">Sameline</span>Sameline is founded in São Paulo, on 15&nbsp;March.</p>
           </li>
           <li>
             <time>2028</time>
@@ -919,7 +927,7 @@
           </li>
           <li>
             <time>2029</time>
-            <p class="f2"><span class="faixa">The reform</span>ICMS falls to 9/10, and the tax benefits with it.<small>Set in law · EC 132, ADCT art. 128</small></p>
+            <p class="f2"><span class="faixa">The reform</span>ICMS falls to 9/10, and the tax benefits with it.<small>Set in law · EC 132, ADCT art.&nbsp;128</small></p>
           </li>
           <li>
             <time>2029–34</time>
@@ -935,12 +943,12 @@
           </li>
           <li>
             <time>2033</time>
-            <p class="f2"><span class="faixa">The reform</span>ICMS ends.<small>Set in law · EC 132, ADCT art. 129</small></p>
+            <p class="f2"><span class="faixa">The reform</span>ICMS ends.<small>Set in law · EC 132, ADCT art.&nbsp;129</small></p>
           </li>
           <li>
             <time>2035</time>
-            <p class="f3"><span class="faixa">The queue and the load</span>Data center load in Brazil reaches 6 GW average.<small>Our estimate</small></p>
-            <p class="f4"><span class="faixa">Sameline</span>22 sites and 560 MW delivered.</p>
+            <p class="f3"><span class="faixa">The queue and the load</span>Data center load in Brazil reaches 6&nbsp;GW average.<small>Our estimate</small></p>
+            <p class="f4"><span class="faixa">Sameline</span>22 sites and 560&nbsp;MW delivered.</p>
           </li>
         </ol>
         <p class="notas">Public facts carry their source, and laws their name. Estimates are ours.</p>
@@ -959,7 +967,7 @@
         <ul class="razoes">
           <li class="painel"><h3>The channel</h3><p>We buy years before the plant leaves. A data center operator doesn’t want to be a mill’s landlord for three years. A property fund buys the land, but doesn’t study the load or keep the contract.</p></li>
           <li class="painel"><h3>The validation</h3><p>31 validations asked of eight utilities since 2030, 26 approved. We consult the utility before we buy, and buy only where an inference load passes.</p></li>
-          <li class="painel"><h3>The data</h3><p>1,300 Contract Checks since 2028. Others can map where the 10 to 60 MW contracts are. When the owner plans to leave, and for how much, only we know.</p></li>
+          <li class="painel"><h3>The data</h3><p>1,300 Contract Checks since 2028. Others can map where the 10 to 60&nbsp;MW contracts are. When the owner plans to leave, and for how much, only we know.</p></li>
           <li class="painel"><h3>The liquidity</h3><p>Buyers come because there are sites in seven regions; sellers, because there are buyers. Every access season without margin in the metropolises adds value to our map.</p></li>
         </ul>
         <ul class="tentaram">
@@ -977,7 +985,7 @@
             <p class="olho">One site</p>
             <h2 id="h-um-sitio">Maracanaú 01, start to finish.</h2>
           </div>
-          <p><a href="site.html">Our first site</a>, from pre-validation in June 2028 to the last works in October 2031: 41 months. In R$ million: 108.3 in, from the rent and the three payments of the buyer; 65.4 out, from the pre-validation to the clearing of the sheds.</p>
+          <p><a href="site.html">Our first site</a>, from pre-validation in June&nbsp;2028 to the last works in <span class="junto-celular">October 2031</span>: 41 months. In R$ million: 108.3 in, from the rent and the three payments of the buyer; 65.4 out, from the pre-validation to the clearing of the sheds.</p>
         </div>
         <div class="resultado">
           <p class="painel"><strong class="largo">42.9</strong>profit in 41 months: 108.3 − 65.4</p>

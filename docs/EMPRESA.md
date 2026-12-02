@@ -17,7 +17,11 @@ definitivo, Sameline, e o slogan entraram em 01/12/2026 pelo prompt
 02/12/2026, pelo prompt `fase-5-publicacao/02-revisao-cruzada.md`, a REN 1.000
 passou a ser citada pelo texto oficial da ANEEL, e o proprietário aceitou as
 duas decisões dessa revisão: a troca de titular sem encerramento contratual
-deixou de ser premissa, e o mínimo do art. 142, I, b, saiu.
+deixou de ser premissa, e o mínimo do art. 142, I, b, saiu. A seção Valores
+entrou em 02/12/2026 pelo prompt `fase-5-publicacao/10-valores-story.md`, com
+o aceite dos valores da mesma data. Produto › Portal do cliente entrou na
+mesma data pelo prompt `fase-5-publicacao/05-portal-comprador.md`, com o
+aceite de D1–D3 da proposta do portal.
 
 **Convenções:**
 
@@ -199,6 +203,93 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
 **Nomes de produto**, em inglês no site: Validated capacity, Capacity Map,
 Site File, Reservation, Validation, Handover, Contract Check e Bridge Lease.
 
+### Portal do cliente
+
+`[ficção]` Aceito pelo proprietário em 02/12/2026, nas decisões D1–D3 de
+`evidencias/fase-5/04-portal-proposta.md`. Entrou pelo prompt
+`fase-5-publicacao/05-portal-comprador.md`, antes das duas telas.
+
+**Função.** Um portal web em que cada cliente acompanha a própria transação
+até a data: o que está feito, o que a distribuidora decidiu, o que falta e de
+quem depende. No site, "Client portal", rótulo descritivo, não nome de
+produto.
+
+**Perfis.** O comprador, que reservou um sítio, e a fábrica em Bridge Lease.
+Cada um vê só o que é seu: o comprador não vê o preço pago à fábrica nem o
+aluguel; a fábrica não vê o preço do comprador nem o perfil da carga. Custo
+interno e margem não aparecem.
+
+**Limites.** O portal não paga, não assina, não recebe arquivo e não decide.
+A distribuidora valida a carga e troca o titular fora dele; o portal mostra a
+resposta escrita como documento e só muda o estado depois dela. Cada vista tem
+uma data de referência fixa.
+
+**O caso mostrado: Maracanaú 02, em 3 de dezembro de 2035.** RM de Fortaleza
+(CE), 26 MW, validado, entrega confirmada em 02/2036 (Sítios em Bridge Lease
+no fim de 2035). Comprador: a Carnaúba Compute, no seu segundo sítio, com
+Renata Okubo como usuária; o primeiro é Maracanaú 01, entregue em 07/2031. A
+fábrica não tem nome; na tela, é "the plant" e "Plant owner". Preço por kW:
+as médias do portfólio, R$ 1.600 na compra e R$ 3.000 na venda.
+
+| Data              | Fato                                                                                                                               |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| 10/2031           | Contract Check; oferta indicativa em dez dias úteis                                                                                |
+| 01/2032           | Pré-validação: resposta prévia para carga de inferência até 26 MW                                                                  |
+| 05/2032           | Bridge Lease, compromisso de troca e procuração; R$ 41,6 mi pagos à fábrica, 26.000 kW × R$ 1.600                                  |
+| 06/2032 em diante | aluguel de R$ 312 mil por mês, 9% ao ano sobre R$ 41,6 mi; pago até 11/2035: 42 meses, R$ 13,1 mi                                  |
+| 12/2034           | A Carnaúba reserva para inferência, até 26 MW, e paga 10%, R$ 7,8 mi                                                               |
+| 01/2035           | Validação formal: a Sameline leva o perfil da carga à distribuidora                                                                |
+| 03/2035           | A distribuidora aprova a carga por escrito; a Carnaúba paga 40%, R$ 31,2 mi                                                        |
+| 01/08/2035        | A fábrica avisa a saída para 04/02/2036, 187 dias antes; a data fica confirmada                                                    |
+| 03/12/2035        | Data de referência das duas vistas, uma segunda-feira                                                                              |
+| 04/02/2036        | Handover, uma segunda-feira: fábrica e Carnaúba assinam o acordo; a distribuidora troca o titular; a Carnaúba paga 50%, R$ 39,0 mi |
+| até 04/05/2036    | A Sameline desmonta as naves e revisa a subestação, 90 dias depois do handover                                                     |
+
+**Contas.** 26.000 kW × R$ 3.000 = R$ 78,0 mi = 7,8 + 31,2 + 39,0; pagos até
+a referência, 7,8 + 31,2 = R$ 39,0 mi. 26.000 kW × R$ 1.600 = R$ 41,6 mi; 9%
+ao ano dá R$ 3,744 mi, R$ 312 mil por mês; de 06/2032 a 11/2035 são 42
+meses, R$ 13,104 mi, exibidos R$ 13,1 mi. Da reserva à troca, 14 meses, o
+prazo médio; do Bridge Lease à troca, 45 meses. Da referência à troca, 63
+dias; do aviso à troca, 187 dias, acima dos 180 do art. 155. **Ordem:** como a
+entrega segue a ordem de assinatura, os dois sítios de 2032 já entregues foram
+assinados antes de 05/2032, e Cabo de Santo Agostinho 02 e São José dos
+Pinhais 01, depois.
+
+**Documentos** de cada vista, como registro, sem arquivo para baixar:
+
+| Documento                                                 | Data       | Comprador | Fábrica |
+| --------------------------------------------------------- | ---------- | --------- | ------- |
+| Oferta indicativa, sem o valor                            | 10/2031    | —         | vê      |
+| Resposta prévia da distribuidora para carga de inferência | 01/2032    | vê        | vê      |
+| Bridge Lease                                              | 05/2032    | —         | vê      |
+| Compromisso de troca de titular, assinado pela fábrica    | 05/2032    | vê        | vê      |
+| Procuração                                                | 05/2032    | —         | vê      |
+| Recibo da reserva                                         | 12/2034    | vê        | —       |
+| Perfil de carga do comprador                              | 01/2035    | vê        | —       |
+| Resposta da distribuidora: carga de inferência aprovada   | 03/2035    | vê        | —       |
+| Recibo da validação                                       | 03/2035    | vê        | —       |
+| Aviso de saída da fábrica, para 04/02/2036                | 01/08/2035 | vê        | vê      |
+| Acordo de troca de titular, a assinar                     | 04/02/2036 | vê        | vê      |
+
+A fábrica vê que o comprador indicado, a Carnaúba Compute, foi aprovado, sem
+o perfil da carga.
+
+**Estados**, em inglês na tela:
+
+| Estado                            | Quando vale                                                    |
+| --------------------------------- | -------------------------------------------------------------- |
+| Open for reservation              | sem comprador, como no Capacity Map                            |
+| Reserved                          | 10% pagos; a carga ainda não foi levada à distribuidora        |
+| In validation                     | o perfil está com a distribuidora, sem resposta                |
+| Validated                         | resposta escrita de aprovação; no Map, "Validated for a buyer" |
+| Refused                           | resposta escrita de recusa; os 10% voltam e o sítio reabre     |
+| Delivered                         | titular trocado                                                |
+| Planned · Confirmed               | a data, antes e depois do aviso de 180 dias                    |
+| Under Bridge Lease                | a fábrica opera, titular, e paga o aluguel                     |
+| Done · Next · Later               | a etapa feita, a próxima, as seguintes                         |
+| Paid · Due on handover · Returned | a parcela                                                      |
+| On file · To sign                 | o documento recebido; o documento a assinar                    |
+
 ## Por que só em 2035
 
 Quatro coisas só coincidem na década de 2030: a regra que deixa o contrato
@@ -281,6 +372,20 @@ metrópoles valoriza o mapa da Sameline.
 - a ANEEL pode restringir a troca de titular quando o contrato é pago; a
   defesa é que a Sameline vende o imóvel, o preparo e a validação, e o contrato
   segue pela regra pública da troca.
+
+## Valores
+
+Os três valores são uma leitura das práticas deste cânone, aceita pelo
+proprietário em 02/12/2026 (`evidencias/fase-5/03-valores-proposta-2.md`). Não
+acrescentam fato: cada um repete uma prática já registrada, na seção indicada
+`[ficção — leitura das práticas]`. No site, ficam na Story, antes dos
+fundadores, sob o olho "Values" e o título "What we won’t trade.".
+
+| Valor                             | No site                                                                                                                                            | Prática de origem                                                                                                                                             |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Certeza antes de escala           | **Certainty before size.** A map you can plan on beats a bigger one. Six in ten sites stop before we buy.                                          | a pré-validação recusa seis de cada dez sítios; a Sameline só compra onde a carga de inferência passa (Produto › A jornada do vendedor; Por que ela dominou)  |
+| Quem marca a data carrega o risco | **Whoever sets the date carries the risk.** If a plant leaves before a buyer’s load is approved, we pay its contracted demand until we resell.     | sem comprador na saída, a Sameline assume a titularidade e paga a demanda contratada até revender (Produto › Por trás)                                        |
+| Sem porta lateral                 | **No side doors.** We work by the public rule. Utilities are neither our clients nor our partners, and we never sell more than the contract holds. | a troca segue a regra pública; a distribuidora não é cliente nem parceira, e não paga nem recebe; aumentar a demanda fica fora da promessa (Público; Produto) |
 
 ## Modelo de negócio
 

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maracanaú 02, plant owner’s view — Client portal — Sameline</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* Portal, vista da fábrica: só o que é desta prancha. A moldura
+       compacta e os componentes portal-* estão no base.css. */
+
+    /* A nota sob o nome da etapa ou do valor. */
+    .portal-nota {
+      display: block;
+      margin-top: 2px;
+      font-size: var(--t-pequeno);
+      font-weight: 400;
+      color: var(--texto-2);
+    }
+
+    /* O que a fábrica assinou: três obrigações, uma por linha. */
+    .obrigacoes {
+      margin-top: var(--e-2);
+      border-top: 2px solid var(--texto);
+    }
+
+    .obrigacoes li {
+      padding: 12px var(--e-2);
+      border-bottom: 1px solid var(--fio);
+    }
+
+    @media (max-width: 860px) {
+      /* O estado do dinheiro é longo: no celular, desce para uma linha
+         própria, com rótulo. */
+      .portal-tabela.portal-lista.contas-fabrica tbody tr > :last-child {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        text-align: left;
+      }
+    }
+
+    .portal-secao h3 {
+      margin-top: var(--e-5);
+      font-size: var(--t-corpo);
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+  <header class="portal-topo">
+    <div class="moldura">
+      <p class="marca">
+        <a href="index.html">
+          <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+            <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+            <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+            <rect class="marca-data" x="5" y="13" width="12" height="12" />
+            <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+          </svg>
+        </a>
+      </p>
+      <p class="portal-rotulo">Client portal</p>
+      <p class="portal-conta"><strong>Maracanaú 02</strong> · Plant owner</p>
+      <p class="portal-ref">As of <time datetime="2035-12-03">Monday, 3&nbsp;December&nbsp;2035</time></p>
+      <p class="portal-volta"><a href="index.html">Back to the site</a></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="portal-abre" aria-labelledby="h-sitio">
+      <div class="moldura">
+        <div>
+          <p class="olho">Under Bridge Lease since May&nbsp;2032</p>
+          <h1 class="largo" id="h-sitio">Maracanaú 02</h1>
+          <p class="portal-estado"><strong>Exit confirmed</strong>You hold the contract until your exit.</p>
+          <dl class="resumo">
+            <div><dt>Region</dt><dd>Greater Fortaleza, CE</dd></div>
+            <div><dt>Contracted demand</dt><dd>26&nbsp;MW</dd></div>
+            <div><dt>Contract holder</dt><dd>You, until your exit</dd></div>
+          </dl>
+        </div>
+        <div class="cartao-data">
+          <p class="portal-data-rotulo">Your exit</p>
+          <time class="portal-data largo" datetime="2036-02-04">Monday, 4&nbsp;February&nbsp;2036</time>
+          <p class="portal-data-nota">Confirmed · in 63 days</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="portal-corpo">
+      <div class="moldura">
+        <nav class="portal-trilho" aria-label="On this page">
+          <ul>
+            <li><a href="#h-etapas">Steps</a></li>
+            <li><a href="#h-bridge">Bridge Lease</a></li>
+            <li><a href="#h-documentos">Documents</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <section class="portal-secao portal-proximo" aria-labelledby="h-proximo">
+            <h2 id="h-proximo">Next for you</h2>
+            <p class="portal-acao">Keep the plant running and the utility’s demand bill paid. On 4&nbsp;February&nbsp;2036, sign the holder-transfer agreement with Carnaúba Compute and leave the site.</p>
+            <details class="portal-detalhe">
+              <summary>What happens on 4&nbsp;February</summary>
+              <p>You and Carnaúba Compute sign the holder-transfer agreement. The utility switches the holder, and you leave the site. Your rent ends that day. If you cannot sign, we sign with your power of attorney.</p>
+            </details>
+          </section>
+
+          <section class="portal-secao" aria-labelledby="h-etapas">
+            <h2 id="h-etapas">Steps</h2>
+            <table class="portal-tabela portal-lista">
+              <caption class="so-leitor">Steps for your plant at Maracanaú 02, with who acts and the status</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Step</th>
+                  <th scope="col">When</th>
+                  <th scope="col">Who</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Contract Check<span class="portal-nota">Indicative offer in ten business days.</span></th>
+                  <td data-rotulo="When"><time datetime="2031-10">Oct&nbsp;2031</time></td>
+                  <td data-rotulo="Who">You</td>
+                  <td>Done</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pre-validation</th>
+                  <td data-rotulo="When"><time datetime="2032-01">Jan&nbsp;2032</time></td>
+                  <td data-rotulo="Who">Sameline and the utility</td>
+                  <td>Done</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bridge Lease</th>
+                  <td data-rotulo="When"><time datetime="2032-05">May&nbsp;2032</time></td>
+                  <td data-rotulo="Who">You and Sameline</td>
+                  <td>Done</td>
+                </tr>
+                <tr>
+                  <th scope="row">Buyer approved<span class="portal-nota">Carnaúba Compute, the buyer we named.</span></th>
+                  <td data-rotulo="When"><time datetime="2035-03">Mar&nbsp;2035</time></td>
+                  <td data-rotulo="Who">The utility</td>
+                  <td>Done</td>
+                </tr>
+                <tr>
+                  <th scope="row">Exit notice<span class="portal-nota">187 days ahead; 180 required.</span></th>
+                  <td data-rotulo="When"><time datetime="2035-08-01">1&nbsp;Aug&nbsp;2035</time></td>
+                  <td data-rotulo="Who">You</td>
+                  <td>Done</td>
+                </tr>
+                <tr class="portal-agora">
+                  <th scope="row">Exit and handover</th>
+                  <td data-rotulo="When"><time class="dia" datetime="2036-02-04">4&nbsp;Feb&nbsp;2036</time></td>
+                  <td data-rotulo="Who">You, Carnaúba Compute and the utility</td>
+                  <td class="portal-proxima">Next</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section class="portal-secao" aria-labelledby="h-bridge">
+            <h2 id="h-bridge">Bridge Lease</h2>
+            <p>What we paid you, and the rent you pay us until you leave.</p>
+            <table class="portal-tabela portal-lista contas-fabrica">
+              <caption class="so-leitor">Your Bridge Lease for Maracanaú 02: the price paid to you and the rent you pay</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Item</th>
+                  <th scope="col">Amount</th>
+                  <th scope="col">When</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Paid to you on signing<span class="portal-nota">26,000&nbsp;kW × R$&nbsp;1,600</span></th>
+                  <td data-rotulo="Amount">R$&nbsp;41.6&nbsp;million</td>
+                  <td data-rotulo="When"><time datetime="2032-05">May&nbsp;2032</time></td>
+                  <td data-rotulo="Status">Paid</td>
+                </tr>
+                <tr>
+                  <th scope="row">Rent you pay<span class="portal-nota">9% a year on the price</span></th>
+                  <td data-rotulo="Amount">R$&nbsp;312,000 a month</td>
+                  <td data-rotulo="When">From <time datetime="2032-06">Jun&nbsp;2032</time> until your exit day</td>
+                  <td data-rotulo="Status">Paid through November&nbsp;2035</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="nota">Rent paid so far: 42 months, R$&nbsp;13.1&nbsp;million.</p>
+
+            <h3>What you agreed to</h3>
+            <ul class="obrigacoes">
+              <li>Run the plant as the contract holder.</li>
+              <li>Pay the utility’s demand bill. If you don’t, we can pay it for you.</li>
+              <li>Sign the holder-transfer agreement with the buyer we name. If you cannot, we sign with your power of attorney.</li>
+            </ul>
+            <p><a href="sell.html#h-oferta">How the Bridge Lease works</a></p>
+          </section>
+
+          <section class="portal-secao" aria-labelledby="h-documentos">
+            <h2 id="h-documentos">Documents</h2>
+            <p class="nota">A record of what you signed and received. Open one to see who issued it.</p>
+            <div class="portal-docs">
+              <details>
+                <summary><span class="portal-doc-nome">Indicative offer</span><time datetime="2031-10">Oct&nbsp;2031</time><span class="portal-doc-estado">On file</span></summary>
+                <p>From Sameline, ten business days after your Contract Check.</p>
+              </details>
+              <details>
+                <summary><span class="portal-doc-nome">Pre-validation: the utility’s prior answer for an inference load</span><time datetime="2032-01">Jan&nbsp;2032</time><span class="portal-doc-estado">On file</span></summary>
+                <p>From the local utility. An inference load up to 26&nbsp;MW can take over your contract without works.</p>
+              </details>
+              <details>
+                <summary><span class="portal-doc-nome">Bridge Lease agreement</span><time datetime="2032-05">May&nbsp;2032</time><span class="portal-doc-estado">On file</span></summary>
+                <p>Between you and Sameline. We bought the property and your place in the contract; you lease them back, keep running and pay 9% a year on the price until you leave.</p>
+              </details>
+              <details>
+                <summary><span class="portal-doc-nome">Holder-transfer commitment</span><time datetime="2032-05">May&nbsp;2032</time><span class="portal-doc-estado">On file</span></summary>
+                <p>Signed by you with the Bridge Lease. You will sign the holder-transfer agreement with the buyer we name.</p>
+              </details>
+              <details>
+                <summary><span class="portal-doc-nome">Power of attorney</span><time datetime="2032-05">May&nbsp;2032</time><span class="portal-doc-estado">On file</span></summary>
+                <p>Signed by you with the Bridge Lease. It lets us sign the holder-transfer agreement for you if you cannot.</p>
+              </details>
+              <details>
+                <summary><span class="portal-doc-nome">Your exit notice, for 4&nbsp;February&nbsp;2036</span><time datetime="2035-08-01">1&nbsp;Aug&nbsp;2035</time><span class="portal-doc-estado">On file</span></summary>
+                <p>From you, 187 days ahead; the rule asks for 180. Your exit date is confirmed.</p>
+              </details>
+              <details>
+                <summary><span class="portal-doc-nome">Holder-transfer agreement with Carnaúba Compute</span><time datetime="2036-02-04">4&nbsp;Feb&nbsp;2036</time><span class="portal-doc-estado">To sign</span></summary>
+                <p>You and Carnaúba Compute sign it on the day; the utility asks for it to switch the holder. The contract carries on with them: same demand, same terms.</p>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="portal-rodape">
+    <div class="moldura">
+      <svg viewBox="0 0 22 28" width="22" height="28" role="img" aria-label="Sameline">
+        <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+        <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+        <rect class="marca-data" x="5" y="13" width="12" height="12" />
+      </svg>
+      <p>© 2035 Sameline</p>
+      <p class="portal-volta"><a href="index.html">Back to the site</a></p>
+    </div>
+  </footer>
+</body>
+</html>

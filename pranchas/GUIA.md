@@ -165,3 +165,42 @@ galpão. O ramal e o galpão são lima, porque são o que muda de titular.
 - Sem JavaScript, salvo interação que o CSS não faz.
 - Não quebra em 390×844, e respeita `prefers-reduced-motion`.
 - Revisão: `AGENTS.md` › Revisão de prancha, com a captura.
+
+## Interfaces do portal
+
+A moldura compacta das duas páginas do portal do cliente,
+`portal-buyer.html` e `portal-owner.html`, aceita pelo proprietário em
+02/12/2026 (D2 de `docs/evidencias/fase-5/04-portal-proposta.md`). Só elas a
+usam; as páginas públicas seguem o resto deste guia.
+
+Três exceções, e só estas:
+
+| Parte     | No portal                                                                                                   | No lugar de                      |
+| --------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| cabeçalho | `.portal-topo`: Pine, uma linha de 64 px: marca, "Client portal", conta, data de referência e a volta       | `.topo` com a `.nav` principal   |
+| abertura  | `.portal-abre`: faixa Pine com o olho, o `h1` em `--t-g`, o estado em texto, o `.resumo` e o `.cartao-data` | `.abre` e o `--t-titulo`         |
+| rodapé    | `.portal-rodape`: uma linha com o símbolo, "© 2035 Sameline" e a volta                                      | `.rodape` com sede e escritórios |
+
+Todo o resto vale: a paleta, a tipografia, a voz, a leitura longa em Bone, um
+`h1` por página, links relativos e nada de JavaScript. A lima continua sendo
+só a data: o cartão da data e a `.dia` do dia da troca; nunca um estado, um
+link ou uma ação.
+
+| Classe, em `base.css`               | O que é                                                                    |
+| ----------------------------------- | -------------------------------------------------------------------------- |
+| `.portal-rotulo`, `.portal-conta`   | no cabeçalho, "Client portal" e a conta                                    |
+| `.portal-volta`                     | "Back to the site", no cabeçalho e no rodapé                               |
+| `.portal-estado`                    | o estado do sítio, em texto, com a frase que o explica                     |
+| `.portal-data`, `-rotulo`, `-nota`  | o conteúdo do cartão da data                                               |
+| `.portal-corpo`, `.portal-trilho`   | o corpo em Bone e o trilho de âncoras, fixo na rolagem                     |
+| `.portal-secao`, `.portal-proximo`  | uma seção do corpo; o painel da próxima ação                               |
+| `.portal-detalhe`, `.portal-docs`   | o que abre e fecha, em `details`; um documento por `details`, sem arquivo  |
+| `.portal-tabela`, `.portal-lista`   | a tabela das etapas e do dinheiro; no celular, a que vira lista com rótulo |
+| `tr.portal-agora`, `.portal-depois` | a próxima etapa, em Fern; as seguintes, em Spruce                          |
+
+- **Os controles** são três: link, âncora e `details`. Estados como "Done",
+  "Due on handover" e "To sign" são texto, nunca botão.
+- **A data de referência** fica escrita no HTML; nada lê o relógio do
+  navegador.
+- **No celular**, a conta e a referência descem numa linha própria, o trilho
+  vira uma linha de âncoras que quebra, e a `.portal-lista` vira lista.

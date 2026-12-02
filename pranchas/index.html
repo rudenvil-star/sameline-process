@@ -101,9 +101,64 @@
       grid-column: 5;
     }
 
+    /* O portal do cliente: o texto num terço, a captura em dois. No celular,
+       texto, imagem e links, nessa ordem. */
+    .acompanhe {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      grid-template-areas:
+        "texto figura"
+        "links figura";
+      grid-template-rows: auto 1fr;
+      gap: var(--e-4) var(--e-6);
+      align-items: start;
+    }
+
+    .acompanhe-texto {
+      grid-area: texto;
+    }
+
+    .acompanhe-texto > p:last-child {
+      margin-top: var(--e-3);
+      color: var(--texto-2);
+    }
+
+    .acompanhe-figura {
+      grid-area: figura;
+    }
+
+    .acompanhe-figura img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--fio);
+    }
+
+    .acompanhe-figura figcaption {
+      margin-top: var(--e-2);
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    .acompanhe-links {
+      grid-area: links;
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e-2);
+    }
+
     @media (max-width: 860px) {
       .abre-pe {
         grid-template-columns: minmax(0, 1fr);
+      }
+
+      .acompanhe {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+          "texto"
+          "figura"
+          "links";
+        grid-template-rows: auto;
       }
 
       .acoes {
@@ -184,11 +239,11 @@
         <h2 id="h-numeros">Where we stand.</h2>
         <div class="numeros">
           <div>
-            <span class="grande largo">560 MW</span>
+            <span class="grande largo">560&nbsp;MW</span>
             <p>delivered across 22 sites since 2031</p>
           </div>
           <div>
-            <span class="grande largo">390 MW</span>
+            <span class="grande largo">390&nbsp;MW</span>
             <p>in Bridge Lease across 16 sites</p>
           </div>
         </div>
@@ -303,6 +358,27 @@
             <li><span class="n">06</span><span class="nome">The build</span>Build in 18 to 24 months, with the connection already in your name.</li>
           </ol>
         </div>
+      </div>
+    </section>
+
+    <section class="secao sem-topo" aria-labelledby="h-portal">
+      <div class="moldura acompanhe">
+        <div class="acompanhe-texto">
+          <p class="olho">Client portal</p>
+          <h2 id="h-portal">Follow your date.</h2>
+          <p>Buyers and plant owners follow the same date, each from their side. See what is done, what the utility decided, and what is left for you.</p>
+        </div>
+        <figure class="acompanhe-figura">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/portal/buyer-mobile.png" width="390" height="844">
+            <img src="assets/portal/buyer-desktop.png" width="1440" height="900" alt="The buyer’s view in the client portal: Maracanaú 02, validated, handover on 4&nbsp;February&nbsp;2036, and the next step for Carnaúba Compute.">
+          </picture>
+          <figcaption>Carnaúba Compute’s view of Maracanaú 02 on 3&nbsp;December&nbsp;2035: validated, with handover confirmed for 4&nbsp;February&nbsp;2036.</figcaption>
+        </figure>
+        <p class="acompanhe-links">
+          <a class="cta-2" href="portal-buyer.html">See the buyer’s view</a>
+          <a class="cta-2" href="portal-owner.html">See the plant owner’s view</a>
+        </p>
       </div>
     </section>
 

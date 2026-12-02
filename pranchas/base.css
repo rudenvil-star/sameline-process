@@ -83,6 +83,13 @@
   box-sizing: border-box;
 }
 
+/* O Safari do iPhone aumenta o texto quando o celular gira; a página não pede
+   isso. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   margin: 0;
   background: var(--fundo);
@@ -700,8 +707,16 @@ a:focus-visible {
   color: var(--texto-escuro);
 }
 
+/* O texto que quebra continua alinhado ao texto, não volta para baixo do
+   número: o recuo é a largura do número e da margem dele. */
+.chave li {
+  padding-left: 32px;
+  text-indent: -32px;
+}
+
 .chave b {
   display: inline-grid;
+  text-indent: 0;
   place-items: center;
   width: 24px;
   height: 24px;
@@ -724,6 +739,378 @@ a:focus-visible {
 .p-marco { fill: var(--bone); }
 .p-num { fill: var(--pine); font-family: var(--fonte); font-size: 30px; font-weight: 700; }
 
+/* Interfaces do portal: a moldura compacta das duas páginas do portal do
+   cliente (GUIA.md › Interfaces do portal). Só as páginas portal-*.html usam
+   estas classes; as páginas públicas não mudam. */
+
+/* O cabeçalho numa linha: marca, rótulo, conta, referência e a volta. */
+.portal-topo {
+  background: var(--fundo-topo);
+  color: var(--texto-topo);
+  font-size: var(--t-pequeno);
+}
+
+.portal-topo .moldura {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-1) var(--e-4);
+  min-height: 64px;
+  padding-top: var(--e-1);
+  padding-bottom: var(--e-1);
+}
+
+.portal-topo .marca {
+  color: var(--texto-topo);
+}
+
+.portal-topo .marca svg {
+  height: 24px;
+}
+
+.portal-rotulo {
+  padding-left: var(--e-3);
+  border-left: 1px solid var(--fio);
+  font-weight: 600;
+  color: var(--texto-topo-2);
+}
+
+.portal-conta {
+  margin-left: auto;
+  color: var(--texto-topo-2);
+}
+
+.portal-conta strong {
+  font-weight: 700;
+  color: var(--texto-topo);
+}
+
+.portal-volta a {
+  font-weight: 600;
+}
+
+/* A faixa de abertura, compacta: o sítio, o estado e o cartão da data. */
+.portal-abre {
+  padding: var(--e-4) 0 var(--e-5);
+  border-top: 1px solid var(--fio);
+  background: var(--fundo-topo);
+  color: var(--texto-topo);
+}
+
+.portal-abre .moldura {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--e-4) var(--e-6);
+  align-items: end;
+}
+
+.portal-abre .olho {
+  color: var(--texto-topo-2);
+}
+
+.portal-abre h1 {
+  margin-top: var(--e-1);
+  font-size: var(--t-g);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+/* O estado é texto, não botão. */
+.portal-estado {
+  max-width: 40em;
+  margin-top: var(--e-2);
+  color: var(--texto-topo-2);
+}
+
+.portal-estado strong {
+  display: block;
+  font-size: var(--t-m);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--texto-topo);
+}
+
+.portal-abre .resumo {
+  margin-top: var(--e-3);
+  padding-top: var(--e-3);
+}
+
+.portal-abre .cartao-data {
+  min-width: 20rem;
+  padding: var(--e-3);
+}
+
+.portal-data-rotulo {
+  font-size: var(--t-pequeno);
+  font-weight: 600;
+}
+
+.portal-data {
+  display: block;
+  margin-top: 4px;
+  font-size: var(--t-m);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.portal-data-nota {
+  margin-top: var(--e-1);
+  font-size: var(--t-pequeno);
+  font-weight: 600;
+}
+
+/* O corpo: o trilho de âncoras, fixo na rolagem, e as seções. */
+.portal-corpo {
+  padding: var(--e-5) 0 var(--e-7);
+}
+
+.portal-corpo > .moldura {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: var(--e-6);
+  align-items: start;
+}
+
+.portal-trilho {
+  position: sticky;
+  top: var(--e-3);
+  font-size: var(--t-pequeno);
+}
+
+.portal-trilho ul {
+  display: grid;
+  gap: 4px;
+  border-left: 1px solid var(--fio);
+}
+
+.portal-trilho a {
+  display: block;
+  padding: 6px var(--e-2);
+  font-weight: 600;
+  text-decoration-line: none;
+}
+
+.portal-trilho a:hover {
+  text-decoration-line: underline;
+}
+
+.portal-secao {
+  scroll-margin-top: var(--e-3);
+}
+
+.portal-secao + .portal-secao {
+  margin-top: var(--e-6);
+}
+
+.portal-secao h2 {
+  font-size: var(--t-m);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.portal-secao > p {
+  max-width: 40em;
+  margin-top: var(--e-2);
+}
+
+.portal-secao .nota {
+  color: var(--texto-2);
+}
+
+/* A próxima ação: o painel que abre o corpo. */
+.portal-proximo {
+  padding: var(--e-4);
+  border-top: 4px solid var(--texto);
+  background: var(--fundo-painel);
+}
+
+.portal-acao {
+  max-width: 32em;
+  margin-top: var(--e-2);
+  font-size: var(--t-m);
+  line-height: 1.35;
+}
+
+/* O que abre e fecha: summary com o sinal, foco visível, sem script. */
+.portal-detalhe {
+  margin-top: var(--e-3);
+  border-top: 1px solid var(--fio);
+}
+
+.portal-detalhe summary,
+.portal-docs summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.portal-detalhe summary::-webkit-details-marker,
+.portal-docs summary::-webkit-details-marker {
+  display: none;
+}
+
+.portal-detalhe summary {
+  display: flex;
+  gap: var(--e-1);
+  padding: 12px 0 4px;
+  font-weight: 700;
+}
+
+.portal-detalhe summary::before,
+.portal-docs summary::before {
+  content: "+";
+  flex: none;
+  width: 1em;
+  font-weight: 800;
+}
+
+.portal-detalhe[open] > summary::before,
+.portal-docs details[open] > summary::before {
+  content: "−";
+}
+
+.portal-detalhe summary:hover,
+.portal-docs summary:hover .portal-doc-nome {
+  text-decoration-line: underline;
+}
+
+.portal-detalhe summary:focus-visible,
+.portal-docs summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.portal-detalhe p {
+  max-width: 40em;
+  margin-top: var(--e-1);
+  padding-left: calc(1em + var(--e-1));
+}
+
+/* A tabela do portal: as etapas e o dinheiro. */
+.portal-tabela {
+  width: 100%;
+  margin-top: var(--e-3);
+  border-collapse: collapse;
+  font-size: var(--t-corpo);
+}
+
+.portal-tabela th,
+.portal-tabela td {
+  padding: 12px var(--e-3) 12px 0;
+  border-bottom: 1px solid var(--fio);
+  text-align: left;
+  vertical-align: top;
+  font-weight: 400;
+}
+
+/* O recuo das pontas deixa o texto alinhado também na linha em Fern. */
+.portal-tabela th:first-child,
+.portal-tabela td:first-child {
+  padding-left: var(--e-2);
+}
+
+.portal-tabela th:last-child,
+.portal-tabela td:last-child {
+  padding-right: var(--e-2);
+}
+
+.portal-tabela thead th {
+  border-bottom: 2px solid var(--texto);
+  font-size: var(--t-pequeno);
+  font-weight: 600;
+  color: var(--texto-2);
+}
+
+.portal-tabela tbody th {
+  font-weight: 700;
+}
+
+.portal-tabela tfoot th,
+.portal-tabela tfoot td {
+  border-bottom: 0;
+  border-top: 2px solid var(--texto);
+  font-weight: 800;
+}
+
+.portal-tabela .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* A linha da próxima etapa: em Fern, como um painel. */
+.portal-tabela tr.portal-agora > * {
+  background: var(--fundo-painel);
+}
+
+.portal-tabela .portal-depois {
+  color: var(--texto-2);
+}
+
+/* O estado da etapa é texto; só a próxima pesa mais. */
+.portal-tabela .portal-proxima {
+  font-weight: 700;
+}
+
+/* Os documentos: um detalhe por documento; nada baixa. */
+.portal-docs {
+  margin-top: var(--e-3);
+  border-top: 2px solid var(--texto);
+}
+
+.portal-docs details {
+  border-bottom: 1px solid var(--fio);
+}
+
+.portal-docs summary {
+  display: grid;
+  grid-template-columns: 1em minmax(0, 1fr) 7rem 6rem;
+  gap: var(--e-3);
+  padding: 12px 0;
+}
+
+.portal-doc-nome {
+  font-weight: 700;
+}
+
+.portal-docs time {
+  white-space: nowrap;
+}
+
+.portal-docs .portal-doc-estado {
+  text-align: right;
+  color: var(--texto-2);
+}
+
+.portal-docs details > p {
+  max-width: 40em;
+  padding: 0 0 var(--e-2) calc(1em + var(--e-3));
+  color: var(--texto-2);
+}
+
+/* O rodapé numa linha: símbolo, © e a volta. */
+.portal-rodape {
+  background: var(--fundo-rodape);
+  color: var(--texto-escuro);
+  font-size: var(--t-pequeno);
+}
+
+.portal-rodape .moldura {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-2) var(--e-4);
+  min-height: 64px;
+}
+
+.portal-rodape svg {
+  height: 24px;
+  width: auto;
+}
+
+.portal-rodape .portal-volta {
+  margin-left: auto;
+}
+
 @media (max-width: 860px) {
   .topo .moldura {
     flex-direction: column;
@@ -742,6 +1129,18 @@ a:focus-visible {
 
   .secao h2 {
     font-size: 2rem;
+  }
+
+  /* Na coluna estreita, título e citação não deixam uma palavra sozinha na
+     última linha. Só no celular: o desktop não muda. */
+  h1,
+  h2,
+  .painel > strong.largo {
+    text-wrap: balance;
+  }
+
+  .citacao blockquote {
+    text-wrap: pretty;
   }
 
   .resumo {
@@ -834,6 +1233,137 @@ a:focus-visible {
 
   .rodape .moldura {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Portal: a conta e a referência descem numa linha própria; o trilho vira
+     uma linha de âncoras que quebra; as tabelas viram lista. */
+  .portal-conta {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .portal-abre .moldura,
+  .portal-corpo > .moldura {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portal-abre .cartao-data {
+    min-width: 0;
+  }
+
+  .portal-corpo {
+    padding-top: var(--e-4);
+  }
+
+  .portal-corpo > .moldura {
+    gap: var(--e-4);
+  }
+
+  .portal-trilho {
+    position: static;
+  }
+
+  .portal-trilho ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px var(--e-2);
+    padding-bottom: var(--e-1);
+    border-left: 0;
+    border-bottom: 1px solid var(--fio);
+  }
+
+  .portal-trilho a {
+    padding: 6px 0;
+  }
+
+  .portal-proximo {
+    padding: var(--e-3);
+  }
+
+  .portal-acao {
+    font-size: 1.25rem;
+  }
+
+  .portal-tabela.portal-lista thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .portal-tabela.portal-lista,
+  .portal-tabela.portal-lista tbody,
+  .portal-tabela.portal-lista tfoot {
+    display: block;
+  }
+
+  .portal-tabela.portal-lista tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px var(--e-2);
+    padding: 12px 0;
+    border-bottom: 1px solid var(--fio);
+  }
+
+  .portal-tabela.portal-lista tr.portal-agora {
+    padding-left: var(--e-2);
+    padding-right: var(--e-2);
+    background: var(--fundo-painel);
+  }
+
+  .portal-tabela.portal-lista th,
+  .portal-tabela.portal-lista td,
+  .portal-tabela.portal-lista tr.portal-agora > * {
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .portal-tabela.portal-lista tr > :not(:first-child):not(:last-child) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    text-align: left;
+  }
+
+  .portal-tabela.portal-lista tbody tr > :last-child {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: right;
+  }
+
+  .portal-tabela.portal-lista [data-rotulo]::before {
+    content: attr(data-rotulo) ": ";
+    color: var(--texto-2);
+  }
+
+  .portal-tabela.portal-lista tfoot tr {
+    border-top: 2px solid var(--texto);
+    border-bottom: 0;
+  }
+
+  .portal-docs summary {
+    grid-template-columns: 1em minmax(0, 1fr) auto;
+    gap: 2px var(--e-2);
+  }
+
+  .portal-docs summary time {
+    grid-column: 2;
+    grid-row: 2;
+    color: var(--texto-2);
+  }
+
+  .portal-docs .portal-doc-estado {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .portal-docs details > p {
+    padding-left: calc(1em + var(--e-2));
+  }
+
+  .portal-rodape .portal-volta {
+    margin-left: 0;
   }
 }
 

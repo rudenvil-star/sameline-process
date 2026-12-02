@@ -16,10 +16,20 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** a conferência em 390×844, e depois a hospedagem. Ela
-recebe da revisão cruzada a quebra "138 / kV." no celular do For plant
-owners. A navegação e a revisão cruzada, com D1 e D2, foram aceitas em
-02/12/2026.
+**Próxima ação:** aceite do conjunto do portal, com a revisão em
+`evidencias/fase-5/08-portal-validacao.md`: pronto para aceite, sem bloqueio
+pendente e com as oito páginas sem aviso; depois a hospedagem. Uma tarefa
+por vez, sem escritores simultâneos nos mesmos arquivos.
+Entregues em 02/12/2026, à espera de aceite: o `09-celular.md`; o
+`10-valores-story.md`; o `05-portal-comprador.md`, com a tela do comprador, o
+portal no cânone e a moldura no GUIA; o `06-portal-vendedor.md`, com a tela
+da fábrica; o `07-portal-no-site.md`, com o bloco na Home; e o
+`08-portal-validacao.md`, com a validação do conjunto. As D1 do 09 e do
+07 foram aceitas em 02/12/2026 na versão recomendada: a fileira 80 · 14 · 8 e
+a imagem do celular ficam como estão.
+A proposta do portal, com D1–D3, foi aceita em 02/12/2026 e vale para os
+prompts 05 a 08, sem nova consulta.
+A navegação e a revisão cruzada, com D1 e D2, foram aceitas em 02/12/2026.
 
 ## Fase 0 — Base
 
@@ -89,9 +99,45 @@ prancha, antes de a prancha usá-la.
 ## Fase 5 — Publicação
 
 - Entrega: navegação entre as pranchas; revisão cruzada contra o cânone, com
-  os artigos da REN 1.000 conferidos no texto oficial; conferência em
-  390×844; hospedagem ligada ao repositório.
+  os artigos da REN 1.000 conferidos no texto oficial; extensão do portal,
+  com escopo validado pelo proprietário e interfaces revisadas; conferência
+  em 390×844; os valores da empresa na Story; hospedagem ligada ao
+  repositório.
 - Saída: o link abre numa aba anônima e no celular, sem aviso na captura.
+
+### Portal do cliente
+
+Extensão planejada de até duas pranchas, uma por perfil, e um bloco de
+demonstração na Home. Recursos, caso e moldura visual foram aceitos em
+02/12/2026, na versão recomendada de
+`docs/evidencias/fase-5/04-portal-proposta.md`; os fatos novos entram no
+cânone pelo prompt 05, antes de qualquer prancha usá-los.
+
+1. `04-portal-proposta.md`: proposta de produto e dados completos; o
+   proprietário valida D1–D3 antes da construção.
+2. `09-celular.md`: recomendada antes das interfaces, pois cobre as seis
+   páginas atuais e corrige o CSS que elas vão reutilizar. Recebe também a
+   quebra "138 / kV." no For plant owners, vinda da revisão cruzada.
+3. `10-valores-story.md`: os valores aceitos, primeiro no cânone, depois na
+   Story. Vem depois do 09, que fixa as alturas da Story e corrige no celular
+   os títulos que o bloco herda; não depende do portal.
+4. `05-portal-comprador.md`: primeiro os fatos aceitos no cânone, depois a
+   interface do comprador e a moldura compartilhada no GUIA e no CSS.
+5. `06-portal-vendedor.md`: a interface da fábrica, reutilizando a moldura.
+6. `07-portal-no-site.md`: capturas reais das interfaces, bloco na Home e
+   caminhos de entrada e retorno.
+7. `08-portal-validacao.md`: revisão do produto, dos fatos, das interações e
+   das imagens, com regressão das oito páginas; entregue em 02/12/2026,
+   aguardando aceite do conjunto (`evidencias/fase-5/08-portal-validacao.md`).
+8. Hospedagem. Se a conferência de celular for executada depois da revisão
+   do portal e mudar CSS comum, repita a regressão do conjunto antes dela.
+
+Os prompts estão em `Prompts/fase-5-publicacao/`. Os valores do
+`03-valores.md` foram aceitos em 02/12/2026 e estão no cânone, em
+`EMPRESA.md` › Valores, e na Story, pelo `10-valores-story.md`, que não é
+pré-condição do portal. Se o proprietário
+cortar uma das interfaces no aceite, a sequência e os prompts dependentes
+são ajustados antes da construção.
 
 ## Fase 6 — Vídeo e envio
 
@@ -116,20 +162,21 @@ modelo de negócio.
 Decisões do proprietário que valem para o case inteiro. As razões estão no
 diário, na data indicada.
 
-| Data       | Decisão                                                                                                                                   | Estado   |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 2026-11-27 | Ordem: base do workspace antes da ideia, limitada à Fase 0                                                                                | decidida |
-| 2026-11-27 | Site em inglês; documentos internos e prompts em português                                                                                | decidida |
-| 2026-11-27 | Claude Code e Codex, com `AGENTS.md` mestre e `CLAUDE.md` só importando                                                                   | decidida |
-| 2026-11-27 | Hospedagem: Cloudflare Pages ligado a um repositório no GitHub, em `<empresa>.pages.dev`                                                  | decidida |
-| 2026-11-29 | Ideia: L09 Religa; o nome é provisório, e o definitivo, em inglês, sai na Fase 3                                                          | decidida |
-| 2026-11-29 | Modelo de negócio: venda do sítio validado, a preço por kW; o preço e o tamanho do portfólio estão em `EMPRESA.md`                        | decidida |
-| 2026-11-29 | Formato: o site da empresa em 2035; a lista de pranchas e a piloto `index.html` estão na Fase 4 › Formato e lista de pranchas             | decidida |
-| 2026-11-30 | Nome: o definitivo não pode ser Religa, que já nomeia um serviço ligado a energia elétrica (`EMPRESA.md` › Nome e marca)                  | decidida |
-| 2026-12-01 | Nome Sameline e slogan "Your power has a date.", no cânone; endereço `sameline.pages.dev` (`EMPRESA.md` › Nome e marca)                   | decidida |
-| 2026-12-01 | Identidade: a versão B da rodada 4 da Fase 3, composição de B com a paleta de C e topo escuro (`pranchas/GUIA.md`)                        | decidida |
-| 2026-12-01 | Fundadores: Melon Dusk e Peter The'ill, paródia deliberada, no lugar de Lívia Ximenes e Tomás Rebouças (`EMPRESA.md` › Pessoas fictícias) | decidida |
-| 2026-12-01 | Fase 4: o "por que 2035" vai para o Investors, `model.html` (Fase 4 › Formato e lista de pranchas)                                        | decidida |
-| 2026-12-01 | Fase 4: a Story fica no plano e roda antes da banca; continua a primeira a cair se o prazo apertar                                        | decidida |
-| 2026-12-01 | Nome: Sameline fica, apesar de duas homônimas fora do Brasil e de energia, uma francesa e uma britânica (`EMPRESA.md` › Nome e marca)     | decidida |
-| 2026-12-01 | Voz: o site nunca diz "Why 2035"; a Home traz o porquê sem rótulo, e o Investors usa "Why now" (`pranchas/GUIA.md` › Voz)                 | decidida |
+| Data       | Decisão                                                                                                                                                                         | Estado   |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 2026-11-27 | Ordem: base do workspace antes da ideia, limitada à Fase 0                                                                                                                      | decidida |
+| 2026-11-27 | Site em inglês; documentos internos e prompts em português                                                                                                                      | decidida |
+| 2026-11-27 | Claude Code e Codex, com `AGENTS.md` mestre e `CLAUDE.md` só importando                                                                                                         | decidida |
+| 2026-11-27 | Hospedagem: Cloudflare Pages ligado a um repositório no GitHub, em `<empresa>.pages.dev`                                                                                        | decidida |
+| 2026-11-29 | Ideia: L09 Religa; o nome é provisório, e o definitivo, em inglês, sai na Fase 3                                                                                                | decidida |
+| 2026-11-29 | Modelo de negócio: venda do sítio validado, a preço por kW; o preço e o tamanho do portfólio estão em `EMPRESA.md`                                                              | decidida |
+| 2026-11-29 | Formato: o site da empresa em 2035; a lista de pranchas e a piloto `index.html` estão na Fase 4 › Formato e lista de pranchas                                                   | decidida |
+| 2026-11-30 | Nome: o definitivo não pode ser Religa, que já nomeia um serviço ligado a energia elétrica (`EMPRESA.md` › Nome e marca)                                                        | decidida |
+| 2026-12-01 | Nome Sameline e slogan "Your power has a date.", no cânone; endereço `sameline.pages.dev` (`EMPRESA.md` › Nome e marca)                                                         | decidida |
+| 2026-12-01 | Identidade: a versão B da rodada 4 da Fase 3, composição de B com a paleta de C e topo escuro (`pranchas/GUIA.md`)                                                              | decidida |
+| 2026-12-01 | Fundadores: Melon Dusk e Peter The'ill, paródia deliberada, no lugar de Lívia Ximenes e Tomás Rebouças (`EMPRESA.md` › Pessoas fictícias)                                       | decidida |
+| 2026-12-01 | Fase 4: o "por que 2035" vai para o Investors, `model.html` (Fase 4 › Formato e lista de pranchas)                                                                              | decidida |
+| 2026-12-01 | Fase 4: a Story fica no plano e roda antes da banca; continua a primeira a cair se o prazo apertar                                                                              | decidida |
+| 2026-12-01 | Nome: Sameline fica, apesar de duas homônimas fora do Brasil e de energia, uma francesa e uma britânica (`EMPRESA.md` › Nome e marca)                                           | decidida |
+| 2026-12-01 | Voz: o site nunca diz "Why 2035"; a Home traz o porquê sem rótulo, e o Investors usa "Why now" (`pranchas/GUIA.md` › Voz)                                                       | decidida |
+| 2026-12-02 | Portal do cliente: Maracanaú 02 em 03/12/2035, Carnaúba compradora, fábrica sem nome; duas telas na moldura compacta; bloco na Home (`evidencias/fase-5/04-portal-proposta.md`) | decidida |
