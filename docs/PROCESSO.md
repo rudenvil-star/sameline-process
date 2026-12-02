@@ -1126,3 +1126,4 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   - Um `rm -rf` de limpeza foi negado; a pasta nem existia, e o comando foi refeito sem ele.
   - Ficaram sem teste o Safari e um iPhone de verdade, e o custo do laço num celular modesto.
 - **Decidiu:** o proprietário autorizou executar e publicar: "Pode executar e subir o site ao final". São escolhas da IA: os seletores com o escopo de cada página; o comentário no bloco do mapa, que avisa que o brilho entrou à mão; nenhum script para pausar o laço fora da tela.
+- **Publicado:** em 02/12/2026, commit `7b2317e` no `main`; o Pages publicou em 12 s, e a conferência do site no ar deu 12 arquivos idênticos ao commit. O push levou junto o `35b1700`, as fontes do Investors, aceito e commitado antes, mas ainda não enviado.

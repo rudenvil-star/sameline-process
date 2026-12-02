@@ -61,3 +61,11 @@ navegador troca o antisserrilhado das letras e dos contornos.
 - **Custo no celular.** O laço não para fora da tela. Se a página travar ao
   rolar, a saída é um script de poucas linhas que pausa o laço fora da tela.
   Não foi acrescentado.
+
+## Publicação
+
+Commit `7b2317e`, enviado ao `main` em 02/12/2026 com a autorização do
+proprietário. Em 12 s o Pages publicou, e `tmp/hospedagem-confere.mjs`
+conferiu `https://sameline.pages.dev/`: 12 arquivos, idênticos ao commit. O
+push levou também o `35b1700`, as fontes com link no Investors, que estava
+commitado e aceito, mas ainda não tinha sido enviado.
