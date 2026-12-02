@@ -15,14 +15,14 @@ seguinte: "aceito o 08, pode commitar. Pode prosseguir".
 Publique a pasta `pranchas/` como está, sem build, e ligue a publicação ao
 `main`.
 
-| Item                | Valor                                           |
-| ------------------- | ----------------------------------------------- |
-| Repositório         | GitHub, `sameline`, **privado**                 |
-| Projeto no Pages    | `sameline`, ligado ao repositório               |
-| Ramo de produção    | `main`                                          |
-| Comando de build    | nenhum                                          |
-| Pasta publicada     | `pranchas`                                      |
-| Endereço            | `https://sameline.pages.dev/`                   |
+| Item             | Valor                             |
+| ---------------- | --------------------------------- |
+| Repositório      | GitHub, `sameline`, **privado**   |
+| Projeto no Pages | `sameline`, ligado ao repositório |
+| Ramo de produção | `main`                            |
+| Comando de build | nenhum                            |
+| Pasta publicada  | `pranchas`                        |
+| Endereço         | `https://sameline.pages.dev/`     |
 
 O repositório nasce privado: o Pages publica só `pranchas/`, e abrir o
 repositório é mudança de visibilidade, decisão do proprietário. A ligação do

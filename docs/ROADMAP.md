@@ -6,20 +6,24 @@ dezembro de 2026. Meta interna de envio: 4 de dezembro, 18h (Brasília); o
 
 Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 
-| Fase | Nome          | Janela                | Estado            |
-| ---- | ------------- | --------------------- | ----------------- |
-| 0    | Base          | sex 27                | concluída         |
-| 1    | Ideia         | sex 27 noite – sáb 28 | concluída         |
-| 2    | Cânone        | dom 29                | concluída         |
-| 3    | Identidade    | seg 30                | concluída         |
-| 4    | Pranchas      | ter 1 – qua 2         | concluída         |
-| 5    | Publicação    | qui 3                 | aguardando aceite |
-| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer           |
+| Fase | Nome          | Janela                | Estado    |
+| ---- | ------------- | --------------------- | --------- |
+| 0    | Base          | sex 27                | concluída |
+| 1    | Ideia         | sex 27 noite – sáb 28 | concluída |
+| 2    | Cânone        | dom 29                | concluída |
+| 3    | Identidade    | seg 30                | concluída |
+| 4    | Pranchas      | ter 1 – qua 2         | concluída |
+| 5    | Publicação    | qui 3                 | em curso  |
+| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** o proprietário abre `https://sameline.pages.dev/` numa aba
-anônima e no celular e aceita a Fase 5; depois, a Fase 6. O site está no ar
-desde 02/12/2026, ligado ao `main` do repositório privado
-`rudenvil-star/sameline`; a conferência do `11-hospedagem.md` passou.
+**Próxima ação:** escrever e rodar o prompt das fontes reais com link no
+Investors; depois, rodar o `12-movimento.md`; depois, o prompt da pessoa
+nova formada no ITA em Fortaleza. Tudo antes da Fase 6, até quinta à tarde;
+o que não couber fica de fora, a começar pelo relatório anual da Sameline.
+A Fase 5 foi aceita em 02/12/2026: o site está em
+`https://sameline.pages.dev/`, ligado ao `main` do repositório privado
+`rudenvil-star/sameline`, e o proprietário o abriu no celular; depois do
+aceite, ele pediu esta rodada extra.
 Uma tarefa por vez, sem escritores simultâneos nos mesmos arquivos.
 Aceitos em 02/12/2026: o `08-portal-validacao.md`, a revisão do Codex; o
 `09-celular.md`; o `10-valores-story.md`; o
@@ -131,6 +135,15 @@ cânone pelo prompt 05, antes de qualquer prancha usá-los.
    com o 05, 06, 07, 09 e 10 (`evidencias/fase-5/08-portal-validacao.md`).
 8. Hospedagem: `11-hospedagem.md`, entregue em 02/12/2026; o site está em
    `https://sameline.pages.dev/`.
+9. `12-movimento.md`: exploração de movimento ligado a energia, pedida pelo
+   proprietário depois do aceite da fase. Propõe e não muda o site; a
+   implementação, se aceita, vem num prompt próprio. É extra: cai primeiro
+   se o prazo apertar.
+
+Depois do aceite da fase, o proprietário aceitou em 02/12/2026 três
+acréscimos, nesta ordem, cada um com seu prompt: as fontes reais com link
+no Investors, o `12-movimento.md` e uma pessoa nova da Sameline formada no
+ITA em Fortaleza. O relatório anual da Sameline só entra se sobrar tempo.
 
 Os prompts estão em `Prompts/fase-5-publicacao/`. Os valores do
 `03-valores.md` foram aceitos em 02/12/2026 e estão no cânone, em
@@ -180,3 +193,4 @@ diário, na data indicada.
 | 2026-12-01 | Nome: Sameline fica, apesar de duas homônimas fora do Brasil e de energia, uma francesa e uma britânica (`EMPRESA.md` › Nome e marca)                                           | decidida |
 | 2026-12-01 | Voz: o site nunca diz "Why 2035"; a Home traz o porquê sem rótulo, e o Investors usa "Why now" (`pranchas/GUIA.md` › Voz)                                                       | decidida |
 | 2026-12-02 | Portal do cliente: Maracanaú 02 em 03/12/2035, Carnaúba compradora, fábrica sem nome; duas telas na moldura compacta; bloco na Home (`evidencias/fase-5/04-portal-proposta.md`) | decidida |
+| 2026-12-02 | Fundadores e fontes: o ITA em Fortaleza entra numa pessoa nova, não na Melon; sem MBA em Harvard; sem parceria ou artigo fictício; fontes reais com link no Investors           | decidida |
