@@ -1127,3 +1127,20 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
   - Ficaram sem teste o Safari e um iPhone de verdade, e o custo do laço num celular modesto.
 - **Decidiu:** o proprietário autorizou executar e publicar: "Pode executar e subir o site ao final". São escolhas da IA: os seletores com o escopo de cada página; o comentário no bloco do mapa, que avisa que o brilho entrou à mão; nenhum script para pausar o laço fora da tela.
 - **Publicado:** em 02/12/2026, commit `7b2317e` no `main`; o Pages publicou em 12 s, e a conferência do site no ar deu 12 arquivos idênticos ao commit. O push levou junto o `35b1700`, as fontes do Investors, aceito e commitado antes, mas ainda não enviado.
+- **Aceite:** em 02/12/2026, o proprietário conferiu o movimento no ar: "Está funcionando sim".
+
+### 2026-12-02 — Fase 5 — Corte da pessoa do ITA
+
+- **Fiz:** registrei o corte no Roadmap, em Decisões e na próxima ação.
+- **IA:** Claude Code (Claude Opus 5.5) — atualização do Roadmap.
+- **Funcionou:** o corte não deixa resto: o prompt da pessoa nova não chegou a ser escrito, e o cânone não mudou.
+- **Não funcionou:** nada nesta rodada.
+- **Decidiu:** o proprietário: "Vou cortar a pessoa do ITA Ceará". Ele pediu, em seguida, mais detalhes sobre o relatório anual da Sameline, ainda sem decisão.
+
+### 2026-12-02 — Fase 5 — Prompt da carta anual
+
+- **Fiz:** expliquei ao proprietário o relatório anual: o que traria de novo, os Riscos aceitos do cânone, que não aparecem em nenhuma página; o problema da data, porque o site vive em dezembro de 2035; o custo. Com o pedido dele de se basear num relatório real do setor, procurei modelos e escrevi `fase-5-publicacao/15-relatorio.md`, com a pesquisa, uma proposta e uma parada para o aceite antes do cânone.
+- **IA:** Claude Code (Claude Opus 5.5) — busca na web por cartas e relatórios anuais de 2025 do setor de energia: a [carta anual da Brookfield Infrastructure](https://bip.brookfield.com/bip/reports-filings/letters-unitholders/bip-q4-2025-letter-unitholders), o [relatório anual da Ørsted](https://orsted.com/en/investors/financial-reports/annual-reporting-2025) e os relatórios de sustentabilidade de distribuidoras brasileiras, consultados nesta data.
+- **Funcionou:** a carta da Brookfield fala de energia para data centers, o mundo da Sameline, e tem forma de carta, que cabe numa página; a seção de riscos da Ørsted mostra risco com resposta, e em 2025 um risco regulatório se materializou para ela, o que espelha o risco da ANEEL no cânone.
+- **Não funcionou:** só vi os resumos da busca, não os documentos inteiros; o prompt manda lê-los antes de usar. Nos relatórios brasileiros, que são de sustentabilidade no padrão GRI, não achei seção de fatores de risco.
+- **Decidiu:** o proprietário pediu a carta modelada num relatório real do setor e o prompt, para rodar em outra sessão. São propostas da IA, à espera dele na parada do prompt: a Brookfield como modelo principal e a Ørsted para os riscos; a carta datada no fim de dezembro de 2035; os fundadores assinando (D1); os quatro riscos mais fortes (D2). O prompt fica `ativo`. Sem commit.

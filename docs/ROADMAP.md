@@ -16,10 +16,11 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** o proprietário confere o movimento no ar, em
-`https://sameline.pages.dev/`; o `14-movimento-site.md` foi entregue e
-publicado em 02/12/2026 com a autorização dele. Depois, o prompt da pessoa
-nova formada no ITA em Fortaleza.
+**Próxima ação:** rodar o `15-relatorio.md` numa sessão nova, a carta anual
+da Sameline, com uma parada para o aceite do proprietário antes do cânone.
+Se ela não estiver aceita até quinta, 03/12, às 14h, o proprietário decide
+se corta e segue para a Fase 6. A pessoa nova formada no ITA foi cortada em
+02/12/2026; o `14-movimento-site.md` foi publicado e aceito no mesmo dia.
 Tudo antes da Fase 6, até quinta à tarde; o que não couber fica de fora, a começar pelo relatório anual da Sameline.
 A Fase 5 foi aceita em 02/12/2026: o site está em
 `https://sameline.pages.dev/`, ligado ao `main` do repositório privado
@@ -144,6 +145,9 @@ cânone pelo prompt 05, antes de qualquer prancha usá-los.
 10. `14-movimento-site.md`: leva ao site o R1, o R3 e o R2 da versão 3, só
     com CSS. Entregue e publicado em 02/12/2026
     (`evidencias/fase-5/14-movimento-site.md`).
+11. `15-relatorio.md`: a carta anual da Sameline, com a estrutura modelada
+    numa carta anual real do setor de energia e os riscos do cânone. É
+    extra: cai primeiro se o prazo apertar.
 
 Depois do aceite da fase, o proprietário aceitou em 02/12/2026 três
 acréscimos, nesta ordem, cada um com seu prompt: as fontes reais com link
@@ -199,4 +203,6 @@ diário, na data indicada.
 | 2026-12-01 | Voz: o site nunca diz "Why 2035"; a Home traz o porquê sem rótulo, e o Investors usa "Why now" (`pranchas/GUIA.md` › Voz)                                                       | decidida |
 | 2026-12-02 | Portal do cliente: Maracanaú 02 em 03/12/2035, Carnaúba compradora, fábrica sem nome; duas telas na moldura compacta; bloco na Home (`evidencias/fase-5/04-portal-proposta.md`) | decidida |
 | 2026-12-02 | Fundadores e fontes: o ITA em Fortaleza entra numa pessoa nova, não na Melon; sem MBA em Harvard; sem parceria ou artigo fictício; fontes reais com link no Investors           | decidida |
+| 2026-12-02 | Corte: a pessoa nova formada no ITA em Fortaleza não entra                                                                                                                       | decidida |
+| 2026-12-02 | Relatório anual: entra como carta da Sameline, com a estrutura modelada em relatórios reais do setor de energia, sem texto, marca ou nome deles no site (`Prompts/fase-5-publicacao/15-relatorio.md`) | decidida |
 | 2026-12-02 | Movimento: o pulso em laço nas plantas da Home e do Site File; o brilho lima dos 16 sítios no Capacity Map, com exceção no GUIA; o tempo comprimido do R1 aceito (`evidencias/fase-5/12-movimento.md`) | decidida |
