@@ -119,6 +119,30 @@ svg {
   height: auto;
 }
 
+/* O link herda a cor da superfície, Pine no claro e Bone no escuro: não cria
+   par novo de texto e fundo. No texto, é sublinhado, para não depender só da
+   cor. Hover e foco não usam lima, porque a lima é a data. */
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* O foco: um anel na cor do texto, que já passa de 3:1 contra a superfície. */
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* O destino de um link com #id chega com folga, sem colar no alto da tela. */
+:target {
+  scroll-margin-top: var(--e-5);
+}
+
 /* Moldura */
 
 .moldura {
@@ -189,13 +213,32 @@ svg {
   font-weight: 500;
 }
 
-/* A página atual, na navegação. */
-.nav [aria-current="page"] {
+/* Na navegação, o sublinhado só aparece no hover. A área de toque tem 25 px
+   de altura; a margem negativa devolve a altura da linha, e o cabeçalho não
+   cresce. */
+.nav a {
+  display: inline-block;
+  padding-block: 2px;
+  margin-block: -2px;
+  text-decoration-line: none;
+  text-underline-offset: 6px;
+}
+
+.nav a:hover {
+  text-decoration-line: underline;
+}
+
+/* A página atual, na navegação: o sublinhado lima da piloto, também no hover. */
+.nav a[aria-current="page"] {
   font-weight: 700;
-  text-decoration: underline;
+  text-decoration-line: underline;
   text-decoration-color: var(--acento);
   text-decoration-thickness: 3px;
-  text-underline-offset: 6px;
+}
+
+/* A marca leva à Home e não se sublinha. */
+.marca a {
+  text-decoration-line: none;
 }
 
 .cta {
@@ -207,6 +250,7 @@ svg {
   box-shadow: inset 0 0 0 2px var(--borda-acento);
   font-weight: 700;
   font-size: var(--t-pequeno);
+  text-decoration-line: none;
 }
 
 .cta-2 {
@@ -216,6 +260,19 @@ svg {
   border-radius: var(--raio);
   font-weight: 600;
   font-size: var(--t-pequeno);
+  text-decoration-line: none;
+}
+
+/* Nos botões, o rótulo se sublinha no hover. */
+.cta:hover,
+.cta-2:hover {
+  text-decoration-line: underline;
+}
+
+/* O texto do botão da data é Pine. Na abertura escura, um anel nessa cor
+   sumiria no Pine em volta; ali, ele toma o Bone do texto da abertura. */
+.abre .cta:focus-visible {
+  outline-color: var(--texto-topo);
 }
 
 /* Só para o leitor de tela: o texto existe, mas não aparece. */

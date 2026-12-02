@@ -50,5 +50,6 @@ oficial continua sendo `docs/ROADMAP.md`.
 | `fase-4-pranchas/04-model.md`        | 4    | aceito   |
 | `fase-4-pranchas/05-story.md`        | 4    | aceito   |
 | `fase-4-pranchas/06-banca.md`        | 4    | aceito   |
+| `fase-5-publicacao/01-navegacao.md`  | 5    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.

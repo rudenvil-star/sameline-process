@@ -59,6 +59,12 @@
       color: var(--texto-2);
     }
 
+    /* Depois das três datas, o link para os números por trás delas. */
+    .mais {
+      margin-top: var(--e-4);
+      font-weight: 600;
+    }
+
     .cabeca-pistas {
       display: flex;
       flex-wrap: wrap;
@@ -127,20 +133,22 @@
   <header class="topo">
     <div class="moldura">
       <p class="marca">
-        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
-          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
-          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
-          <rect class="marca-data" x="5" y="13" width="12" height="12" />
-          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
-        </svg>
+        <a href="index.html">
+          <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+            <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+            <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+            <rect class="marca-data" x="5" y="13" width="12" height="12" />
+            <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+          </svg>
+        </a>
       </p>
       <nav class="nav" aria-label="Main">
         <ul>
-          <li>Capacity Map</li>
-          <li>Site Files</li>
-          <li>For plant owners</li>
-          <li>Investors</li>
-          <li>Story</li>
+          <li><a href="map.html">Capacity Map</a></li>
+          <li><a href="site.html">Site Files</a></li>
+          <li><a href="sell.html">For plant owners</a></li>
+          <li><a href="model.html">Investors</a></li>
+          <li><a href="story.html">Story</a></li>
         </ul>
       </nav>
     </div>
@@ -154,8 +162,8 @@
         <div class="abre-pe">
           <p class="lede">Years before a plant leaves, we buy the high-voltage connection contract it would let lapse. Then we deliver it to you, validated, on the date we set: tens of megawatts in a metropolis, for the inference data center you are building.</p>
           <div class="acoes">
-            <span class="cta">Find a site by date</span>
-            <span class="cta-2">Check your contract</span>
+            <a class="cta" href="map.html">Find a site by date</a>
+            <a class="cta-2" href="sell.html">Check your contract</a>
           </div>
         </div>
         <div class="linha-do-tempo" aria-hidden="true">
@@ -213,6 +221,7 @@
             <small>Our estimate</small>
           </li>
         </ol>
+        <p class="mais"><a href="model.html#why-now">See the numbers behind these dates</a></p>
       </div>
     </section>
 
@@ -276,7 +285,7 @@
         <div class="pista">
           <h3>If you own the plant</h3>
           <ol class="paradas vendedor">
-            <li><span class="n">01</span><span class="nome">Contract Check</span>Tell us your utility, voltage, demand, contract term and when you plan to leave. You get an indicative offer in ten business days.</li>
+            <li><span class="n">01</span><span class="nome"><a href="sell.html">Contract Check</a></span>Tell us your utility, voltage, demand, contract term and when you plan to leave. You get an indicative offer in ten business days.</li>
             <li><span class="n">02</span><span class="nome">Pre-validation</span>Our engineers study the substation, the feeder and the fiber, and consult the utility. Six in ten sites stop here.</li>
             <li class="bridge"><span class="n">03</span><span class="nome">Bridge Lease</span>We buy the property and your place in the contract, then lease them back. You keep running, keep the contract in your name, and pay 9% a year on the price until you leave.</li>
             <li class="data"><span class="n">04</span><span class="nome">Exit</span>Give us 180 days’ notice of your exit date, the same notice a demand reduction takes.</li>
@@ -286,8 +295,8 @@
         <div class="pista">
           <h3>If you run the data center</h3>
           <ol class="paradas comprador">
-            <li><span class="n">01</span><span class="nome">Capacity Map</span>See validated megawatts by metropolis, with a delivery date on every site.</li>
-            <li><span class="n">02</span><span class="nome">Site File</span>Open the contract, substation, land, fiber, validation status, timeline and price.</li>
+            <li><span class="n">01</span><span class="nome"><a href="map.html">Capacity Map</a></span>See validated megawatts by metropolis, with a delivery date on every site.</li>
+            <li><span class="n">02</span><span class="nome"><a href="site.html">Site File</a></span>Open the contract, substation, land, fiber, validation status, timeline and price.</li>
             <li><span class="n">03</span><span class="nome">Reservation</span>Pay 10% of the price. It comes back if the utility rejects your load.</li>
             <li><span class="n">04</span><span class="nome">Validation</span>We take your load profile to the utility. Once approved, the site is validated and you pay 40% more.</li>
             <li class="data"><span class="n">05</span><span class="nome">Handover</span>On the exit day, the utility switches the holder to you. You pay the last 50% and get the land; we clear the sheds and service the substation within 90 days.</li>

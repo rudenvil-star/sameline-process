@@ -4,15 +4,16 @@
 // Abre cada prancha no Edge ou no Chrome já instalados, pelo DevTools Protocol,
 // em desktop 1440×900 e mobile 390×844, rola a página tela a tela e grava cada
 // tela em tmp/capturas/<prancha>/. Também avisa o que a imagem sozinha esconde:
-// recurso que não carregou, erro de script e rolagem horizontal.
+// recurso que não carregou, erro de script, rolagem horizontal e link quebrado.
+// Os links são conferidos uma vez por prancha, não uma vez por tamanho de tela.
 //
 // Uso:       node scripts/captura.mjs pranchas/index.html [outra.html ...] [--so desktop|mobile]
 // Navegador: NAVEGADOR=<caminho do executável> força outro.
 
 import { spawn } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { basename, extname, join, relative, resolve } from 'node:path';
+import { basename, dirname, extname, join, relative, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const TAMANHOS = {
@@ -238,6 +239,94 @@ async function capturar({ pagina, estado, cdp }, arquivo, nomeDoTamanho) {
   return { pasta: relative(raiz, pasta), altura, telas, avisos: [...new Set(estado.avisos)] };
 }
 
+// Link quebrado. O href vazio ou só "#" não leva a lugar nenhum. O que começa
+// com "/" quebra no duplo clique, e o que começa com "file:" ou com a letra de
+// um disco, como "D:/", só abre nesta máquina. O relativo precisa de um
+// arquivo que existe, com a caixa exata — no Windows, "Map.html" abre
+// "map.html"; na hospedagem, não —, e o "#id", de um id na página de destino.
+// Endereço com esquema, como https:, fica de fora.
+
+const decodificar = (texto) => {
+  try {
+    return decodeURIComponent(texto);
+  } catch {
+    return texto;
+  }
+};
+
+// Anda o caminho trecho a trecho, a partir da pasta da prancha.
+function procurarArquivo(pasta, caminho) {
+  let atual = pasta;
+  for (const trecho of caminho.split(/[\\/]/)) {
+    if (trecho === '' || trecho === '.') continue;
+    if (trecho === '..') {
+      atual = dirname(atual);
+      continue;
+    }
+    let nomes;
+    try {
+      nomes = readdirSync(atual);
+    } catch {
+      return 'aponta para um arquivo que não existe';
+    }
+    if (!nomes.includes(trecho)) {
+      const outraCaixa = nomes.find((n) => n.toLowerCase() === trecho.toLowerCase());
+      return outraCaixa
+        ? `aponta para "${trecho}", mas o arquivo se chama "${outraCaixa}"`
+        : 'aponta para um arquivo que não existe';
+    }
+    atual = join(atual, trecho);
+  }
+  return statSync(atual).isFile() ? null : 'aponta para uma pasta, não para um arquivo';
+}
+
+// Os ids de uma página, lidos pelo próprio navegador, uma vez por arquivo.
+const idsPorArquivo = new Map();
+async function idsDe(pagina, arquivo) {
+  if (!idsPorArquivo.has(arquivo)) {
+    const html = JSON.stringify(readFileSync(arquivo, 'utf8'));
+    const ids = await avaliar(
+      pagina,
+      `[...new DOMParser().parseFromString(${html}, 'text/html').querySelectorAll('[id]')].map((e) => e.id)`,
+    );
+    idsPorArquivo.set(arquivo, new Set(ids));
+  }
+  return idsPorArquivo.get(arquivo);
+}
+
+async function problemaDoLink(pagina, arquivo, href) {
+  if (href === '' || href === '#') return 'não leva a lugar nenhum';
+  if (href.startsWith('/')) return 'começa com "/" e quebra no duplo clique';
+  if (/^file:/i.test(href)) return 'começa com "file:" e só abre nesta máquina';
+  if (/^[a-z]:[\\/]/i.test(href)) return 'é caminho do Windows e só abre nesta máquina';
+  if (/^[a-z][a-z0-9+.-]*:/i.test(href)) return null;
+
+  const cerquilha = href.indexOf('#');
+  const id = cerquilha === -1 ? '' : href.slice(cerquilha + 1);
+  const caminho = decodificar((cerquilha === -1 ? href : href.slice(0, cerquilha)).split('?')[0]);
+  let alvo = arquivo;
+  if (caminho) {
+    const problema = procurarArquivo(dirname(arquivo), caminho);
+    if (problema) return problema;
+    alvo = resolve(dirname(arquivo), caminho);
+  }
+  if (id && /\.html?$/i.test(alvo)) {
+    const ids = await idsDe(pagina, alvo);
+    if (!ids.has(id) && !ids.has(decodificar(id))) return `aponta para o id "${id}", que não existe em ${basename(alvo)}`;
+  }
+  return null;
+}
+
+async function conferirLinks(pagina, arquivo) {
+  const hrefs = await avaliar(pagina, `[...document.querySelectorAll('[href]')].map((e) => e.getAttribute('href').trim())`);
+  const avisos = [];
+  for (const href of new Set(hrefs)) {
+    const problema = await problemaDoLink(pagina, arquivo, href);
+    if (problema) avisos.push(`link quebrado: "${href}" ${problema}`);
+  }
+  return { total: hrefs.length, avisos };
+}
+
 async function principal() {
   const { arquivos, tamanhos } = lerArgumentos(process.argv.slice(2));
   const { cdp, perfil } = await abrirNavegador();
@@ -256,6 +345,12 @@ async function principal() {
         for (const aviso of r.avisos) console.log(`    AVISO ${aviso}`);
         totalDeAvisos += r.avisos.length;
       }
+      // Os links não mudam com o tamanho da tela: uma conferência por prancha,
+      // sobre o documento que a última captura deixou aberto.
+      const links = await conferirLinks(sessao.pagina, arquivo);
+      console.log(`  links   ${links.total} href conferido(s)`);
+      for (const aviso of links.avisos) console.log(`    AVISO ${aviso}`);
+      totalDeAvisos += links.avisos.length;
     }
   } finally {
     await cdp.enviar('Browser.close').catch(() => {});

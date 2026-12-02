@@ -66,6 +66,9 @@ energia chega. Não é cor de destaque genérico, nem de link, nem de alerta.
 - Os números grandes ficam em lima só sobre o escuro.
 - Gráfico não usa lima: a barra principal é Pine (`--grafico`), e a
   secundária, Spruce (`--grafico-2`). As duas passam de 3:1 sobre o Bone.
+- A única exceção vem da piloto: o sublinhado lima da página atual no
+  cabeçalho escuro (`.nav a[aria-current]`). Nenhum outro link usa lima, nem
+  no hover nem no foco.
 
 ## Tipografia
 
@@ -115,7 +118,8 @@ Em `base.css`, prontos para usar:
 
 | Classe                           | O que é                                                                       |
 | -------------------------------- | ----------------------------------------------------------------------------- |
-| `.topo`, `.nav`, `.marca`        | o cabeçalho; a página atual leva `aria-current="page"`                        |
+| `.topo`, `.nav`, `.marca`        | o cabeçalho; a página atual leva `aria-current="page"` no `<a>`               |
+| `a`                              | o link: herda a cor do texto; sublinhado no texto, e só no hover na navegação |
 | `.abre`                          | a primeira seção, escura, com o `h1`                                          |
 | `.quadro`                        | o quadrado da data, no lugar do ponto de um título                            |
 | `.linha-do-tempo`                | a linha de meses; `--meses` e `--antes` dizem quantos meses e onde cai a data |
@@ -154,8 +158,9 @@ galpão. O ramal e o galpão são lima, porque são o que muda de titular.
 
 - Liga `base.css` e declara no próprio `<style>` só o que é dela. Token novo
   vai para `base.css` e é declarado no handoff.
-- Copia da Home o cabeçalho, a navegação e o rodapé.
-- Navegação sem link até a Fase 5, e nada de `href="#"`.
+- Copia da Home o cabeçalho, com os links, e o rodapé; o `aria-current="page"`
+  vai no `<a>` da própria página.
+- Só link relativo, para arquivo que existe, e nada de `href="#"`.
 - Todo fato visível sai de `docs/EMPRESA.md`.
 - Sem JavaScript, salvo interação que o CSS não faz.
 - Não quebra em 390×844, e respeita `prefers-reduced-motion`.

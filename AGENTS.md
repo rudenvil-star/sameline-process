@@ -133,9 +133,9 @@ Antes de entregar qualquer prancha:
 
 1. **Captura.** `node scripts/captura.mjs pranchas/<arquivo>.html` grava a página
    inteira, tela a tela, em desktop e mobile, em `tmp/capturas/`, e avisa
-   recurso que não carregou, erro de script e rolagem horizontal. Abra e olhe as
-   imagens de verdade; o veredito vai no handoff. Todo aviso é defeito até prova
-   em contrário.
+   recurso que não carregou, erro de script, rolagem horizontal e link
+   quebrado. Abra e olhe as imagens de verdade; o veredito vai no handoff. Todo
+   aviso é defeito até prova em contrário.
 2. **Cânone.** Todo fato visível está em `docs/EMPRESA.md`, e as contas fecham.
 3. **Ficção honesta.** Nenhuma marca ou pessoa real em papel de endosso.
 4. **Acabamento.** Sem placeholder, sem link quebrado, sem texto cortado.

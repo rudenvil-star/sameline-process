@@ -13,15 +13,14 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 2    | Cânone        | dom 29                | concluída |
 | 3    | Identidade    | seg 30                | concluída |
 | 4    | Pranchas      | ter 1 – qua 2         | concluída |
-| 5    | Publicação    | qui 3                 | a fazer   |
+| 5    | Publicação    | qui 3                 | em curso  |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** escrever o primeiro prompt da Fase 5, o da navegação entre
-as seis páginas. Depois vêm a revisão cruzada contra o cânone, a conferência
-em 390×844 e a hospedagem. Os artigos da REN 1.000 precisam ser conferidos no
-texto oficial, e quem abre é o proprietário, porque o site da ANEEL recusa
-leitura automática. A Fase 4 fechou em 02/12/2026, no prazo, com as seis
-páginas aceitas pelo proprietário.
+**Próxima ação:** escrever o prompt da revisão cruzada do site contra o
+cânone. Os artigos da REN 1.000 precisam ser conferidos no texto oficial, e
+quem abre é o proprietário, porque o site da ANEEL recusa leitura automática.
+Depois vêm a conferência em 390×844 e a hospedagem. A navegação, do prompt
+`fase-5-publicacao/01-navegacao.md`, foi aceita em 02/12/2026.
 
 ## Fase 0 — Base
 
