@@ -750,7 +750,8 @@ validados. Os municípios são reais e entram como lugar, que é contexto
 `[ficção]` A carta em que a Sameline presta contas do ano, aceita pelo
 proprietário em 02/12/2026 com a estrutura, a data, o texto e as decisões D1 e
 D2 recomendadas (`evidencias/fase-5/15-relatorio.md`). No site, em
-`letter.html`, fora do menu, com o link a partir do Investors. A forma vem de
+`letter.html`, fora do menu, com links a partir da Home, em Where we stand, e
+do Investors. A forma vem de
 cartas e relatórios anuais reais do setor, que ficam só na evidência.
 
 - **Data:** São Paulo, sexta-feira, 21 de dezembro de 2035. Fica depois do

@@ -14,10 +14,14 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 3    | Identidade    | seg 30                | concluída |
 | 4    | Pranchas      | ter 1 – qua 2         | concluída |
 | 5    | Publicação    | qui 3                 | concluída |
-| 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
+| 6    | Vídeo e envio | qui 3 noite – sex 4   | em curso  |
 
-**Próxima ação:** a Fase 6, a partir de `docs/PROCESSO.md`: o roteiro do
-vídeo de até 3 minutos, a gravação, o upload e o formulário.
+**Próxima ação:** o proprietário roda o `fase-6-envio/00-banca-ia.md` em
+duas ou três IAs de fora, com só o link do site, e traz as respostas para o
+registro. Depois, o `fase-6-envio/01-roteiro.md` numa sessão nova: o banco de
+momentos do diário, o roteiro do vídeo e o texto do formulário, com uma
+parada para as decisões D1 a D3. Por fim, a gravação, o upload e o envio,
+que são do proprietário.
 A carta anual, `pranchas/letter.html`, foi aceita e publicada em 02/12/2026,
 e fecha a rodada extra da Fase 5. A pessoa nova formada no ITA foi cortada em
 02/12/2026; o `14-movimento-site.md` foi publicado e aceito no mesmo dia.
@@ -168,6 +172,21 @@ são ajustados antes da construção.
   upload com acesso por link; formulário preenchido. Opcional: um `README.md`
   que apresente o repositório, caso ele seja aberto como evidência do processo.
 - Saída: formulário enviado até as 18h de sexta.
+
+Os prompts estão em `Prompts/fase-6-envio/`:
+
+0. `00-banca-ia.md`: o avaliador que cola o link numa IA. O proprietário
+   roda o pedido em duas ou três IAs de fora, e o agente principal registra
+   as respostas e as compara com o cânone. Correção aceita vira prompt
+   próprio.
+   - `00b-link-carta.md`: um link para a carta na Home, em "Where we
+     stand". A edição pode ser feita a qualquer hora; o push vem depois das
+     respostas do `00`.
+1. `01-roteiro.md`: o banco de momentos, o roteiro, os três campos do
+   formulário e o plano de gravação, com as decisões de formato, língua e
+   repositório.
+2. `02`, só se a D3 do 01 abrir o repositório: o `README.md` e a varredura
+   de dados pessoais. A visibilidade é mudada pelo proprietário.
 
 ## Corte de escopo
 
