@@ -1170,4 +1170,5 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Decidiu:** o proprietário aceitou a proposta. São escolhas da IA, declaradas: o link em "At the end of 2035" e nenhum no rodapé; o `h1` menor; as datas em uma coluna no celular; nenhum `aria-current` na carta, que está fora do menu.
 - **Prévia:** como o proprietário estava no celular, publiquei uma cópia autocontida da carta numa página privada no claude.ai, com a ferramenta de artefatos, o `base.css` e a fonte embutidos e os links apontando para o site no ar; o arquivo do repositório não mudou.
 - **Aceite:** em 02/12/2026, depois de ver a prévia, o proprietário aceitou a carta e autorizou commit e push: "Pode prosseguir".
+- **Publicado:** em 02/12/2026, commit `5f5b9da` no `main`; o push levou junto o `7c8f316`, só de documentos e do prompt, commitado antes e ainda não enviado. O Pages publicou a carta em 14 s, e a conferência no ar deu 10 arquivos idênticos ao commit: as oito páginas, o portal e o `base.css`.
 
