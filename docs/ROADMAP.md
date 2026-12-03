@@ -1,8 +1,9 @@
 # Roadmap
 
-A única sequência oficial do case. De sexta, 27 de novembro, a sexta, 4 de
-dezembro de 2026. Meta interna de envio: 4 de dezembro, 18h (Brasília); o
-23:59 é margem, não meta.
+A única sequência oficial do case. De sexta, 27 de novembro, a domingo, 6 de
+dezembro de 2026. O prazo oficial passou de sexta, 4, às 23:59, para domingo,
+6, às 16h (Brasília). Meta interna de envio: domingo, 12h; as 16h são margem,
+não meta.
 
 Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 
@@ -14,14 +15,22 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 3    | Identidade    | seg 30                | concluída |
 | 4    | Pranchas      | ter 1 – qua 2         | concluída |
 | 5    | Publicação    | qui 3                 | concluída |
-| 6    | Vídeo e envio | qui 3 noite – sex 4   | em curso  |
+| 6    | Vídeo e envio | qui 3 noite – dom 6   | em curso  |
 
-**Próxima ação:** o proprietário roda o `fase-6-envio/00-banca-ia.md` em
-duas ou três IAs de fora, com só o link do site, e traz as respostas para o
-registro. Depois, o `fase-6-envio/01-roteiro.md` numa sessão nova: o banco de
-momentos do diário, o roteiro do vídeo e o texto do formulário, com uma
-parada para as decisões D1 a D3. Por fim, a gravação, o upload e o envio,
-que são do proprietário.
+**Próxima ação:** em 03/12/2026, o proprietário aceitou o `02-repositorio.md` e o
+`03-unifilar.md` e autorizou o commit e o push. Na ordem:
+1. o proprietário roda o push forçado, que a regra do repositório reserva a
+   ele (`docs/evidencias/fase-6/02-repositorio.md` › Etapa 3); o agente confere
+   o site no ar por bytes;
+2. o proprietário torna o repositório público; o agente confere o README numa
+   aba anônima;
+3. o proprietário traz a resposta bruta do ChatGPT ao `00-banca-ia.md`; o
+   agente a registra e propõe as correções;
+4. o proprietário aceita, ou corrige, a versão final do roteiro, em
+   `docs/evidencias/fase-6/01-roteiro.md`.
+
+Depois do congelamento, a gravação e o envio, com meta no domingo, 12h.
+
 A carta anual, `pranchas/letter.html`, foi aceita e publicada em 02/12/2026,
 e fecha a rodada extra da Fase 5. A pessoa nova formada no ITA foi cortada em
 02/12/2026; o `14-movimento-site.md` foi publicado e aceito no mesmo dia.
@@ -171,7 +180,7 @@ são ajustados antes da construção.
 - Entrega: roteiro de até 3 minutos a partir de `docs/PROCESSO.md`; gravação;
   upload com acesso por link; formulário preenchido. Opcional: um `README.md`
   que apresente o repositório, caso ele seja aberto como evidência do processo.
-- Saída: formulário enviado até as 18h de sexta.
+- Saída: formulário enviado até as 12h de domingo.
 
 Os prompts estão em `Prompts/fase-6-envio/`:
 
@@ -185,8 +194,16 @@ Os prompts estão em `Prompts/fase-6-envio/`:
 1. `01-roteiro.md`: o banco de momentos, o roteiro, os três campos do
    formulário e o plano de gravação, com as decisões de formato, língua e
    repositório.
-2. `02`, só se a D3 do 01 abrir o repositório: o `README.md` e a varredura
-   de dados pessoais. A visibilidade é mudada pelo proprietário.
+2. `02-repositorio.md`: a varredura de dados pessoais, no estado atual e no
+   histórico, e o `README.md` que guia a banca pelo processo. A visibilidade
+   é mudada pelo proprietário.
+
+3. `03-unifilar.md`: o diagrama unifilar de Maracanaú 01, como o sítio é
+   entregue, com o limite de fornecimento, numa seção nova do Site File.
+
+Com o prazo estendido, a ordem é: o `00`, o `02` e o `03`, as correções aceitas, o
+site congelado no sábado, 18h, a gravação e o envio no domingo, 12h. O vídeo
+mostra o site; nada muda no site depois da gravação.
 
 ## Corte de escopo
 
@@ -226,3 +243,7 @@ diário, na data indicada.
 | 2026-12-02 | Corte: a pessoa nova formada no ITA em Fortaleza não entra                                                                                                                       | decidida |
 | 2026-12-02 | Relatório anual: entra como carta da Sameline, com a estrutura modelada em relatórios reais do setor de energia, sem texto, marca ou nome deles no site (`Prompts/fase-5-publicacao/15-relatorio.md`) | decidida |
 | 2026-12-02 | Movimento: o pulso em laço nas plantas da Home e do Site File; o brilho lima dos 16 sítios no Capacity Map, com exceção no GUIA; o tempo comprimido do R1 aceito (`evidencias/fase-5/12-movimento.md`) | decidida |
+| 2026-12-03 | Vídeo em português (D2); o formato fica na recomendação, a tela com a voz, porque a D1 não foi respondida; o roteiro está em `evidencias/fase-6/01-roteiro.md` | decidida |
+| 2026-12-03 | Prazo oficial estendido para domingo, 6/12, 16h; meta interna de envio, domingo, 12h | decidida |
+| 2026-12-03 | Incrementos com o prazo novo: a banca por IA (`00-banca-ia.md`) e o repositório público com `README.md` (`02-repositorio.md`), depois da varredura | decidida |
+| 2026-12-03 | Incremento do proprietário: o diagrama unifilar de Maracanaú 01 no Site File, na opção 1, o sítio entregue com o limite de fornecimento, sem mudar número do cânone (`03-unifilar.md`); cai primeiro se o prazo apertar | decidida |

@@ -352,6 +352,48 @@
       }
     }
 
+    /* O unifilar de Maracanaú 01 (prompt fase-6-envio/03-unifilar.md): a
+       folha ao lado da chave, num painel escuro como a planta, em traço de
+       texto claro. A lima fica só no ramal, pela classe da planta. Estilos
+       locais, para não mexer no base.css nem na tabela de hashes do portal.
+       O texto do SVG tem 26 unidades: no celular, cerca de 12 px. */
+    .unifilar {
+      grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+      align-items: start;
+    }
+
+    .unifilar svg {
+      display: block;
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+    }
+
+    .u-traco { fill: none; stroke: var(--texto-escuro); stroke-width: 3; }
+    .u-barra { fill: none; stroke: var(--texto-escuro); stroke-width: 8; }
+    .u-disj { fill: var(--fundo-escuro); stroke: var(--texto-escuro); stroke-width: 3; }
+    .u-aberto { fill: var(--fundo-planta); stroke: var(--texto-escuro); stroke-width: 3; }
+    .u-fundo { fill: var(--fundo-planta); }
+    .u-fio { fill: none; stroke: var(--texto-escuro-2); stroke-width: 2; stroke-dasharray: 4 5; }
+    .u-ponto { fill: none; stroke: var(--texto-escuro); stroke-width: 3; stroke-dasharray: 8 6; }
+    .u-limite { fill: none; stroke: var(--texto-escuro); stroke-width: 3; stroke-dasharray: 16 10; }
+    .u-comprador { fill: none; stroke: var(--texto-escuro-2); stroke-width: 2; stroke-dasharray: 6 6; }
+    .u-texto { fill: var(--texto-escuro-2); font-family: var(--fonte); font-size: 26px; letter-spacing: 0.04em; }
+    .u-texto-forte { fill: var(--texto-escuro); font-family: var(--fonte); font-size: 26px; font-weight: 700; letter-spacing: 0.04em; }
+
+    .unifilar .notas {
+      display: grid;
+      gap: var(--e-1);
+      margin-top: var(--e-3);
+      color: var(--texto-escuro);
+    }
+
+    @media (max-width: 860px) {
+      .unifilar {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
     /* O pulso nas duas plantas, em laço de 7,1 s (prompt 14). No antes, o
        pulso chega à fiação; depois, pelo mesmo caminho, ao galpão. Nada some:
        a volta começa e termina no desenho de hoje. O pulso corre a 360
@@ -507,7 +549,7 @@
             <h3 id="h-sub">Substation</h3>
             <dl>
               <div><dt>Voltage</dt><dd>69/13.8&nbsp;kV, on site</dd></div>
-              <div><dt>Transformers</dt><dd>2 × 20&nbsp;MVA, 40&nbsp;MVA in all</dd></div>
+              <div><dt>Transformers</dt><dd>2 × 20/25&nbsp;MVA ONAN/ONAF, 40&nbsp;MVA in all without fans</dd></div>
             </dl>
             <p class="nota">32&nbsp;MW at a 0.92 power factor needs 34.8&nbsp;MVA: 15% to spare.</p>
           </section>
@@ -579,6 +621,7 @@
               <li><span>Utility response: training load refused</span><time datetime="2031-02">Feb&nbsp;2031</time></li>
               <li><span>Utility response: inference load approved</span><time datetime="2031-06">Jun&nbsp;2031</time></li>
               <li><span>Holder transfer to Carnaúba Compute</span><time class="dia" datetime="2031-07">Jul&nbsp;2031</time></li>
+              <li><span>Single-line diagram, as built, sheet&nbsp;01</span><time datetime="2031-10">Oct&nbsp;2031</time></li>
             </ul>
           </section>
         </div>
@@ -686,6 +729,127 @@
               <li><b>5</b>Mill sheds, 5.6&nbsp;ha, cleared from August to October&nbsp;2031</li>
               <li><b>6</b>Data center hall, powered on in January&nbsp;2033</li>
             </ol>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-unifilar">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Single-line, as built</p>
+            <h2 id="h-unifilar">Our scope ends at 13.8&nbsp;kV.</h2>
+          </div>
+          <p>October&nbsp;2031, after our substation review. The utility’s side ends at the substation entrance, where it meters. The substation has been the buyer’s since the handover. Past the 13.8&nbsp;kV breakers, the buyer builds.</p>
+        </div>
+
+        <figure class="sitio unifilar">
+          <svg viewBox="0 0 680 1090" role="img" aria-labelledby="u-t u-d">
+            <title id="u-t">Single-line diagram of Maracanaú 01, as built in October 2031</title>
+            <desc id="u-d">The utility’s 69 kV line feeds a 1.2 km feeder of the utility through a tap switch. At the substation entrance, the connection point, come surge arresters and the utility’s billing meter, with three current and three voltage transformers. Then a disconnector with an earthing switch, protection current transformers and the 72.5 kV main breaker lead to the 69 kV bus. Two 20/25 MVA transformers, 69 to 13.8 kV, with resistor-grounded neutrals, each feed one section of the 13.8 kV switchgear, joined by a tie breaker that is normally open. Each transformer enters its section through a breaker. Each section has a capacitor bank and three feeder breakers of 630 A. The outgoing terminals of the six feeder breakers are the delivery point; past them, the buyer builds.</desc>
+
+            <text class="u-texto" x="20" y="38">SHEET 01 · SINGLE-LINE · OCT 2031</text>
+
+            <path class="p-rede" d="M20 100H660" />
+
+            <path class="p-ramal" d="M300 103V116M300 150V290" />
+            <path class="u-traco" d="M300 116L322 146M292 150H308" />
+            <rect class="u-fundo" x="280" y="206" width="40" height="22" />
+            <path class="u-traco" d="M284 214L316 202M284 230L316 218" />
+
+            <path class="u-ponto" d="M240 296H360" />
+            <path class="u-traco" d="M300 299V339M300 361V431M300 449V455" />
+            <path class="u-traco" d="M300 315H244V325" />
+            <rect class="u-disj" x="234" y="325" width="20" height="30" />
+            <path class="u-traco" d="M244 355V363M230 363H258M236 370H252M241 377H247" />
+            <circle class="u-traco" cx="300" cy="350" r="11" />
+            <path class="u-traco" d="M300 376H332" />
+            <circle class="u-traco" cx="342" cy="376" r="10" />
+            <circle class="u-traco" cx="356" cy="376" r="10" />
+            <path class="u-fio" d="M311 350H420M366 376H420" />
+            <rect class="u-disj" x="420" y="340" width="44" height="46" />
+            <text class="u-texto-forte" x="442" y="372" text-anchor="middle">M</text>
+
+            <rect class="u-fundo" x="290" y="392" width="20" height="36" />
+            <path class="u-traco" d="M300 392L322 422M292 428H308" />
+            <path class="u-traco" d="M300 412H326M326 412L344 398M346 404V420M334 420H358M339 426H353M344 432H348" />
+            <circle class="u-traco" cx="300" cy="440" r="9" />
+            <rect class="u-disj" x="286" y="455" width="28" height="28" />
+            <path class="u-traco" d="M300 483V520" />
+
+            <path class="u-barra" d="M160 520H440" />
+            <path class="u-traco" d="M200 524V538M200 568V586M200 614V640M200 538L222 566M192 568H208" />
+            <rect class="u-disj" x="186" y="586" width="28" height="28" />
+            <path class="u-traco" d="M400 524V538M400 568V586M400 614V640M400 538L422 566M392 568H408" />
+            <rect class="u-disj" x="386" y="586" width="28" height="28" />
+
+            <circle class="u-traco" cx="200" cy="668" r="28" />
+            <circle class="u-traco" cx="200" cy="708" r="28" />
+            <circle class="u-traco" cx="400" cy="668" r="28" />
+            <circle class="u-traco" cx="400" cy="708" r="28" />
+            <text class="u-texto-forte" x="158" y="662" text-anchor="end">T1</text>
+            <text class="u-texto-forte" x="442" y="662">T2</text>
+            <path class="u-traco" d="M172 716H140V726M140 756V764M128 764H152M133 770H147M138 776H142" />
+            <rect class="u-disj" x="132" y="726" width="16" height="30" />
+            <path class="u-traco" d="M428 716H460V726M460 756V764M448 764H472M453 770H467M458 776H462" />
+            <rect class="u-disj" x="452" y="726" width="16" height="30" />
+
+            <path class="u-traco" d="M200 736V756M200 784V820M400 736V756M400 784V820" />
+            <rect class="u-disj" x="186" y="756" width="28" height="28" />
+            <rect class="u-disj" x="386" y="756" width="28" height="28" />
+
+            <path class="u-barra" d="M30 820H282M318 820H570" />
+            <rect class="u-aberto" x="288" y="808" width="24" height="24" />
+            <path class="u-traco" d="M282 820H288M312 820H318" />
+            <text class="u-texto" x="300" y="798" text-anchor="middle">N.O.</text>
+            <path class="u-traco" d="M70 824V858M70 882V890M56 890H84M56 898H84M70 898V906M58 906H82M63 912H77M68 918H72" />
+            <rect class="u-disj" x="58" y="858" width="24" height="24" />
+            <path class="u-traco" d="M530 824V858M530 882V890M516 890H544M516 898H544M530 898V906M518 906H542M523 912H537M528 918H532" />
+            <rect class="u-disj" x="518" y="858" width="24" height="24" />
+
+            <path class="u-traco" d="M120 824V858M120 882V956M180 824V858M180 882V956M240 824V858M240 882V956M360 824V858M360 882V956M420 824V858M420 882V956M480 824V858M480 882V956" />
+            <rect class="u-disj" x="108" y="858" width="24" height="24" />
+            <rect class="u-disj" x="168" y="858" width="24" height="24" />
+            <rect class="u-disj" x="228" y="858" width="24" height="24" />
+            <rect class="u-disj" x="348" y="858" width="24" height="24" />
+            <rect class="u-disj" x="408" y="858" width="24" height="24" />
+            <rect class="u-disj" x="468" y="858" width="24" height="24" />
+
+            <path class="u-limite" d="M20 960H660" />
+            <text class="u-texto-forte" x="660" y="948" text-anchor="end">OUR SCOPE</text>
+            <text class="u-texto" x="660" y="996" text-anchor="end">BUYER</text>
+
+            <path class="u-fio" d="M120 964V1012M180 964V1012M240 964V1012M360 964V1012M420 964V1012M480 964V1012" />
+            <rect class="u-comprador" x="70" y="1012" width="460" height="56" />
+
+            <circle class="p-marco" cx="110" cy="100" r="22" /><text class="p-num" x="110" y="110" text-anchor="middle">1</text>
+            <circle class="p-marco" cx="360" cy="216" r="22" /><text class="p-num" x="360" y="226" text-anchor="middle">2</text>
+            <circle class="p-marco" cx="510" cy="362" r="22" /><text class="p-num" x="510" y="372" text-anchor="middle">3</text>
+            <circle class="p-marco" cx="372" cy="470" r="22" /><text class="p-num" x="372" y="480" text-anchor="middle">4</text>
+            <circle class="p-marco" cx="300" cy="688" r="22" /><text class="p-num" x="300" y="698" text-anchor="middle">5</text>
+            <circle class="p-marco" cx="620" cy="820" r="22" /><text class="p-num" x="620" y="830" text-anchor="middle">6</text>
+            <circle class="p-marco" cx="620" cy="870" r="22" /><text class="p-num" x="620" y="880" text-anchor="middle">7</text>
+            <circle class="p-marco" cx="300" cy="1040" r="22" /><text class="p-num" x="300" y="1050" text-anchor="middle">8</text>
+          </svg>
+
+          <figcaption>
+            <p>Single-line diagram, simplified. Sheet&nbsp;01 of the site file.</p>
+            <ol class="chave">
+              <li><b>1</b>Grid line of the local utility, 69&nbsp;kV</li>
+              <li><b>2</b>Tap switch and feeder, 1.2&nbsp;km at 69&nbsp;kV: the utility’s, serving only this site</li>
+              <li><b>3</b>Connection point at the substation entrance, with the billing meter: three CTs, three VTs and the meter, all the utility’s</li>
+              <li><b>4</b>Surge arresters, disconnector with earthing switch, protection CTs and the 72.5&nbsp;kV main breaker</li>
+              <li><b>5</b>T1 and T2, 20/25&nbsp;MVA ONAN/ONAF, 69/13.8&nbsp;kV, with on-load tap changers and neutrals grounded through resistors</li>
+              <li><b>6</b>13.8&nbsp;kV switchgear in two sections, one per transformer, tie breaker normally open, a capacitor bank on each</li>
+              <li><b>7</b>Six 630&nbsp;A feeder breakers, three per section. Their outgoing terminals are the delivery point.</li>
+              <li><b>8</b>Past the dashed line, the buyer’s design: cables, unit substations, UPS and generators</li>
+            </ol>
+            <div class="notas">
+              <p>Utility supply: one 69&nbsp;kV radial line. No second feed.</p>
+              <p>One transformer out: the tie closes after load shedding to 23&nbsp;MW with fans, 18.4&nbsp;MW without. Above that, or if the line trips, the load runs on the buyer’s backup.</p>
+              <p>Not shown: bus VTs, auxiliary service and spare cubicles.</p>
+            </div>
           </figcaption>
         </figure>
       </div>

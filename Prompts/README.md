@@ -67,6 +67,8 @@ oficial continua sendo `docs/ROADMAP.md`.
 | `fase-5-publicacao/15-relatorio.md`        | 5    | aceito   |
 | `fase-6-envio/00-banca-ia.md`              | 6    | ativo    |
 | `fase-6-envio/00b-link-carta.md`           | 6    | aceito   |
-| `fase-6-envio/01-roteiro.md`               | 6    | ativo    |
+| `fase-6-envio/01-roteiro.md`               | 6    | entregue |
+| `fase-6-envio/02-repositorio.md`           | 6    | aceito   |
+| `fase-6-envio/03-unifilar.md`              | 6    | aceito   |
 
 Estados: `rascunho` · `ativo` · `entregue` · `aceito`.

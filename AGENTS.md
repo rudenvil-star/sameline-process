@@ -31,8 +31,8 @@ Critérios da banca. Toda decisão se mede contra eles:
 O terceiro critério faz do processo parte do produto: este repositório, os
 prompts e o diário são evidência, não bastidor.
 
-Prazo: sexta, 4 de dezembro de 2026, 23:59 (Brasília). Meta interna: enviado
-até as 18h do mesmo dia.
+Prazo: domingo, 6 de dezembro de 2026, 16h (Brasília), estendido do original
+de sexta, 4, às 23:59. Meta interna: enviado até as 12h do mesmo dia.
 
 O case é individual: o trabalho é do proprietário, com IA e sem outras pessoas.
 

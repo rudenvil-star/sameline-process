@@ -53,7 +53,7 @@ a citação já diz "art. 139".
 
 Sem aviso na captura. Mudaram só as telas com citação: desktop 02, 06, 07 e
 08; celular 03 e 09 a 12. Tirando as tags `<a>`, o HTML é idêntico ao do
-commit `f785638`. Os links herdam a cor do texto e vêm sublinhados, pela
+commit `72bc046`. Os links herdam a cor do texto e vêm sublinhados, pela
 regra de `a` em `base.css`, com o foco de `a:focus-visible`; nenhum estilo
 novo.
 

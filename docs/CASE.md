@@ -15,6 +15,10 @@ separada e marcada como nossa.
 >
 > **Deadline: Friday, 4 December at 23:59 (Brasília time).**
 
+O prazo foi estendido: o oficial passou a domingo, 6 de dezembro de 2026, às
+16h (Brasília), confirmado pelo proprietário em 03/12/2026. O enunciado acima
+fica como foi recebido.
+
 ### The challenge
 
 > Pick a problem you think will matter in 2035 and design a company to solve

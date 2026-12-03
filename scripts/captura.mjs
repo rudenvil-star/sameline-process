@@ -10,7 +10,7 @@
 // Uso:       node scripts/captura.mjs pranchas/index.html [outra.html ...] [--so desktop|mobile]
 // Navegador: NAVEGADOR=<caminho do executável> força outro.
 
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { basename, dirname, extname, join, relative, resolve } from 'node:path';
@@ -82,6 +82,8 @@ async function abrirNavegador() {
   );
   // O navegador demora a sair depois de fechado; o Node não precisa esperá-lo.
   processo.unref();
+  const saiu = new Promise((ok) => processo.once('exit', ok));
+  const navegador = { processo, perfil, saiu };
 
   // O navegador escreve a porta e o caminho do endpoint neste arquivo.
   const arquivoDaPorta = join(perfil, 'DevToolsActivePort');
@@ -94,10 +96,47 @@ async function abrirNavegador() {
       // Ainda não existe, ou o navegador ainda o está escrevendo.
     }
   }
-  if (linhas.length < 2) throw new Error('O navegador não abriu a porta de depuração.');
+  if (linhas.length < 2) {
+    await encerrar(navegador);
+    throw new Error('O navegador não abriu a porta de depuração.');
+  }
 
-  const cdp = await conectar(`ws://127.0.0.1:${linhas[0]}${linhas[1]}`);
-  return { cdp, perfil };
+  let cdp;
+  try {
+    cdp = await conectar(`ws://127.0.0.1:${linhas[0]}${linhas[1]}`);
+  } catch (erro) {
+    await encerrar(navegador);
+    throw erro;
+  }
+  return { cdp, navegador };
+}
+
+// Fecha o navegador e apaga o perfil temporário, também quando a captura
+// falha. No Windows, um Edge que não sai sozinho deixa processos órfãos que
+// prendem o perfil por dias: na Fase 6, 45 processos de 27/11 e 01/12 ainda
+// rodavam. Por isso o script espera a saída, encerra a árvore se preciso e
+// insiste na remoção; se ainda assim o perfil ficar, diz onde.
+async function encerrar({ processo, perfil, saiu }) {
+  const saiuSozinho = await Promise.race([saiu.then(() => true), espera(5000).then(() => false)]);
+  if (!saiuSozinho && processo.exitCode === null) {
+    if (process.platform === 'win32') {
+      spawnSync('taskkill', ['/pid', String(processo.pid), '/T', '/F'], { stdio: 'ignore' });
+    } else {
+      processo.kill('SIGKILL');
+    }
+    await espera(500);
+  }
+  // As novas tentativas não podem bloquear o Node: com o laço de eventos parado,
+  // a conexão com o navegador não termina de fechar, e ele segura o perfil.
+  for (let i = 0; i < 30; i++) {
+    try {
+      rmSync(perfil, { recursive: true, force: true });
+      return;
+    } catch {
+      await espera(500);
+    }
+  }
+  console.error(`  nota: o perfil temporário não saiu do disco: ${perfil}`);
 }
 
 function conectar(url) {
@@ -329,7 +368,7 @@ async function conferirLinks(pagina, arquivo) {
 
 async function principal() {
   const { arquivos, tamanhos } = lerArgumentos(process.argv.slice(2));
-  const { cdp, perfil } = await abrirNavegador();
+  const { cdp, navegador } = await abrirNavegador();
   let totalDeAvisos = 0;
   try {
     const sessao = await prepararPagina(cdp);
@@ -355,12 +394,7 @@ async function principal() {
   } finally {
     await cdp.enviar('Browser.close').catch(() => {});
     cdp.fechar();
-    await espera(500);
-    try {
-      rmSync(perfil, { recursive: true, force: true });
-    } catch {
-      // O perfil temporário às vezes fica preso por alguns segundos; o sistema o limpa depois.
-    }
+    await encerrar(navegador);
   }
   console.log(totalDeAvisos === 0 ? 'Sem avisos.' : `${totalDeAvisos} aviso(s).`);
 }

@@ -23,7 +23,9 @@ o aceite dos valores da mesma data. Produto › Portal do cliente entrou na
 mesma data pelo prompt `fase-5-publicacao/05-portal-comprador.md`, com o
 aceite de D1–D3 da proposta do portal. A Carta anual de 2035 entrou em
 02/12/2026 pelo prompt `fase-5-publicacao/15-relatorio.md`, com o aceite da
-proposta da mesma data.
+proposta da mesma data. O Unifilar de Maracanaú 01 entrou em 03/12/2026 pelo
+prompt `fase-6-envio/03-unifilar.md`, com o aceite de D1–D4, e trocou a placa
+dos transformadores para 20/25 MVA ONAN/ONAF, sem mudar outro número.
 
 **Convenções:**
 
@@ -471,11 +473,55 @@ e fibra a 3 km.
 - **Preço do sítio:** 32.000 kW × R$ 3.000 = R$ 96,0 mi, nas três parcelas
   da tabela: 10% na reserva, R$ 9,6 mi; 40% na validação, R$ 38,4 mi; 50% na
   troca de titular, R$ 48,0 mi. 9,6 + 38,4 + 48,0 = 96,0.
-- **Subestação:** 69/13,8 kV, no terreno, com dois transformadores de 20 MVA,
-  40 MVA no total. Os 32 MW pedem pelo menos 34,8 MVA, com fator de potência
-  de 0,92: 32 ÷ 0,92 = 34,8. Os 40 MVA dão 15% de folga: 40 ÷ 34,8 = 1,15.
+- **Subestação:** 69/13,8 kV, no terreno, com dois transformadores de 20/25
+  MVA ONAN/ONAF, 40 MVA no total sem ventilação forçada. Os 32 MW pedem pelo
+  menos 34,8 MVA, com fator de potência de 0,92: 32 ÷ 0,92 = 34,8. Os 40 MVA
+  dão 15% de folga: 40 ÷ 34,8 = 1,15.
 - **Ramal:** 1,2 km de linha de 69 kV, da linha da distribuidora à
-  subestação.
+  subestação. Deriva em tap, por uma chave seccionadora tripolar operada pela
+  distribuidora. A fiação o construiu, e a distribuidora o incorporou: ela o
+  opera e mantém, e ele atende só o sítio.
+
+**Unifilar** `[ficção]`, salvo onde marcado, que o Site File mostra na folha
+"Single-line diagram, as built", de outubro de 2031, a folha feita depois da
+obra e a de número 01 do arquivo do sítio. A folha é simplificada: não
+desenha os TPs de barra, o serviço auxiliar nem os cubículos de reserva.
+Entrou em 03/12/2026
+pelo prompt `fase-6-envio/03-unifilar.md`, com o aceite de D1–D4 da proposta
+(`evidencias/fase-6/03-unifilar.md`).
+
+- **Ponto de conexão:** na seção de entrada da subestação; a distribuidora
+  opera e mantém o sistema até ali `[fato — REN 1.000, arts. 25, V, e 26]`.
+- **Medição para faturamento:** em 69 kV, logo após o ponto de conexão e
+  antes do disjuntor geral, com três TCs, três TPs e o medidor, todos da
+  distribuidora `[fato — REN 1.000, arts. 228 e 235]`. O painel de medição
+  foi instalado pelo sítio.
+- **Entrada,** na ordem: para-raios, a medição, seccionadora tripolar com
+  lâmina de terra, TCs de proteção e disjuntor geral de 72,5 kV.
+- **Arranjo:** barra de 69 kV com dois vãos, cada um com seccionadora e
+  disjuntor. Os transformadores são Dyn1, com comutador sob carga e neutro
+  aterrado por resistor. O painel de 13,8 kV, de 25 kA, tem duas seções, uma
+  por transformador, ligadas por um disjuntor de interligação normalmente
+  aberto. Cada transformador entra no painel por um disjuntor, e cada banco de
+  capacitores tem o seu. Com a interligação aberta, cada seção leva 16 MW ÷ 0,92 = 17,4 MVA,
+  87% de um transformador sem ventilação.
+- **Saídas:** seis disjuntores de 630 A, três por seção, para o comprador. Um
+  banco de capacitores em cada seção mantém o fator de potência em 0,92 ou
+  acima, o mínimo do grupo A `[fato — REN 1.000, art. 302]`.
+- **Limite de fornecimento:** o ponto de entrega são os terminais de saída dos
+  seis disjuntores. A montante, a Sameline constrói, ensaia e energiza; da
+  troca de titular em diante, a subestação é do comprador, que a opera. A
+  jusante, o projeto é do comprador: cabos, subestações unitárias, UPS,
+  geradores e qualquer redundância.
+- **Alimentação:** uma linha radial de 69 kV, sem segunda alimentação. Com um
+  transformador fora, a interligação só fecha depois de rejeitar carga, até
+  25 × 0,92 = 23 MW com ventilação forçada, 72% dos 32 MW, ou 20 × 0,92 =
+  18,4 MW sem ela. Acima disso, ou se a linha cair, a carga vai para o backup
+  do comprador.
+- **A revisão da subestação,** de agosto a outubro de 2031: relés trocados e
+  ajustados, com a lógica de transferência e rejeição de carga; os dois
+  transformadores ensaiados; as saídas das naves preparadas para o comprador.
+  Cabe nos R$ 9,0 mi do desmonte e da revisão, na tabela acima.
 - **Naves:** 5,6 ha de área construída, 40% dos 14 ha do terreno.
 
 ## Mercado
@@ -885,6 +931,11 @@ Investors liga cada citação pública à fonte desta lista, desde 02/12/2026
   trechos citados. Pela cópia, a RN 1.174 revogou o art. 148, ou ao menos
   os valores mínimos dele, a que o art. 142, I, b, remete; não conferido no
   texto oficial. Por isso o cânone não usa esse mínimo.
+- [REN ANEEL 1.000/2021](https://www.cemig.com.br/wp-content/uploads/2025/08/ren20211000.pdf),
+  texto compilado publicado pela Cemig. Cópia de terceiro, usada em
+  03/12/2026 para os arts. 25, V, 26, 228, 235 e 302, que o unifilar de
+  Maracanaú 01 cita; os trechos estão em
+  `evidencias/fase-6/03-unifilar-pesquisa.md` e foram conferidos no PDF.
 - [Emenda Constitucional 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/Emc132.htm),
   Planalto. Primária.
 - [Agência iNFRA, 07/07/2026](https://agenciainfra.com/blog/datacenters-devem-exigir-35-gw-em-2030-diz-ons/):
