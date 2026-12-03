@@ -21,7 +21,9 @@ deixou de ser premissa, e o mínimo do art. 142, I, b, saiu. A seção Valores
 entrou em 02/12/2026 pelo prompt `fase-5-publicacao/10-valores-story.md`, com
 o aceite dos valores da mesma data. Produto › Portal do cliente entrou na
 mesma data pelo prompt `fase-5-publicacao/05-portal-comprador.md`, com o
-aceite de D1–D3 da proposta do portal.
+aceite de D1–D3 da proposta do portal. A Carta anual de 2035 entrou em
+02/12/2026 pelo prompt `fase-5-publicacao/15-relatorio.md`, com o aceite da
+proposta da mesma data.
 
 **Convenções:**
 
@@ -742,6 +744,124 @@ ou "Open for reservation". Data: "Confirmed" ou "Planned".
 como "the local utility"; o preço, que é do Site File; e o comprador dos
 validados. Os municípios são reais e entram como lugar, que é contexto
 (`AGENTS.md` › Ficção honesta).
+
+## Carta anual de 2035
+
+`[ficção]` A carta em que a Sameline presta contas do ano, aceita pelo
+proprietário em 02/12/2026 com a estrutura, a data, o texto e as decisões D1 e
+D2 recomendadas (`evidencias/fase-5/15-relatorio.md`). No site, em
+`letter.html`, fora do menu, com o link a partir do Investors. A forma vem de
+cartas e relatórios anuais reais do setor, que ficam só na evidência.
+
+- **Data:** São Paulo, sexta-feira, 21 de dezembro de 2035. Fica depois do
+  portal, 03/12/2035, e do Capacity Map, "as of December 2035".
+- **Fechamento:** nenhuma troca de titular e nenhum Bridge Lease entre
+  21/12 e 31/12/2035. Por isso a carta dá os números do ano inteiro. As seis
+  trocas de 2035 não têm data nem nome no cânone, e a carta não as data nem as
+  nomeia.
+- **Assinam** os dois fundadores, Melon Dusk, CEO, e Peter The'ill, CFO (D1).
+- **Os riscos** são os seis Riscos aceitos de Por que ela dominou (D2), cada um
+  com um dono: Melon Dusk, os de distribuidora e regulador (3, 4 e 5); Peter
+  The'ill, os de mercado, fábrica e rede básica (1, 2 e 6). Os dois que o
+  cânone marca como `[premissa]`, a resposta escrita da distribuidora e o
+  caminho na rede básica, aparecem como tal: "we have found nothing" e "a path
+  we have not tested".
+- **Nenhum número novo.** As contas estão abaixo do texto.
+
+**O texto**, em inglês, como aparece no site:
+
+- Olho: "Letter to our investors · 2035". Título: "Six handovers. Sixteen
+  dates ahead." Lede: "What we did in 2035, what we carry into 2036, and the
+  risks that come with it, each with our answer." Resumo: Written, 21
+  December 2035; Signed by, Melon Dusk and Peter The’ill; Values, constant
+  2026 reais.
+- **The year**, "Six exits, six new holders.":
+  - "In 2035, six plants left their sites. On each exit day, the local
+    utility switched the contract to a data center operator: 160 MW this
+    year, and 560 MW in 22 sites since our first handover, in July 2031."
+  - "We signed four Bridge Leases, with 100 MW, in Dias d’Ávila, Aparecida de
+    Goiânia, Cariacica and Sorocaba. We end the year with 16 sites and 390 MW
+    in Bridge Lease. Each has a date, from February 2036 to October 2038."
+  - "Revenue was R$ 536 million. The result after interest was R$ 135
+    million, before taxes. The Investors page shows how each number adds up."
+  - "Debt stays at 60% of the capital in our sites: R$ 374 million on R$ 624
+    million at year end, down from R$ 483 million on R$ 805 million at the
+    2032 peak."
+- **Risks**, "Six risks we carry.": "The grid queue that makes our sites
+  worth more also draws others in, and our business rests on rules we don’t
+  write. These are the risks we carry into 2036. Each has an owner and an
+  answer." Cada risco tem The risk, What it would do, What we do e Owner:
+  1. **A large fund copies us.** A fund with its own engineers buys plants and
+     contracts the way we do. / Plants would cost more, and fewer would come
+     to us. / We hold what a newcomer would need years to build: 16 sites
+     already signed, 26 validations approved by eight utilities, and when
+     owners plan to leave, from 1,300 Contract Checks since 2028. / Peter
+     The’ill, CFO.
+  2. **A plant stops paying, or files for judicial recovery.** Until it
+     leaves, the plant holds the contract and pays its contracted demand. If
+     it stops paying, or files for judicial recovery, the contract can fall.
+     / The site would lose the connection we bought, and a buyer would lose
+     its date. / Every Bridge Lease gives us the right to pay the demand to
+     the utility in the plant’s place. The contract stays alive. / Peter
+     The’ill, CFO.
+  3. **A utility refuses an agreement signed by proxy.** The rule asks both
+     consumers to agree when the transfer is requested (ANEEL Normative
+     Resolution 1,000, art. 139, II). The plant gives us a proxy to sign for
+     it, and a utility may refuse that signature. / The transfer would wait
+     for the plant, and the buyer’s date would move. / We ask the plant to
+     sign on the day. The proxy is our second path, not our first. / Melon
+     Dusk, CEO.
+  4. **ANEEL restricts the transfer of paid-for contracts.** The regulator
+     could limit the change of holder when the contract was paid for. / The
+     transfer at the core of every sale would need new terms. / We don’t sell
+     the contract. We sell the property, the preparation and the validation.
+     The contract follows the public transfer rule, on the same terms (art.
+     139, I). / Melon Dusk, CEO.
+  5. **A utility stops answering in writing.** Before we buy, and before each
+     sale, the utility tells us in writing that the load fits the contract
+     without works. The rule lets it refuse a transfer that is technically
+     impossible (art. 63), and we have found nothing in it that obliges an
+     answer before the transfer. / We would buy with less certainty, and a
+     buyer would learn of a refusal late. / We buy only where the utility has
+     answered first. Eight have answered us so far. A buyer’s 10% reservation
+     comes back if the load is refused. / Melon Dusk, CEO.
+  6. **No transfer rule on the transmission grid.** Our sites sit on
+     distribution grids. On the transmission grid, we have found no rule for
+     a contract to change holder. / A plant bought there could see its
+     contract lapse when it leaves. / We don’t buy there. If we ever do, we
+     would buy the company that signs the contract, a path we have not
+     tested. / Peter The’ill, CFO.
+- **2036**, "Four dates next year.": February 2036, Maracanaú 02, 26 MW,
+  Confirmed; April 2036, Cabo de Santo Agostinho 02, 24 MW, Confirmed; July
+  2036, São José dos Pinhais 01, 18 MW, Planned; October 2036, Camaçari 03,
+  30 MW, Planned. "All four are validated for a buyer: 98 MW. The first two
+  are confirmed, because their plants have given notice. Then come seven sites
+  in 2037, with 171 MW, and five in 2038, with 121 MW. Twelve are open for
+  reservation, the first from February 2037, on the Capacity Map."
+- **O fecho:** "Thank you for another year with us." Melon Dusk, Co-founder
+  and CEO; Peter The’ill, Co-founder and CFO. São Paulo, 21 December 2035.
+- **About this letter:** "This letter speaks of dates to come. A confirmed
+  date has the plant’s notice behind it; a planned date can move. The figures
+  are for the full year 2035: no handover or Bridge Lease is planned between
+  this letter and 31 December. Values are in constant 2026 reais."
+
+**As contas**, todas com origem neste cânone:
+
+- 2035: 6 trocas, 160 MW; 4 Bridge Leases, 100 MW: Dias d'Ávila 01, 24 +
+  Aparecida de Goiânia 01, 25 + Cariacica 01, 30 + Sorocaba 02, 21 = 100
+  (Lugares e datas › Por ano e › Sítios em Bridge Lease no fim de 2035).
+- Desde 2031: 2 + 3 + 5 + 6 + 6 = 22 sítios; 54 + 71 + 128 + 147 + 160 =
+  560 MW. No fim de 2035: 16 sítios e 390 MW, de 02/2036 a 10/2038.
+- Receita, R$ 536 mi; resultado depois dos juros, R$ 135 mi; dívida, R$ 374
+  mi de R$ 624 mi; no pico de 2032, R$ 483 mi de R$ 805 mi; 60% nos dois
+  (Números de 2035).
+- 26 validações aprovadas, 8 distribuidoras, 1.300 Contract Checks (Números
+  de 2035); os 10% da Reservation devolvidos se a carga for recusada
+  (Produto › A jornada do comprador).
+- 2036: 26 + 24 + 18 + 30 = 4 · 98, confirmadas as de 02 e 04/2036; 2037:
+  34 + 24 + 18 + 16 + 28 + 30 + 21 = 7 · 171; 2038: 21 + 24 + 25 + 30 + 21 =
+  5 · 121; 12 abertos, 292 MW, o primeiro em 02/2037 (Sítios em Bridge Lease
+  no fim de 2035 › As contas).
 
 ## Fontes
 

@@ -13,15 +13,14 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 2    | Cânone        | dom 29                | concluída |
 | 3    | Identidade    | seg 30                | concluída |
 | 4    | Pranchas      | ter 1 – qua 2         | concluída |
-| 5    | Publicação    | qui 3                 | em curso  |
+| 5    | Publicação    | qui 3                 | concluída |
 | 6    | Vídeo e envio | qui 3 noite – sex 4   | a fazer   |
 
-**Próxima ação:** rodar o `15-relatorio.md` numa sessão nova, a carta anual
-da Sameline, com uma parada para o aceite do proprietário antes do cânone.
-Se ela não estiver aceita até quinta, 03/12, às 14h, o proprietário decide
-se corta e segue para a Fase 6. A pessoa nova formada no ITA foi cortada em
+**Próxima ação:** a Fase 6, a partir de `docs/PROCESSO.md`: o roteiro do
+vídeo de até 3 minutos, a gravação, o upload e o formulário.
+A carta anual, `pranchas/letter.html`, foi aceita e publicada em 02/12/2026,
+e fecha a rodada extra da Fase 5. A pessoa nova formada no ITA foi cortada em
 02/12/2026; o `14-movimento-site.md` foi publicado e aceito no mesmo dia.
-Tudo antes da Fase 6, até quinta à tarde; o que não couber fica de fora, a começar pelo relatório anual da Sameline.
 A Fase 5 foi aceita em 02/12/2026: o site está em
 `https://sameline.pages.dev/`, ligado ao `main` do repositório privado
 `rudenvil-star/sameline`, e o proprietário o abriu no celular; depois do
@@ -147,7 +146,9 @@ cânone pelo prompt 05, antes de qualquer prancha usá-los.
     (`evidencias/fase-5/14-movimento-site.md`).
 11. `15-relatorio.md`: a carta anual da Sameline, com a estrutura modelada
     numa carta anual real do setor de energia e os riscos do cânone. É
-    extra: cai primeiro se o prazo apertar.
+    extra: cai primeiro se o prazo apertar. Proposta aceita em 02/12/2026;
+    a carta entrou no cânone e no site, foi aceita e publicada no mesmo dia
+    (`evidencias/fase-5/15-relatorio.md`).
 
 Depois do aceite da fase, o proprietário aceitou em 02/12/2026 três
 acréscimos, nesta ordem, cada um com seu prompt: as fontes reais com link

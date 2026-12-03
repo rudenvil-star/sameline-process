@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2035 letter — Sameline</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* A carta anual de 2035: só o que é desta prancha. O texto vem de
+       docs/EMPRESA.md › Carta anual de 2035. */
+
+    /* Abertura. O título da carta tem linhas mais longas que os das outras
+       páginas; no tamanho de --t-titulo, "handovers." ficaria sozinho numa
+       linha no desktop. Aqui ele vai até 7 rem. */
+
+    .abre h1 {
+      font-size: clamp(3rem, 7.6vw, 7rem);
+    }
+
+    .abre .lede {
+      margin-top: var(--e-6);
+    }
+
+    /* A leitura: o olho e o título de um lado, o texto do outro, como numa
+       carta. */
+
+    .carta {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+      gap: var(--e-6);
+    }
+
+    /* Texto corrido sem palavra sozinha na última linha. */
+    .carta-texto p,
+    .depois {
+      text-wrap: pretty;
+    }
+
+    .carta-texto p {
+      max-width: 34em;
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    .carta-texto p + p {
+      margin-top: var(--e-3);
+    }
+
+    /* Os riscos: um painel por risco, com as quatro partes fixas. */
+
+    .riscos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--e-1);
+      margin-top: var(--e-5);
+    }
+
+    .riscos .painel {
+      padding: var(--e-4) var(--e-3);
+      font-size: var(--t-corpo);
+    }
+
+    .riscos .n {
+      display: block;
+      font-size: var(--t-m);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--texto-2);
+    }
+
+    .riscos h3 {
+      margin-top: var(--e-2);
+      font-size: var(--t-m);
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+
+    .riscos dl {
+      margin-top: var(--e-3);
+    }
+
+    .riscos dt {
+      font-size: var(--t-pequeno);
+      font-weight: 700;
+      color: var(--texto-2);
+    }
+
+    .riscos dd {
+      margin-top: 2px;
+    }
+
+    .riscos dd + dt {
+      margin-top: var(--e-2);
+    }
+
+    /* 2036: as quatro datas na faixa escura. A lima fica só na .dia. */
+
+    .datas {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--e-4);
+      margin-top: var(--e-5);
+    }
+
+    .datas li {
+      padding-top: var(--e-3);
+      border-top: 1px solid var(--texto-escuro-2);
+    }
+
+    .datas .dia {
+      display: block;
+      font-size: var(--t-m);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .datas .sitio-nome {
+      margin-top: var(--e-2);
+      font-weight: 700;
+    }
+
+    .datas .estado {
+      color: var(--texto-escuro-2);
+    }
+
+    .depois {
+      max-width: 40em;
+      margin-top: var(--e-5);
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    /* O fecho e a nota, na coluna do texto. */
+
+    .fecho {
+      grid-column: 2;
+    }
+
+    .obrigado {
+      font-size: var(--t-m);
+      line-height: 1.4;
+    }
+
+    .assinaturas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e-3) var(--e-6);
+      margin-top: var(--e-5);
+    }
+
+    .assinaturas strong {
+      display: block;
+      font-size: var(--t-m);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .assinaturas span {
+      color: var(--texto-2);
+    }
+
+    .lugar-data {
+      margin-top: var(--e-4);
+      font-weight: 700;
+    }
+
+    .aviso {
+      max-width: 48em;
+      margin-top: var(--e-6);
+      padding-top: var(--e-3);
+      border-top: 1px solid var(--fio);
+      font-size: var(--t-pequeno);
+      color: var(--texto-2);
+    }
+
+    .aviso h2 {
+      margin: 0 0 var(--e-1);
+      font-size: var(--t-pequeno);
+      font-weight: 700;
+      letter-spacing: 0;
+      line-height: var(--entrelinha);
+      font-stretch: 100%;
+      font-variation-settings: "wdth" 100;
+      color: var(--texto);
+    }
+
+    @media (max-width: 1100px) {
+      .riscos {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      }
+
+      .datas {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 860px) {
+      .carta {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--e-4);
+      }
+
+      .fecho {
+        grid-column: auto;
+      }
+
+      .carta-texto p,
+      .depois,
+      .obrigado {
+        font-size: var(--t-corpo);
+        line-height: var(--entrelinha);
+      }
+
+      .riscos {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .riscos .painel {
+        padding: var(--e-3);
+      }
+
+      /* A .dia não quebra: em duas colunas, "February 2036" passaria da
+         borda em 390 px. */
+      .datas {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--e-3);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="moldura">
+      <p class="marca">
+        <a href="index.html">
+          <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+            <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+            <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+            <rect class="marca-data" x="5" y="13" width="12" height="12" />
+            <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+          </svg>
+        </a>
+      </p>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="map.html">Capacity Map</a></li>
+          <li><a href="site.html">Site Files</a></li>
+          <li><a href="sell.html">For plant owners</a></li>
+          <li><a href="model.html">Investors</a></li>
+          <li><a href="story.html">Story</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="abre" aria-labelledby="h-carta">
+      <div class="moldura">
+        <p class="olho">Letter to our investors · 2035</p>
+        <h1 class="largo" id="h-carta">Six handovers.<br>Sixteen dates <span class="junto">ahead<span class="quadro" aria-hidden="true"></span></span></h1>
+        <p class="lede">What we did in 2035, what we carry into 2036, and the risks that come with it, each with our answer.</p>
+        <dl class="resumo">
+          <div><dt>Written</dt><dd class="largo">21&nbsp;December&nbsp;2035</dd></div>
+          <div><dt>Signed by</dt><dd class="largo">Melon Dusk and Peter The’ill</dd></div>
+          <div><dt>Values</dt><dd class="largo">Constant 2026 reais</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="h-ano">
+      <div class="moldura carta">
+        <div>
+          <p class="olho">2035</p>
+          <h2 id="h-ano">Six exits, six new holders.</h2>
+        </div>
+        <div class="carta-texto">
+          <p>In 2035, six plants left their sites. On each exit day, the local utility switched the contract to a data center operator: 160&nbsp;MW this year, and 560&nbsp;MW in 22 sites since our first handover, in July 2031.</p>
+          <p>We signed four Bridge Leases, with 100&nbsp;MW, in Dias d’Ávila, Aparecida de Goiânia, Cariacica and Sorocaba. We end the year with 16 sites and 390&nbsp;MW in Bridge Lease. Each has a date, from February 2036 to October 2038.</p>
+          <p>Revenue was R$&nbsp;536 million. The result after interest was R$&nbsp;135 million, before taxes. The <a href="model.html">Investors&nbsp;page</a> shows how each number adds up.</p>
+          <p>Debt stays at 60% of the capital in our sites: R$&nbsp;374 million on R$&nbsp;624 million at year end, down from R$&nbsp;483 million on R$&nbsp;805 million at the 2032 peak.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao sem-topo" aria-labelledby="h-riscos">
+      <div class="moldura">
+        <div class="cabeca">
+          <div>
+            <p class="olho">Risks</p>
+            <h2 id="h-riscos">Six risks we carry.</h2>
+          </div>
+          <p>The grid queue that makes our sites worth more also draws others in, and our business rests on rules we don’t write. These are the risks we carry into 2036. Each has an owner and an answer.</p>
+        </div>
+        <ol class="riscos">
+          <li class="painel">
+            <span class="n largo" aria-hidden="true">1</span>
+            <h3>A large fund copies us.</h3>
+            <dl>
+              <dt>The risk</dt>
+              <dd>A fund with its own engineers buys plants and contracts the way we do.</dd>
+              <dt>What it would do</dt>
+              <dd>Plants would cost more, and fewer would come to us.</dd>
+              <dt>What we do</dt>
+              <dd>We hold what a newcomer would need years to build: 16 sites already signed, 26 validations approved by eight utilities, and when owners plan to leave, from 1,300 Contract Checks since 2028.</dd>
+              <dt>Owner</dt>
+              <dd>Peter The’ill, CFO</dd>
+            </dl>
+          </li>
+          <li class="painel">
+            <span class="n largo" aria-hidden="true">2</span>
+            <h3>A plant stops paying, or files for judicial recovery.</h3>
+            <dl>
+              <dt>The risk</dt>
+              <dd>Until it leaves, the plant holds the contract and pays its contracted demand. If it stops paying, or files for judicial recovery, the contract can fall.</dd>
+              <dt>What it would do</dt>
+              <dd>The site would lose the connection we bought, and a buyer would lose its date.</dd>
+              <dt>What we do</dt>
+              <dd>Every Bridge Lease gives us the right to pay the demand to the utility in the plant’s place. The contract stays alive.</dd>
+              <dt>Owner</dt>
+              <dd>Peter The’ill, CFO</dd>
+            </dl>
+          </li>
+          <li class="painel">
+            <span class="n largo" aria-hidden="true">3</span>
+            <h3>A utility refuses an agreement signed by proxy.</h3>
+            <dl>
+              <dt>The risk</dt>
+              <dd>The rule asks both consumers to agree when the transfer is requested (ANEEL Normative Resolution 1,000, art.&nbsp;139,&nbsp;II). The plant gives us a proxy to sign for it, and a utility may refuse that signature.</dd>
+              <dt>What it would do</dt>
+              <dd>The transfer would wait for the plant, and the buyer’s date would move.</dd>
+              <dt>What we do</dt>
+              <dd>We ask the plant to sign on the day. The proxy is our second path, not our first.</dd>
+              <dt>Owner</dt>
+              <dd>Melon Dusk, CEO</dd>
+            </dl>
+          </li>
+          <li class="painel">
+            <span class="n largo" aria-hidden="true">4</span>
+            <h3>ANEEL restricts the transfer of paid-for contracts.</h3>
+            <dl>
+              <dt>The risk</dt>
+              <dd>The regulator could limit the change of holder when the contract was paid for.</dd>
+              <dt>What it would do</dt>
+              <dd>The transfer at the core of every sale would need new terms.</dd>
+              <dt>What we do</dt>
+              <dd>We don’t sell the contract. We sell the property, the preparation and the validation. The contract follows the public transfer rule, on the same terms (art.&nbsp;139,&nbsp;I).</dd>
+              <dt>Owner</dt>
+              <dd>Melon Dusk, CEO</dd>
+            </dl>
+          </li>
+          <li class="painel">
+            <span class="n largo" aria-hidden="true">5</span>
+            <h3>A utility stops answering in writing.</h3>
+            <dl>
+              <dt>The risk</dt>
+              <dd>Before we buy, and before each sale, the utility tells us in writing that the load fits the contract without works. The rule lets it refuse a transfer that is technically impossible (art.&nbsp;63), and we have found nothing in it that obliges an answer before the transfer.</dd>
+              <dt>What it would do</dt>
+              <dd>We would buy with less certainty, and a buyer would learn of a refusal late.</dd>
+              <dt>What we do</dt>
+              <dd>We buy only where the utility has answered first. Eight have answered us so far. A buyer’s 10% reservation comes back if the load is refused.</dd>
+              <dt>Owner</dt>
+              <dd>Melon Dusk, CEO</dd>
+            </dl>
+          </li>
+          <li class="painel">
+            <span class="n largo" aria-hidden="true">6</span>
+            <h3>No transfer rule on the transmission grid.</h3>
+            <dl>
+              <dt>The risk</dt>
+              <dd>Our sites sit on distribution grids. On the transmission grid, we have found no rule for a contract to change holder.</dd>
+              <dt>What it would do</dt>
+              <dd>A plant bought there could see its contract lapse when it leaves.</dd>
+              <dt>What we do</dt>
+              <dd>We don’t buy there. If we ever do, we would buy the company that signs the contract, a path we have not tested.</dd>
+              <dt>Owner</dt>
+              <dd>Peter The’ill, CFO</dd>
+            </dl>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao escuro" aria-labelledby="h-2036">
+      <div class="moldura">
+        <p class="olho">2036</p>
+        <h2 id="h-2036">Four dates next year.</h2>
+        <ul class="datas">
+          <li>
+            <span class="dia">February 2036</span>
+            <p class="sitio-nome">Maracanaú 02</p>
+            <p>26&nbsp;MW · <span class="estado">Confirmed</span></p>
+          </li>
+          <li>
+            <span class="dia">April 2036</span>
+            <p class="sitio-nome">Cabo de Santo Agostinho 02</p>
+            <p>24&nbsp;MW · <span class="estado">Confirmed</span></p>
+          </li>
+          <li>
+            <span class="dia">July 2036</span>
+            <p class="sitio-nome">São José dos Pinhais 01</p>
+            <p>18&nbsp;MW · <span class="estado">Planned</span></p>
+          </li>
+          <li>
+            <span class="dia">October 2036</span>
+            <p class="sitio-nome">Camaçari 03</p>
+            <p>30&nbsp;MW · <span class="estado">Planned</span></p>
+          </li>
+        </ul>
+        <p class="depois">All four are validated for a buyer: 98&nbsp;MW. The first two are confirmed, because their plants have given notice. Then come seven sites in 2037, with 171&nbsp;MW, and five in 2038, with 121&nbsp;MW. Twelve are open for reservation, the first from February 2037, on the <a href="map.html">Capacity&nbsp;Map</a>.</p>
+      </div>
+    </section>
+
+    <section class="secao" aria-label="Signatures">
+      <div class="moldura carta">
+        <div class="fecho">
+          <p class="obrigado">Thank you for another year with us.</p>
+          <div class="assinaturas">
+            <p><strong class="largo">Melon Dusk</strong><span>Co-founder and CEO</span></p>
+            <p><strong class="largo">Peter The’ill</strong><span>Co-founder and CFO</span></p>
+          </div>
+          <p class="lugar-data">São Paulo, 21&nbsp;December&nbsp;2035</p>
+          <section class="aviso" aria-labelledby="h-aviso">
+            <h2 id="h-aviso">About this letter</h2>
+            <p>This letter speaks of dates to come. A confirmed date has the plant’s notice behind it; a planned date can move. The figures are for the full year 2035: no handover or Bridge Lease is planned between this letter and 31&nbsp;December. Values are in constant 2026 reais.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="moldura">
+      <p class="marca">
+        <svg viewBox="0 0 150 28" width="150" height="28" role="img" aria-label="Sameline">
+          <rect x="0" y="2" width="22" height="4" fill="currentColor" />
+          <rect x="10" y="6" width="2" height="6" fill="currentColor" />
+          <rect class="marca-data" x="5" y="13" width="12" height="12" />
+          <text x="30" y="24" font-size="27" letter-spacing="-0.5" fill="currentColor">sameline</text>
+        </svg>
+      </p>
+      <dl>
+        <dt>Headquarters</dt>
+        <dd>São Paulo</dd>
+      </dl>
+      <dl>
+        <dt>Offices</dt>
+        <dd>Fortaleza, since 2028</dd>
+        <dd>Curitiba, since 2032</dd>
+      </dl>
+      <p>© 2035 Sameline</p>
+    </div>
+  </footer>
+</body>
+</html>
