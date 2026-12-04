@@ -1363,6 +1363,22 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 
 - **Fiz:** registrei o aceite do `04-fix-contrato.md` e do `05-fix-atraso.md`, fiz o commit e o push aos dois remotos, `origin`, que publica o site, e `processo`, o repositório público.
 - **IA:** Claude Code (Claude Opus 5.5) — o registro, o commit e o push.
-- **Funcionou:** o push é comum, sem força: os dois remotos estavam no `e038e67`.
+- **Funcionou:** o push é comum, sem força: os dois remotos estavam no `e038e67`. O site no ar conferiu com o `c2967d0` no segundo teste, cerca de 20 s depois do push: 13 arquivos idênticos, a carta e o portal entre eles. Sem login, o `sameline-process` mostra o `c2967d0`, e o `sameline` segue em 404.
 - **Não funcionou:** nada nesta etapa.
 - **Decidiu:** o proprietário: "aceito as correções, pode commitar e fazer push".
+
+### 2026-12-04 — Fase 6 — O roteiro aceito, com o achado do ChatGPT
+
+- **Fiz:** fechei a versão final do roteiro, em `docs/evidencias/fase-6/01-roteiro.md`. A falha cinco, do menu que não existe mais e do endereço errado, deu lugar ao achado do ChatGPT: a carta negava vender o contrato que a Home vende, e o proprietário decidiu assumir o risco. A linha do repositório público entrou no B6. Atualizei a contagem, as abas, o que não mostrar e a descrição do vídeo, com o link do `sameline-process`.
+- **IA:** Claude Code (Claude Opus 5.5) — as edições e a contagem por script, palavras × 60 ÷ 140 por bloco, arredondado para cima.
+- **Funcionou:** 390 palavras, em 2:50, dentro dos limites de 400 palavras e 2:50. A troca coube porque a falha quatro perdeu oito palavras, "Duas vezes, com a mesma armadilha do JavaScript", sem perder o fato.
+- **Não funcionou:** a falha cinco antiga, do endereço errado, saiu do vídeo; ela segue no diário. A exposição do histórico no GitHub, de hoje, não coube nos 2:50.
+- **Decidiu:** o proprietário: "Aceito", sobre a recomendação de responder com o caso do contrato à pergunta do ChatGPT sobre o uso de IA.
+
+### 2026-12-04 — Fase 6 — Mais espaço no disco C, antes da gravação
+
+- **Fiz:** medi as pastas temporárias e de cache do `C:` e apaguei as descartáveis que o proprietário autorizou, por uma lista fechada de caminhos: o cache de instaladores de extensões do VS Code, o cache do pip, os relatórios de falha e 12 perfis de navegador deixados na `Temp` por scripts temporários deste projeto, de 01 e 02/12.
+- **IA:** Claude Code (Claude Opus 5.5) — a medição por `du` e a remoção por um script Node, fora do repositório.
+- **Funcionou:** 2,23 GB apagados; o `C:` foi de 54 MB livres a 1,6 GB.
+- **Não funcionou:** o espaço livre caiu de 205 MB para 54 MB em cerca de uma hora, sem nada deste trabalho escrever no `C:`, e o ganho medido no disco foi menor que o apagado. Sobram 9,5 GB no arquivo de hibernação, que só o proprietário pode desligar, como administrador.
+- **Decidiu:** o proprietário: "Autorizo apagar os descartáveis". O histórico do Claude Code e do Codex, as imagens geradas pelo Codex e o estado dos projetos do VS Code ficaram, por não serem descartáveis.

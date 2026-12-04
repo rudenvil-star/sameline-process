@@ -1,10 +1,11 @@
 # Fase 6 — O roteiro do vídeo e o texto do formulário
 
 Resposta a `Prompts/fase-6-envio/01-roteiro.md`, Etapas 1 a 3. **Estado:
-versão final, à espera do aceite do proprietário.** Em 03/12/2026 ele decidiu
-a D2, português, e, sobre a D3, que o site já é público para quem abrir o
-link; a leitura da IA é o repositório privado. A D1 não foi respondida e não
-muda o texto.
+versão final, aceita pelo proprietário em 04/12/2026.** Em 03/12/2026 ele
+decidiu a D2, português. A D1 não foi respondida e não muda o texto. No
+aceite, entraram duas mudanças: a falha cinco passou a ser o achado do
+ChatGPT no `00-banca-ia.md`, que responde à pergunta dele sobre o uso de IA,
+e a linha do repositório público entrou no B6.
 
 O vídeo responde ao formulário: "explaining how you worked: what you tried,
 what didn't work, and how you used AI". A Sameline entra em uma frase e na
@@ -58,8 +59,8 @@ No mesmo dia, a IA achou o artigo que permite.
 ### B4 · 1:15–2:12 · O que não funcionou
 
 Tela: a entrada de 29/11; a Story e a entrada de 01/12; a revisão cruzada; o
-Investors e as duas entradas do `$&`; a barra de endereço com
-`sameline.pages.dev`.
+Investors e as duas entradas do `$&`; a resposta do ChatGPT em
+`evidencias/fase-6/00-banca-ia.md`, o achado 7A; a carta, no risco 4.
 
 ```text
 Agora, as falhas.
@@ -70,12 +71,11 @@ Ao corrigir, a IA escreveu um oitavo, também pego e corrigido.
 Três: a IA leu a norma numa cópia de terceiro, sem uma frase.
 Carregamos um risco que não existia.
 A ANEEL bloqueia robôs; salvei o texto oficial à mão, e a lacuna fechou.
-Quatro: um script de substituição embaralhou texto na página Investors.
-Duas vezes, com a mesma armadilha do JavaScript.
-A captura pegou as duas, e refizemos.
-Cinco: a IA me mandou a um menu que não existe mais.
-E algo foi publicado no endereço errado.
-Conferimos que nada privado ficou exposto, e apagamos.
+Quatro: um script de substituição embaralhou texto na página Investors, duas vezes.
+A captura pegou, e refizemos.
+Cinco: dei só o link ao ChatGPT, como um avaliador.
+Ele achou o que não vimos: a carta negava vender o contrato que a Home vende.
+Decidi assumir o risco, em vez de negá-lo.
 ```
 
 ### B5 · 2:12–2:33 · Quem decide
@@ -100,11 +100,6 @@ Home para fechar.
 Antes de publicar, um script ligou quatrocentos e sessenta e quatro números de seis páginas ao cânone.
 Nenhum divergiu.
 Todo fato mora num arquivo só; as falhas, no diário.
-```
-
-Se a D3 virar público, com o `02-repositorio.md` concluído, entra:
-
-```text
 O repositório, com prompts e diário, está na descrição.
 ```
 
@@ -117,14 +112,17 @@ Pelo mesmo script da proposta, sobre as linhas dos blocos `text`.
 | B1 | 4 | 45 | 20 | 0:00–0:20 |
 | B2 | 5 | 49 | 21 | 0:20–0:41 |
 | B3 | 7 | 79 | 34 | 0:41–1:15 |
-| B4 | 14 | 132 | 57 | 1:15–2:12 |
+| B4 | 13 | 131 | 57 | 1:15–2:12 |
 | B5 | 5 | 48 | 21 | 2:12–2:33 |
-| B6 | 4 | 29 + 9 (D3 público) | 17 | 2:33–2:50 |
-| Total | 39 | 382, ou 391 com a linha da D3 | 170 | até 2:50 |
+| B6 | 4 | 38 | 17 | 2:33–2:50 |
+| Total | 38 | 390 | 170 | até 2:50 |
 
 A proposta em inglês tinha 382 palavras; em português, a mesma fala pediu
 cortes de 402 para 389. Com a linha do repositório de volta, saíram mais sete
-palavras do B3 e do B4: 382, ou 391 com ela, em 2:50.
+palavras do B3 e do B4: 382, ou 391 com ela, em 2:50. No aceite, em
+04/12/2026, a falha cinco trocou 26 palavras por 34, e a quatro perdeu oito,
+"Duas vezes, com a mesma armadilha do JavaScript", que viraram "duas vezes":
+390 palavras, em 2:50.
 
 ## O banco de momentos
 
@@ -431,8 +429,15 @@ ChatGPT
 Bate com `PROCESSO.md` › Ferramentas de IA usadas, linha por linha. O
 diário registra também recursos usados de dentro do Claude Code — subagentes,
 a página privada de artefato no claude.ai e o conector do Cloudflare —, que
-não viram linhas próprias. Se o `00-banca-ia.md` rodar antes do envio, cada
-IA de fora entra primeiro em `PROCESSO.md` e depois aqui.
+não viram linhas próprias. O ChatGPT entrou como a IA de fora do
+`00-banca-ia.md`.
+
+**A descrição do vídeo**, para a linha do B6:
+
+```text
+The process behind sameline.pages.dev, with prompts and the diary:
+https://github.com/rudenvil-star/sameline-process
+```
 
 ## O plano de gravação
 
@@ -446,10 +451,10 @@ IA de fora entra primeiro em `PROCESSO.md` e depois aqui.
    microfone, ouvido de volta.
 4. A gravação usa uma ferramenta que o proprietário já tem; a IA não instala
    nenhuma.
-5. **Não mostre:** a entrada "Hospedagem" do diário, cuja linha 1044 traz o
-   subdomínio da conta; a barra de endereço do GitHub, se a D3 for
-   "privado", que é a leitura atual; qualquer e-mail, painel ou terminal com
-   caminho pessoal.
+5. **Não mostre:** o repositório privado `rudenvil-star/sameline`, que
+   guarda os commits antigos; o painel do Cloudflare; qualquer e-mail,
+   painel ou terminal com caminho pessoal. O GitHub, se aparecer, é o
+   `sameline-process`.
 
 **As abas, na ordem da fala**
 
@@ -458,7 +463,7 @@ IA de fora entra primeiro em `PROCESSO.md` e depois aqui.
 | B1    | `https://sameline.pages.dev/`                                                           |
 | B2    | `AGENTS.md` › O cânone; terminal na raiz; `tmp/capturas/`; `docs/PROCESSO.md` › Diário  |
 | B3    | `docs/IDEIAS.md` › Divergência entre IAs; `docs/evidencias/fase-2/01-conexao.md`        |
-| B4    | `docs/PROCESSO.md` nas entradas de 29/11 (banca), 01/12 (Story e Investors), 02/12 (revisão cruzada e fontes); `https://sameline.pages.dev/story`; `https://sameline.pages.dev/model` |
+| B4    | `docs/PROCESSO.md` nas entradas de 29/11 (banca), 01/12 (Story e Investors), 02/12 (revisão cruzada e fontes); `https://sameline.pages.dev/story`; `https://sameline.pages.dev/model`; `docs/evidencias/fase-6/00-banca-ia.md` › A comparação, 7A; `https://sameline.pages.dev/letter`, o risco 4 |
 | B5    | `docs/evidencias/fase-3/rodada-1/index.html`; `docs/evidencias/fase-5/03-valores-proposta.md` e `-2.md`; `https://sameline.pages.dev/map`; `pranchas/GUIA.md` › A regra da lima |
 | B6    | `docs/evidencias/fase-5/02-revisao-cruzada.md`; `https://sameline.pages.dev/`           |
 
@@ -492,7 +497,9 @@ IA de fora entra primeiro em `PROCESSO.md` e depois aqui.
   seguir com 1 e 2". A linha do repositório volta ao B6, condicionada ao
   `02-repositorio.md`.
 
-**Uma pendência, não uma decisão:** o `00-banca-ia.md` ainda não rodou; não
-há `evidencias/fase-6/00-banca-ia.md`. O roteiro não depende dele. Se rodar
-antes da gravação, um achado pode trocar a reserva por um momento novo, sem
-passar de 400 palavras.
+**Em 04/12/2026:** o repositório público ficou em
+`rudenvil-star/sameline-process`, e a linha do B6 entrou. O `00-banca-ia.md`
+rodou, e o achado do contrato, a carta que negava o que a Home diz, trocou a
+falha cinco, do menu e do endereço errado. A troca responde à pergunta do
+ChatGPT: a proposta da IA, o erro achado e a decisão depois da conferência. O
+proprietário aceitou a versão final: "Aceito".

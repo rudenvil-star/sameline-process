@@ -19,13 +19,13 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 
 **Próxima ação:** em 04/12/2026, o processo ficou público em
 `rudenvil-star/sameline-process`, e o `sameline` voltou a privado. O proprietário
-aceitou o `00-banca-ia.md` e as correções 7A e 7B, `04-fix-contrato.md` e
-`05-fix-atraso.md`, e autorizou o commit e o push aos dois remotos. Falta:
+aceitou o `00-banca-ia.md`, as correções 7A e 7B e a versão final do roteiro,
+com a falha cinco trocada pelo achado do ChatGPT. Falta:
 
-1. o proprietário aceita, ou corrige, a versão final do roteiro, em
-   `docs/evidencias/fase-6/01-roteiro.md`; ele precisa responder à pergunta
-   do ChatGPT sobre o uso de IA: a proposta inicial, uma resposta errada da
-   IA e a decisão depois da conferência.
+1. o congelamento do site, sábado, 18h;
+2. liberar espaço no `C:`, com 205 MB livres, antes de gravar;
+3. a gravação, pelo `01-roteiro.md` › O plano de gravação, o upload e o
+   formulário.
 
 Depois do congelamento, a gravação e o envio, com meta no domingo, 12h.
 
