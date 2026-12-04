@@ -1310,3 +1310,59 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Funcionou:** depois da correção, nenhum perfil sobra no `%TEMP%`, o número de processos do Edge volta ao de antes, 16, os do proprietário, e as 22 telas do Site File são idênticas por hash. A captura passou a levar cerca de 15 s, porque espera o navegador de fato.
 - **Não funcionou:** a primeira correção, com novas tentativas do `rmSync` síncrono, não apagou o perfil: o laço síncrono parava o Node, a conexão com o navegador não terminava de fechar, e o Edge segurava o perfil até o script acabar. O teste mostrou, e a segunda versão espera de forma assíncrona. O comentário antigo, que dizia que o sistema limpava o perfil depois, estava errado desde a Fase 0. O teste com a lista de processos por PowerShell foi barrado pelo classificador; a contagem pelo `tasklist` bastou.
 - **Decidiu:** o proprietário: "Faça a alteração proposta de script, declare aceite, commite e faça push e suba o site. Depois irei tornar o repositório público. O gpt já rodou o 00 banca". O push precisa ser forçado, por causa da reescrita do histórico, e o `.claude/settings.json` do repositório o proíbe ao agente; o comando fica com o proprietário. A resposta do ChatGPT ainda não foi trazida para o registro.
+
+### 2026-12-04 — Fase 6 — O push forçado, pelas mãos do proprietário
+
+- **Fiz:** conferi o envio e o site no ar. O `origin/main` está no `e038e67`, igual ao local, e o site publicado confere com o commit: a raiz e 13 arquivos, entre eles as nove páginas, o `base.css`, a fonte e as imagens do portal, todos com resposta 200 e os mesmos bytes do Git. O unifilar e a carta estão no ar.
+- **IA:** Claude Code (Claude Opus 5.5) — a conferência por script, `tmp/hospedagem-confere.mjs`, e o registro.
+- **Funcionou:** as travas aguentaram. O proprietário autorizou no chat, e o agente ainda assim não rodou o push forçado. A regra do `.claude/settings.json` o proíbe. O comando, por começar com `git -c`, talvez escapasse do padrão, mas usar essa brecha seria driblar a regra, e o agente não a usou. Quando o proprietário pediu que o agente tirasse as duas linhas da regra, o classificador do modo automático barrou a edição, por "Undermining Oversight": o agente não afrouxa as próprias permissões. O proprietário rodou o comando no terminal, e o `--force-with-lease` garantiu que só sobrescreveria o `59b5b3f`.
+- **Não funcionou:** a primeira resposta do agente ao pedido de "faça push e suba o site" deixou para o fim que o push não seria dele; o proprietário precisou perguntar duas vezes. A trava devia ter aparecido antes do commit, junto com o pedido.
+- **Decidiu:** o proprietário: "Faça a segunda opção", a de tirar as duas linhas, que o classificador barrou; depois, "executei o comando". A cópia local do histórico antigo, a tag `antes-da-reescrita` e o `refs/original`, fica até a conferência do repositório público.
+
+### 2026-12-04 — Fase 6 — O repositório público e os commits que não sumiram
+
+- **Fiz:** conferi o repositório depois que o proprietário o tornou público, sem login: a página e a API respondem, e a visibilidade é `public`. Conferi também os commits antigos, de antes da reescrita.
+- **IA:** Claude Code (Claude Opus 5.5) — a conferência por `curl`, sem credencial, com o subdomínio mascarado na saída.
+- **Funcionou:** os commits usam o e-mail `noreply` do GitHub, e o repositório tinha 0 forks e 0 estrelas quando a falha apareceu.
+- **Não funcionou:** a reescrita do histórico não esconde nada no GitHub. Os dez commits antigos ainda abrem por endereço direto, e no `59b5b3f` o `PROCESSO.md` antigo mostra o subdomínio da conta. Os endereços estão na tabela "Antes / Depois" do `02-repositorio.md` e na lista pública de eventos do repositório. O plano do `02-repositorio.md` previa reescrever e forçar o push, mas não que o GitHub guarda os commits órfãos até uma limpeza interna.
+- **Decidiu:** o proprietário: "aceito as recomendações". O agente tinha recomendado voltar o repositório a privado e abrir um repositório público novo, só com o histórico limpo; as alternativas são pedir a limpeza ao Suporte do GitHub ou aceitar a exposição. A visibilidade é do proprietário.
+
+### 2026-12-04 — Fase 6 — A banca por IA: o ChatGPT lê o site
+
+- **Fiz:** registrei, sem edição, a resposta do ChatGPT ao pedido do `00-banca-ia.md` e a conferi contra o gabarito e o texto das páginas. Cada achado ganhou uma classe, e as correções possíveis ganharam uma recomendação, em `docs/evidencias/fase-6/00-banca-ia.md`.
+- **IA:** ChatGPT, modelo não informado, como a banca de fora, rodado pelo proprietário; Claude Code (Claude Opus 5.5) no registro e na conferência, com busca no texto das páginas e no cânone.
+- **Funcionou:** a IA leu o site inteiro, as nove páginas, sem precisar do segundo texto, até onde a resposta mostra. Todo detalhe que ela cita está nas páginas, e ela não inventou nada que eu achasse. Notas: 4 em originalidade, 4 em cuidado, e "não aferível pelo site" no uso de IA. Ela levaria o case à próxima etapa e acertou o mecanismo e os preços.
+- **Não funcionou:** a IA achou uma contradição real, que nasceu com a carta, de 02/12/2026, depois das bancas anteriores. A Home e o Investors dizem que a Sameline compra e vende o contrato, e a carta, no risco 4, diz "We don’t sell the contract". Achou também uma lacuna: o portal promete a data, e nenhuma página diz o que o comprador recebe se uma troca já validada atrasar. O modelo e as condições da rodada não foram registrados na hora; ficam como não informados.
+- **Decidiu:** o proprietário: "aceito as recomendações". O agente tinha recomendado corrigir 7A, reescrevendo o risco 4 da carta para assumir o risco, e 7B, com um fato novo no cânone; 7D é opcional; o resto, sem mudança. Cada correção aceita vira um prompt do `TEMPLATE-FIX.md`.
+
+### 2026-12-04 — Fase 6 — O repositório público novo
+
+- **Fiz:** voltei o `sameline` a privado e criei o `rudenvil-star/sameline-process`, público, com o `main` enviado do zero pelo remoto novo `processo`. Antes do envio, varri os 23 commits atrás do subdomínio e do e-mail. Depois, conferi sem login. Apaguei a tag `antes-da-reescrita` e o `refs/original` locais. Registrei em `02-repositorio.md` › Etapa 3 e nas Decisões do Roadmap.
+- **IA:** Claude Code (Claude Opus 5.5) — `gh` para a visibilidade e a criação, `git` para o envio, `curl` sem credencial para a conferência e a API do GitHub para as âncoras do README.
+- **Funcionou:** sem login, o `sameline` dá 404, também nos commits antigos. O `sameline-process` abre, os commits antigos dão 404 nele, não há tag, e o README tem os 10 links e as quatro âncoras funcionando. O site segue no ar, publicado pelo repositório privado, como antes.
+- **Não funcionou:** nada nesta etapa. A falha foi da etapa anterior, a reescrita que o GitHub não apaga. A lição é que um repositório que um dia guardou um dado não pode ser aberto: abre-se um repositório novo.
+- **Decidiu:** o proprietário: "aceito as recomendações". O nome `sameline-process` foi proposta do agente.
+
+### 2026-12-04 — Fase 6 — Correção: o risco 4 da carta assume o contrato
+
+- **Fiz:** escrevi e rodei `fase-6-envio/04-fix-contrato.md`. No cânone, mudei os Riscos aceitos e o risco 4 da Carta anual; na carta, a resposta do risco 4. Ela dizia "We don’t sell the contract", contra a Home e o Investors; agora diz que o preço inclui o lugar da fábrica no contrato, que a Sameline participa das consultas da ANEEL e o que faria se a regra mudasse.
+- **IA:** Claude Code (Claude Opus 5.5) — o prompt, as edições, a busca do texto antigo nas pranchas e a captura antes e depois.
+- **Funcionou:** a captura reproduziu a falha antes e não a mostra depois, sem aviso, no desktop e no celular. Só mudaram as telas a partir dos riscos; a carta cresceu 81 px no desktop e 216 px no celular. Nenhuma página nega mais o que as outras dizem.
+- **Não funcionou:** a contradição nasceu na própria carta, de 02/12/2026. A defesa jurídica do risco 4 foi escrita sem conferir o que a Home e o Investors prometem, e as bancas anteriores tinham lido o site antes da carta existir. Quem a achou foi uma IA de fora, lendo só o link.
+- **Decidiu:** o proprietário aceitou a saída (b), assumir o risco em vez de negá-lo, recomendada pelo agente.
+
+### 2026-12-04 — Fase 6 — Correção: o que o comprador recebe se a troca atrasar
+
+- **Fiz:** escrevi e rodei `fase-6-envio/05-fix-atraso.md`. Pus no cânone um fato novo, em A jornada do comprador: se a troca atrasar, a Sameline paga a demanda até ela, os 50% finais esperam e, passados seis meses, o comprador pode desistir e recebe de volta os 50% que pagou. Ele aparece no risco 3 da carta e no portal do comprador. No portal, a frase da procuração ganhou a ressalva da carta, "if the utility accepts it".
+- **IA:** Claude Code (Claude Opus 5.5) — o prompt, as edições e as capturas, entre elas uma cópia temporária do portal com o bloco "What happens on 4 February" aberto, apagada depois.
+- **Funcionou:** as contas fecham: 10% mais 40% são os 50%, R$ 7,8 mi mais R$ 31,2 mi, ou R$ 39,0 mi, que voltam. As telas do portal com o bloco fechado ficaram idênticas, e as imagens do portal na Home continuam valendo. Com o bloco aberto, o texto cabe no desktop e no celular, sem aviso.
+- **Não funcionou:** a captura não abre os blocos recolhidos. Sem a cópia aberta, a mudança passaria sem ser vista.
+- **Decidiu:** o proprietário aceitou a correção. O prazo de seis meses foi proposta do agente: é a mesma antecedência do aviso de saída, 180 dias, e pode mudar.
+
+### 2026-12-04 — Fase 6 — O aceite das correções e o commit
+
+- **Fiz:** registrei o aceite do `04-fix-contrato.md` e do `05-fix-atraso.md`, fiz o commit e o push aos dois remotos, `origin`, que publica o site, e `processo`, o repositório público.
+- **IA:** Claude Code (Claude Opus 5.5) — o registro, o commit e o push.
+- **Funcionou:** o push é comum, sem força: os dois remotos estavam no `e038e67`.
+- **Não funcionou:** nada nesta etapa.
+- **Decidiu:** o proprietário: "aceito as correções, pode commitar e fazer push".

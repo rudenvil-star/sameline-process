@@ -17,17 +17,15 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 5    | Publicação    | qui 3                 | concluída |
 | 6    | Vídeo e envio | qui 3 noite – dom 6   | em curso  |
 
-**Próxima ação:** em 03/12/2026, o proprietário aceitou o `02-repositorio.md` e o
-`03-unifilar.md` e autorizou o commit e o push. Na ordem:
-1. o proprietário roda o push forçado, que a regra do repositório reserva a
-   ele (`docs/evidencias/fase-6/02-repositorio.md` › Etapa 3); o agente confere
-   o site no ar por bytes;
-2. o proprietário torna o repositório público; o agente confere o README numa
-   aba anônima;
-3. o proprietário traz a resposta bruta do ChatGPT ao `00-banca-ia.md`; o
-   agente a registra e propõe as correções;
-4. o proprietário aceita, ou corrige, a versão final do roteiro, em
-   `docs/evidencias/fase-6/01-roteiro.md`.
+**Próxima ação:** em 04/12/2026, o processo ficou público em
+`rudenvil-star/sameline-process`, e o `sameline` voltou a privado. O proprietário
+aceitou o `00-banca-ia.md` e as correções 7A e 7B, `04-fix-contrato.md` e
+`05-fix-atraso.md`, e autorizou o commit e o push aos dois remotos. Falta:
+
+1. o proprietário aceita, ou corrige, a versão final do roteiro, em
+   `docs/evidencias/fase-6/01-roteiro.md`; ele precisa responder à pergunta
+   do ChatGPT sobre o uso de IA: a proposta inicial, uma resposta errada da
+   IA e a decisão depois da conferência.
 
 Depois do congelamento, a gravação e o envio, com meta no domingo, 12h.
 
@@ -247,3 +245,5 @@ diário, na data indicada.
 | 2026-12-03 | Prazo oficial estendido para domingo, 6/12, 16h; meta interna de envio, domingo, 12h | decidida |
 | 2026-12-03 | Incrementos com o prazo novo: a banca por IA (`00-banca-ia.md`) e o repositório público com `README.md` (`02-repositorio.md`), depois da varredura | decidida |
 | 2026-12-03 | Incremento do proprietário: o diagrama unifilar de Maracanaú 01 no Site File, na opção 1, o sítio entregue com o limite de fornecimento, sem mudar número do cânone (`03-unifilar.md`); cai primeiro se o prazo apertar | decidida |
+| 2026-12-04 | Repositório: o `sameline` volta a privado e segue publicando o site; o processo fica público em `rudenvil-star/sameline-process`, que nunca recebeu os commits antigos; cada push vai aos dois remotos, `origin` e `processo` (`evidencias/fase-6/02-repositorio.md` › Etapa 3) | decidida |
+| 2026-12-04 | Banca por IA: corrigir 7A, o risco 4 da carta assume o risco do contrato, e 7B, o que o comprador recebe se a troca validada atrasar; 7D, opcional, e o resto ficam sem mudança (`evidencias/fase-6/00-banca-ia.md` › As correções e as decisões) | decidida |

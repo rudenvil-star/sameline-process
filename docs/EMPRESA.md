@@ -179,7 +179,10 @@ demanda pede orçamento da distribuidora (art. 63, II) e fica fora dela.
    ainda não usa `[ficção]`. Daí em diante, o comprador paga a demanda
    contratada à distribuidora, mesmo durante a obra: é o custo de manter o
    contrato vivo `[premissa — no grupo A, a demanda contratada é faturada
-   mesmo sem consumo]`.
+   mesmo sem consumo]`. **Se a troca atrasar**, a Sameline paga a demanda
+   contratada até ela, e os 50% finais esperam; passados seis meses, o
+   comprador pode desistir, e os 50% que pagou, 10% mais 40%, voltam
+   `[ficção]`. Entrou em 04/12/2026 pelo prompt `fase-6-envio/05-fix-atraso.md`.
 6. **A obra.** De 18 a 24 meses, com a tomada já no nome do comprador.
 
 ### Por trás
@@ -372,10 +375,17 @@ metrópoles valoriza o mapa da Sameline.
   lugar dela;
 - a distribuidora pode recusar o acordo firmado por procuração, porque o
   art. 139, II, pede acordo entre os consumidores no ato da solicitação; a
-  Sameline pede a assinatura da fábrica no dia, e a procuração é o plano B;
-- a ANEEL pode restringir a troca de titular quando o contrato é pago; a
-  defesa é que a Sameline vende o imóvel, o preparo e a validação, e o contrato
-  segue pela regra pública da troca.
+  Sameline pede a assinatura da fábrica no dia, e a procuração é o plano B; se
+  a data ainda assim atrasar, vale o atraso do Handover, em Produto › A
+  jornada do comprador;
+- a ANEEL pode restringir a troca de titular quando o contrato é pago. O preço
+  da Sameline inclui o lugar da fábrica no contrato, e o risco é assumido, não
+  negado: a troca segue a regra pública, nas mesmas condições; a Sameline
+  participa de toda consulta da ANEEL sobre ela; e, se a regra mudar, vende o
+  terreno, a subestação e a validação, e o comprador assume o contrato nas
+  condições novas `[ficção]`. Corrigido em 04/12/2026 pelo prompt
+  `fase-6-envio/04-fix-contrato.md`: a defesa anterior, "a Sameline vende o
+  imóvel, o preparo e a validação", negava o que a Home e o Investors dizem.
 
 ## Valores
 
@@ -856,14 +866,18 @@ cartas e relatórios anuais reais do setor, que ficam só na evidência.
      Resolution 1,000, art. 139, II). The plant gives us a proxy to sign for
      it, and a utility may refuse that signature. / The transfer would wait
      for the plant, and the buyer’s date would move. / We ask the plant to
-     sign on the day. The proxy is our second path, not our first. / Melon
+     sign on the day. The proxy is our second path, not our first. If the
+     date moves anyway, we pay the demand until the transfer, and after six
+     months the buyer can withdraw and get back the 50% it paid. / Melon
      Dusk, CEO.
   4. **ANEEL restricts the transfer of paid-for contracts.** The regulator
      could limit the change of holder when the contract was paid for. / The
-     transfer at the core of every sale would need new terms. / We don’t sell
-     the contract. We sell the property, the preparation and the validation.
-     The contract follows the public transfer rule, on the same terms (art.
-     139, I). / Melon Dusk, CEO.
+     transfer at the core of every sale would need new terms. / Our price
+     includes the plant’s place in the contract. The change of holder follows
+     the public rule, on the same terms (art. 139, I), and we take part in
+     every ANEEL consultation on it. If the rule changed, we would sell the
+     land, the substation and the validation, and the buyer would take the
+     contract on the new terms. / Melon Dusk, CEO.
   5. **A utility stops answering in writing.** Before we buy, and before each
      sale, the utility tells us in writing that the load fits the contract
      without works. The rule lets it refuse a transfer that is technically
@@ -903,8 +917,9 @@ cartas e relatórios anuais reais do setor, que ficam só na evidência.
   mi de R$ 624 mi; no pico de 2032, R$ 483 mi de R$ 805 mi; 60% nos dois
   (Números de 2035).
 - 26 validações aprovadas, 8 distribuidoras, 1.300 Contract Checks (Números
-  de 2035); os 10% da Reservation devolvidos se a carga for recusada
-  (Produto › A jornada do comprador).
+  de 2035); os 10% da Reservation devolvidos se a carga for recusada, e os
+  50%, 10% mais 40%, se a troca atrasar mais de seis meses (Produto › A
+  jornada do comprador).
 - 2036: 26 + 24 + 18 + 30 = 4 · 98, confirmadas as de 02 e 04/2036; 2037:
   34 + 24 + 18 + 16 + 28 + 30 + 21 = 7 · 171; 2038: 21 + 24 + 25 + 30 + 21 =
   5 · 121; 12 abertos, 292 MW, o primeiro em 02/2037 (Sítios em Bridge Lease

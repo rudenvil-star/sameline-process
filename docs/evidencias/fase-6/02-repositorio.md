@@ -179,3 +179,19 @@ Codex." e o site `https://sameline.pages.dev/`. O repositório segue privado.
 5. a conferência numa aba anônima: o README abre e os links funcionam;
 6. depois de tudo conferido, apagar a tag `antes-da-reescrita` e o
    `refs/original` locais, que guardam os commits antigos.
+
+**A correção, em 04/12/2026.** O proprietário rodou o push forçado, e o site
+no ar conferiu com o `e038e67`. Depois tornou o `sameline` público, e a
+conferência sem login achou os dez commits antigos ainda abertos por
+endereço direto: o GitHub guarda commits órfãos até uma limpeza interna, e
+os endereços estavam na tabela acima e na lista pública de eventos. O plano
+não previa isso. O proprietário aceitou a recomendação:
+
+- o `sameline` voltou a privado, e sem login os commits antigos dão 404; ele
+  segue ligado ao Cloudflare Pages e publica o site;
+- o processo ficou público em `rudenvil-star/sameline-process`, criado vazio
+  e com o `main` enviado do zero. Antes do envio, nenhum dos 23 commits tinha
+  o subdomínio ou o e-mail. Sem login, os commits antigos dão 404, não há
+  tag, e o README abre com os 10 links e as quatro âncoras;
+- o remoto local `processo` aponta para ele, e cada push vai aos dois;
+- a tag `antes-da-reescrita` e o `refs/original` locais foram apagados.
