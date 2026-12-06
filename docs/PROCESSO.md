@@ -1393,8 +1393,8 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 
 ### 2026-12-06 — Fase 6 — A gravação e o envio
 
-- **Fiz:** o proprietário gravou o vídeo no Clipchamp, a tela inteira com a voz, lendo a versão aceita do `01-roteiro.md`; cortou, exportou em 1080p, subiu no YouTube e enviou o formulário. A proposta `01b-roteiro-workspace.md` não foi usada. O link do vídeo ficou no formulário.
+- **Fiz:** o proprietário gravou o vídeo no Clipchamp, a tela inteira com a voz, lendo a versão aceita do `01-roteiro.md`; cortou, exportou em 1080p, subiu no YouTube e enviou o formulário. A proposta `01b-roteiro-workspace.md` não foi usada. O vídeo está em `https://youtu.be/TzaLgxDjxkE`.
 - **IA:** Claude Code (Claude Opus 5.5) — o gravador entre os que já vêm no Windows, o passo a passo do Clipchamp (a tela inteira para trocar de janela, o corte, a exportação) e a conferência do arquivo por script: a duração e as trilhas de imagem e som.
-- **Funcionou:** 2:58, dentro dos 3:00, com imagem e som. O formulário saiu antes das 16h.
+- **Funcionou:** 2:58, dentro dos 3:00, com imagem e som. O formulário saiu antes das 16h. O link, conferido sem login: não listado, toca, 2:58.
 - **Não funcionou:** - A fala, estimada em 2:50, deu 2:58, com dois segundos de folga. - A exportação foi salva na raiz do repositório, fora do `.gitignore`: os 150 MB iriam ao repositório público, e o push falharia no limite de 100 MB do GitHub. O `git status` mostrou antes de qualquer commit, e o vídeo saiu da pasta. - A prévia do Clipchamp não tem câmera lenta, e a opção Velocidade muda o próprio clipe; o corte fino foi feito com a linha do tempo ampliada. - A meta interna das 12h não foi cumprida: a exportação é das 12h54.
 - **Decidiu:** o proprietário: o Clipchamp, o roteiro 01 e o envio.
