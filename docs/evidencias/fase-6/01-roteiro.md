@@ -5,7 +5,9 @@ versão final, aceita pelo proprietário em 04/12/2026.** Em 03/12/2026 ele
 decidiu a D2, português. A D1 não foi respondida e não muda o texto. No
 aceite, entraram duas mudanças: a falha cinco passou a ser o achado do
 ChatGPT no `00-banca-ia.md`, que responde à pergunta dele sobre o uso de IA,
-e a linha do repositório público entrou no B6.
+e a linha do repositório público entrou no B6. Em 06/12/2026, o
+proprietário gravou esta versão no Clipchamp, 2:58, e enviou o formulário; o
+link do vídeo ficou no formulário.
 
 O vídeo responde ao formulário: "explaining how you worked: what you tried,
 what didn't work, and how you used AI". A Sameline entra em uma frase e na

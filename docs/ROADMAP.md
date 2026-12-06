@@ -15,19 +15,11 @@ Estados: `a fazer` · `em curso` · `aguardando aceite` · `concluída`.
 | 3    | Identidade    | seg 30                | concluída |
 | 4    | Pranchas      | ter 1 – qua 2         | concluída |
 | 5    | Publicação    | qui 3                 | concluída |
-| 6    | Vídeo e envio | qui 3 noite – dom 6   | em curso  |
+| 6    | Vídeo e envio | qui 3 noite – dom 6   | concluída |
 
-**Próxima ação:** em 04/12/2026, o processo ficou público em
-`rudenvil-star/sameline-process`, e o `sameline` voltou a privado. O proprietário
-aceitou o `00-banca-ia.md`, as correções 7A e 7B e a versão final do roteiro,
-com a falha cinco trocada pelo achado do ChatGPT. Falta:
-
-1. o congelamento do site, sábado, 18h;
-2. liberar espaço no `C:`, com 205 MB livres, antes de gravar;
-3. a gravação, pelo `01-roteiro.md` › O plano de gravação, o upload e o
-   formulário.
-
-Depois do congelamento, a gravação e o envio, com meta no domingo, 12h.
+**Próxima ação:** nenhuma. Em 06/12/2026, o proprietário gravou o vídeo pela
+versão aceita do `01-roteiro.md`, subiu no YouTube e enviou o formulário,
+antes das 16h. O site fica congelado como está no ar.
 
 A carta anual, `pranchas/letter.html`, foi aceita e publicada em 02/12/2026,
 e fecha a rodada extra da Fase 5. A pessoa nova formada no ITA foi cortada em

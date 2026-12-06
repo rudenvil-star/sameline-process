@@ -1382,3 +1382,19 @@ Falha honesta vale mais que sucesso arrumado: é o que o vídeo pede.
 - **Funcionou:** 2,23 GB apagados; o `C:` foi de 54 MB livres a 1,6 GB.
 - **Não funcionou:** o espaço livre caiu de 205 MB para 54 MB em cerca de uma hora, sem nada deste trabalho escrever no `C:`, e o ganho medido no disco foi menor que o apagado. Sobram 9,5 GB no arquivo de hibernação, que só o proprietário pode desligar, como administrador.
 - **Decidiu:** o proprietário: "Autorizo apagar os descartáveis". O histórico do Claude Code e do Codex, as imagens geradas pelo Codex e o estado dos projetos do VS Code ficaram, por não serem descartáveis.
+
+### 2026-12-06 — Fase 6 — Roteiro: a versão com o workspace e as rodadas de identidade
+
+- **Fiz:** a pedido do proprietário, uma nova proposta de fala, em `docs/evidencias/fase-6/01b-roteiro-workspace.md`: abre com o planejamento do workspace — o `AGENTS.md` mestre, os guias em markdown, os três templates e a fila de 39 prompts —, segue pelas sete fases e conta as quatro rodadas de identidade, com o nome, o slogan, a marca e a paleta. A versão aceita, em `01-roteiro.md`, não mudou.
+- **IA:** Claude Code (Claude Opus 5.5) — a fala, conferida frase por frase contra o diário e os READMEs das rodadas, e a contagem de palavras e de tempo por script.
+- **Funcionou:** 391 palavras, em 2:50, dentro dos limites. A recusa dos nomes e a paleta escolhida contra a recomendação da IA deixam claro, dentro do bloco da identidade, quem decide, sem o bloco próprio.
+- **Não funcionou:** a primeira versão tinha 484 palavras, 3:28. Para caber, saíram duas das cinco falhas, a da norma e a do Investors, e o bloco "Quem decide". "Setenta e nove de cento e vinte e dois" virou "quase dois terços", 65%, para caber na fala sem arredondar o fato para cima.
+- **Decidiu:** o proprietário pediu a nova ordem; a seleção das falhas e os cortes são propostas da IA, à espera do aceite.
+
+### 2026-12-06 — Fase 6 — A gravação e o envio
+
+- **Fiz:** o proprietário gravou o vídeo no Clipchamp, a tela inteira com a voz, lendo a versão aceita do `01-roteiro.md`; cortou, exportou em 1080p, subiu no YouTube e enviou o formulário. A proposta `01b-roteiro-workspace.md` não foi usada. O link do vídeo ficou no formulário.
+- **IA:** Claude Code (Claude Opus 5.5) — o gravador entre os que já vêm no Windows, o passo a passo do Clipchamp (a tela inteira para trocar de janela, o corte, a exportação) e a conferência do arquivo por script: a duração e as trilhas de imagem e som.
+- **Funcionou:** 2:58, dentro dos 3:00, com imagem e som. O formulário saiu antes das 16h.
+- **Não funcionou:** - A fala, estimada em 2:50, deu 2:58, com dois segundos de folga. - A exportação foi salva na raiz do repositório, fora do `.gitignore`: os 150 MB iriam ao repositório público, e o push falharia no limite de 100 MB do GitHub. O `git status` mostrou antes de qualquer commit, e o vídeo saiu da pasta. - A prévia do Clipchamp não tem câmera lenta, e a opção Velocidade muda o próprio clipe; o corte fino foi feito com a linha do tempo ampliada. - A meta interna das 12h não foi cumprida: a exportação é das 12h54.
+- **Decidiu:** o proprietário: o Clipchamp, o roteiro 01 e o envio.
